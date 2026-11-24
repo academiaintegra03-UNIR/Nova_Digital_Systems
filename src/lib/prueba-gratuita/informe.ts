@@ -30,7 +30,7 @@ export interface InformePrueba {
 /** Todo lo que muestran la página del informe, el PDF y el correo, a
  * partir de lo guardado en `pruebas_gratuitas` (respuestas + bitácora). */
 export function construirInforme(estudianteNombre: string, estado: EstadoPrueba): InformePrueba {
-  const resultados = calcularInforme(estado.respuestas);
+  const resultados = calcularInforme(estado.respuestas, estado.grado);
   const correctas = resultados.reduce((acc, m) => acc + m.correctas, 0);
   const total = resultados.reduce((acc, m) => acc + m.total, 0);
   const porcentajeGlobal = total ? Math.round((correctas / total) * 100) : 0;

@@ -1,6 +1,7 @@
-/** Las 5 materias de la prueba gratuita (Saber 11). El orden en que se
- * presentan es el de `BANCOS` en banco.ts. */
-export type MateriaPrueba = "matematicas" | "lectura-critica" | "sociales" | "ciencias" | "ingles";
+/** Materias de la prueba gratuita: las 5 del Saber 11 y, en 9°, además
+ * el Coeficiente de Adaptación a la IA. Cada grado presenta las que tiene
+ * en `BANCOS` (banco.ts), en un orden aleatorio por estudiante. */
+export type MateriaPrueba = "matematicas" | "lectura-critica" | "sociales" | "ciencias" | "ingles" | "adaptacion-ia";
 
 export const MATERIA_LABEL: Record<MateriaPrueba, string> = {
   matematicas: "Matemáticas",
@@ -8,9 +9,18 @@ export const MATERIA_LABEL: Record<MateriaPrueba, string> = {
   sociales: "Sociales y Ciudadanas",
   ciencias: "Ciencias Naturales",
   ingles: "Inglés",
+  "adaptacion-ia": "Coeficiente de Adaptación a la IA",
 };
 
 export type Opcion = "A" | "B" | "C" | "D";
+
+/** Grado del estudiante (postulaciones_prueba_gratuita.grado, ver 0032):
+ * decide qué banco presenta. Las postulaciones sin grado son de 10°. */
+export type GradoPrueba = 9 | 10;
+
+export function gradoPrueba(grado: number | null | undefined): GradoPrueba {
+  return grado === 9 ? 9 : 10;
+}
 
 /** 3725 -> "1 h 2 min 5 s"; 312 -> "5 min 12 s". Para el informe y el PDF. */
 export function formatDuracion(segundos: number): string {

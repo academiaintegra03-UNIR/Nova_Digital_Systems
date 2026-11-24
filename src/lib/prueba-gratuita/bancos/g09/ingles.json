@@ -1,0 +1,583 @@
+{
+  "banco": "Estandarizado G09 P1 2026",
+  "materia": "Inglés",
+  "cantidad_preguntas": 8,
+  "cantidad_recursos_visuales": 3,
+  "recursos_visuales": [
+    {
+      "recurso_id": "COMIC-G09-P1-B5",
+      "materia": "Inglés",
+      "items": "#63-#64",
+      "tipo": "Cómic de apertura en inglés sencillo (4 viñetas)",
+      "formato": "1:1",
+      "url_drive": "https://drive.google.com/file/d/16nRSDn9ibkgAIW7rgQKbl136tzJC-IjZ/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B5.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B5.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-ING-059",
+      "materia": "Inglés",
+      "items": "#59-#60",
+      "tipo": "Afiche informativo de horarios en inglés sencillo",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1Et8Gvv99A50MhHfmNc7to1yNgH6iLHta/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-059.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-ING-059.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-ING-061",
+      "materia": "Inglés",
+      "items": "#61",
+      "tipo": "Tablero comparativo de senderos en inglés sencillo",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1Bs6_qD58_MCVYBO9UwR2soH-5kmAhBdK/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-061.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-ING-061.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "NS-G09-P1-ING-057",
+      "orden_prueba": 57.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 5.0,
+      "materia": "Inglés",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-ING-57",
+      "recurso_visual": null,
+      "contexto": "Read the sign: 'PLEASE KEEP SILENT AND TURN OFF YOUR PHONE IN THE READING ROOM.'",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Where would you most likely see this sign?",
+      "opciones": {
+        "A": "At a crowded soccer stadium.",
+        "B": "In a noisy bus terminal.",
+        "C": "On a beach near the ocean.",
+        "D": "Inside a public library."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN Guía 22 · Inglés 8°–9° (MCER B1.1 / Pre-Intermedio)]: \"Comprendo textos cortos y sencillos sobre temas cotidianos, identificando información específica, propósito comunicativo e intención en contextos reales.\"",
+        "Componente": "Uso pragmático en contexto",
+        "Competencia": "Lingüística",
+        "Afirmacion": "Comprende procesos propios de 'Competencia Lingüística' en el componente lectura de avisos e interpretación pragmática.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Where would you most likely see this sign.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-ING-057) respondiendo a: Where would you most likely see this sign."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Where would you most likely see this sign?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Competencia Lingüística'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: en un estadio de fútbol no se pide silencio ni hay sala de lectura.",
+        "B": "Error de Campo Semántico: una terminal de buses es un lugar de tránsito, no una sala de lectura silenciosa.",
+        "C": "Error de Campo Semántico: una playa abierta no corresponde a 'reading room'.",
+        "D": "Clave correcta: 'keep silent' y 'reading room' corresponden directamente a una biblioteca pública."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: Error de Campo Semántico | C: Error de Campo Semántico | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "No asocia 'reading room' con un espacio de lectura.",
+        "B": "Confunde un lugar público ruidoso con una sala silenciosa.",
+        "C": "Desconoce el contexto pragmático del aviso.",
+        "D": "Reconoce el lugar correcto a partir de palabras clave cotidianas."
+      },
+      "impacto_directivo": "Consolidar vocabulario funcional de avisos públicos en nivel A2.",
+      "guia_acudiente": "Practiquen en casa identificando palabras clave como 'silent' y 'reading room'.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-ING-058",
+      "orden_prueba": 58.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 5.0,
+      "materia": "Inglés",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-ING-58",
+      "recurso_visual": null,
+      "contexto": "Complete the short conversation. Laura asks her classmate: 'Excuse me, what time does the school bus leave?'",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Choose the most natural reply for her classmate:",
+      "opciones": {
+        "A": "At 3:30 p.m., right outside the main gate.",
+        "B": "Yes, I usually walk to the park on Sundays.",
+        "C": "My favorite subject is natural science.",
+        "D": "There are three new notebooks on the desk."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN Guía 22 · Inglés 8°–9° (MCER B1.1 / Pre-Intermedio)]: \"Comprendo textos cortos y sencillos sobre temas cotidianos, identificando información específica, propósito comunicativo e intención en contextos reales.\"",
+        "Componente": "Interacción comunicativa",
+        "Competencia": "Pragmática",
+        "Afirmacion": "Comprende procesos propios de 'Competencia Pragmática' en el componente interacción comunicativa.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Choose the most natural reply for her classmate:.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-ING-058) respondiendo a: Choose the most natural reply for her classmate:."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Choose the most natural reply for her classmate:",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Competencia Pragmática'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: responde directamente a la pregunta 'what time' indicando hora (3:30 p.m.) y lugar de salida.",
+        "B": "Error de Campo Semántico: responde sobre domingos y caminar, sin dar la hora del bus.",
+        "C": "Error de Campo Semántico: cambia el tema hacia materias escolares.",
+        "D": "Error de Campo Semántico: describe objetos en un escritorio sin relación con la pregunta."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Campo Semántico | C: Error de Campo Semántico | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Selecciona la respuesta pragmáticamente coherente con 'what time'.",
+        "B": "Responde con 'Yes' a una pregunta abierta de hora.",
+        "C": "No conecta la pregunta con su contexto comunicativo.",
+        "D": "Elige una oración gramaticalmente correcta pero fuera de contexto."
+      },
+      "impacto_directivo": "Reforzar coherencia comunicativa en diálogos cotidianos A2.",
+      "guia_acudiente": "Pídale responder en voz alta preguntas cortas con 'What time...?' o 'Where...?'.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-ING-059",
+      "orden_prueba": 59.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 5.0,
+      "materia": "Inglés",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-ING-059",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-ING-059",
+        "materia": "Inglés",
+        "items": "#59-#60",
+        "tipo": "Afiche informativo de horarios en inglés sencillo",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1Et8Gvv99A50MhHfmNc7to1yNgH6iLHta/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-059.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-ING-059.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-059.jpg]\n\nLook at the poster for the 'SATURDAY COMMUNITY CLUB SCHEDULE' showing four free workshops for teenagers.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-059.jpg"
+      ],
+      "enunciado": "According to the poster, which workshop takes place in the afternoon and requires no personal materials?",
+      "opciones": {
+        "A": "Music Club (9:00 a.m. - 10:30 a.m.).",
+        "B": "Art Workshop (10:30 a.m. - 12:00 p.m.).",
+        "C": "Science Lab (1:30 p.m. - 3:00 p.m.).",
+        "D": "Soccer Practice (8:30 a.m. - 10:00 a.m.)."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN Guía 22 · Inglés 8°–9° (MCER B1.1 / Pre-Intermedio)]: \"Comprendo textos cortos y sencillos sobre temas cotidianos, identificando información específica, propósito comunicativo e intención en contextos reales.\"",
+        "Componente": "Comprensión inferencial",
+        "Competencia": "Lingüística",
+        "Afirmacion": "Analiza procesos propios de 'Competencia Lingüística y Pragmática' en el componente comprensión de textos discontinuos.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: According to the poster, which workshop takes place in the afternoon and requires no personal materials.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-ING-059) respondiendo a: According to the poster, which workshop takes place in the afternoon and requires no personal materials."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: According to the poster, which workshop takes place in the afternoon and requires no personal materials?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Competencia Lingüística y Pragmática'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Lectura Literal Imprecisa: Music Club es en la mañana (9:00 a.m. - 10:30 a.m.) y pide traer cuaderno ('Bring a notebook').",
+        "B": "Error de Lectura Gráfica: Art Workshop es en la mañana (10:30 a.m. - 12:00 p.m.) y pide traer lápices y papel ('Bring pencils and paper').",
+        "C": "Clave correcta: Science Lab es en la tarde (1:30 p.m. - 3:00 p.m.) e indica 'All materials provided'.",
+        "D": "Lectura Literal Imprecisa: Soccer Practice es temprano en la mañana (8:30 a.m.)."
+      },
+      "tipologia_trampas": "A: Lectura Literal Imprecisa | B: Error de Lectura Gráfica | C: CLAVE | D: Lectura Literal Imprecisa",
+      "analisis_evaluador": {
+        "A": "Confunde horario de mañana con tarde.",
+        "B": "Omite el requisito de materiales.",
+        "C": "Cruza correctamente horario de tarde (1:30 p.m.) y condición 'All materials provided'.",
+        "D": "Elige la actividad matutina deportiva."
+      },
+      "impacto_directivo": "Ejercitar lectura selectiva de horarios y requisitos en inglés.",
+      "guia_acudiente": "Pídale comparar primero las horas (a.m. vs p.m.) y luego los requisitos.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-ING-060",
+      "orden_prueba": 60.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 5.0,
+      "materia": "Inglés",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-ING-059",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-ING-059",
+        "materia": "Inglés",
+        "items": "#59-#60",
+        "tipo": "Afiche informativo de horarios en inglés sencillo",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1Et8Gvv99A50MhHfmNc7to1yNgH6iLHta/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-059.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-ING-059.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-059.jpg]\n\nRead the same 'SATURDAY COMMUNITY CLUB SCHEDULE' poster. Daniel arrives at the community center at 10:45 a.m., wants to join a group with available spots, and did not bring any sports shoes or art supplies.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-059.jpg"
+      ],
+      "enunciado": "Based on the poster details, what is Daniel's best option?",
+      "opciones": {
+        "A": "He can join Music Club because it starts after 11:00 a.m. today.",
+        "B": "He can join Science Lab because it starts at 1:30 p.m. and provides supplies.",
+        "C": "He should join Soccer Practice because no special shoes are required.",
+        "D": "He should join Art Workshop because it is full and starts at 8:30 a.m."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN Guía 22 · Inglés 8°–9° (MCER B1.1 / Pre-Intermedio)]: \"Comprendo textos cortos y sencillos sobre temas cotidianos, identificando información específica, propósito comunicativo e intención en contextos reales.\"",
+        "Componente": "Comprensión inferencial",
+        "Competencia": "Sociolingüística",
+        "Afirmacion": "Evalúa procesos propios de 'Competencia Sociolingüística y Pragmática' en el componente comprensión inferencial de textos discontinuos.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Based on the poster details, what is Daniel's best option.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-ING-060) respondiendo a: Based on the poster details, what is Daniel's best option."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: Based on the poster details, what is Daniel's best option?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Competencia Sociolingüística y Pragmática'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Lectura Gráfica: Music Club es de 9:00 a.m. a 10:30 a.m., ya terminó cuando Daniel llega.",
+        "B": "Clave correcta: Science Lab empieza en la tarde (1:30 p.m.), tiene cupos ('Open spots') y dice 'All materials provided'.",
+        "C": "Lectura Literal Imprecisa: Soccer Practice ya terminó y además requiere calzado deportivo.",
+        "D": "Inversión Lógica: Art Workshop empieza a las 10:30 a.m. (ya inició) y pide materiales propios."
+      },
+      "tipologia_trampas": "A: Error de Lectura Gráfica | B: CLAVE | C: Lectura Literal Imprecisa | D: Inversión Lógica",
+      "analisis_evaluador": {
+        "A": "No verifica que el taller matutino ya finalizó a las 10:30 a.m.",
+        "B": "Integra tres restricciones (hora de llegada, cupos y materiales).",
+        "C": "Ignora el requisito de vestuario y el horario.",
+        "D": "Elige un taller que ya inició y además pide materiales."
+      },
+      "impacto_directivo": "Fortalecer lectura inferencial multicriterio en textos funcionales en inglés.",
+      "guia_acudiente": "Invítelo a tachar en el cartel las opciones que no cumplen con la hora de llegada.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-ING-061",
+      "orden_prueba": 61.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 5.0,
+      "materia": "Inglés",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-ING-061",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-ING-061",
+        "materia": "Inglés",
+        "items": "#61",
+        "tipo": "Tablero comparativo de senderos en inglés sencillo",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1Bs6_qD58_MCVYBO9UwR2soH-5kmAhBdK/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-061.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-ING-061.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-061.jpg]\n\nLook at the 'GREEN VALLEY PARK TRAILS' information board comparing two walking routes: Trail A (River Path) and Trail B (Mountain View).",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-ING-061.jpg"
+      ],
+      "enunciado": "Why would a family with young children and a person who prefers flat ground choose Trail A instead of Trail B?",
+      "opciones": {
+        "A": "Because Trail A is 6 km long and includes steep hills.",
+        "B": "Because Trail A closes at 2:00 p.m. while Trail B stays open until 4:00 p.m.",
+        "C": "Because Trail B takes only 45 minutes to complete.",
+        "D": "Because Trail A is shorter (3 km), flat, and rated as easy."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN Guía 22 · Inglés 8°–9° (MCER B1.1 / Pre-Intermedio)]: \"Comprendo textos cortos y sencillos sobre temas cotidianos, identificando información específica, propósito comunicativo e intención en contextos reales.\"",
+        "Componente": "Comprensión inferencial",
+        "Competencia": "Lingüística",
+        "Afirmacion": "Analiza procesos propios de 'Competencia Lingüística y Pragmática' en el componente comprensión de textos discontinuos.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel alto para responder a: Why would a family with young children and a person who prefers flat ground choose Trail A instead of Trail B.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-ING-061) respondiendo a: Why would a family with young children and a person who prefers flat ground choose Trail A instead of Trail B."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Why would a family with young children and a person who prefers flat ground choose Trail A instead of Trail B?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Competencia Lingüística y Pragmática'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Visual: 6 km y 'steep hills' describen a Trail B, no a Trail A.",
+        "B": "Inversión Visual: Trail A cierra a las 4:00 p.m. y Trail B a las 2:00 p.m.",
+        "C": "Error de Lectura Gráfica: 45 minutes es la duración de Trail A, mientras Trail B toma 2 hours.",
+        "D": "Clave correcta: Trail A (River Path) es de 3 km, terreno plano ('Flat'), dificultad 'Easy' y duración 45 min."
+      },
+      "tipologia_trampas": "A: Inversión Visual | B: Inversión Visual | C: Error de Lectura Gráfica | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Atribuye características de la ruta B a la ruta A.",
+        "B": "Invierte los horarios de cierre del tablero.",
+        "C": "Asigna la duración de la ruta corta a la ruta larga.",
+        "D": "Compara y selecciona la ruta adecuada según múltiples atributos."
+      },
+      "impacto_directivo": "Desarrollar comparación de atributos en folletos informativos en inglés.",
+      "guia_acudiente": "Pídale buscar palabras transparentes como 'flat', 'easy' y 'km'.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-ING-062",
+      "orden_prueba": 62.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 5.0,
+      "materia": "Inglés",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-ING-62",
+      "recurso_visual": null,
+      "contexto": "Read the short school report and choose the correct verb form to complete it: 'Last week, our ninth-grade class ______ twenty young trees near the school garden.'",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Which option completes the sentence grammatically?",
+      "opciones": {
+        "A": "planted",
+        "B": "planting",
+        "C": "plants",
+        "D": "will plant"
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN Guía 22 · Inglés 8°–9° (MCER B1.1 / Pre-Intermedio)]: \"Comprendo textos cortos y sencillos sobre temas cotidianos, identificando información específica, propósito comunicativo e intención en contextos reales.\"",
+        "Componente": "Conocimiento gramatical en contexto",
+        "Competencia": "Lingüística",
+        "Afirmacion": "Aplica procesos propios de 'Competencia Lingüística' en el componente conocimiento gramatical en contexto.",
+        "Evidencia": "Aplica información, relaciones o criterios del estímulo en nivel bajo para responder a: Which option completes the sentence grammatically.",
+        "Tarea": "Aplicar la respuesta correcta en el estímulo (NS-G09-P1-ING-062) respondiendo a: Which option completes the sentence grammatically."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: Which option completes the sentence grammatically?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Competencia Lingüística'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: la expresión temporal 'Last week' exige pasado simple ('planted').",
+        "B": "Error de Procedimiento Gramatical: el gerundio 'planting' requiere verbo auxiliar ('was/were').",
+        "C": "Error Temporal: 'plants' corresponde a presente simple (hábito), incompatible con 'Last week'.",
+        "D": "Inversión Temporal: 'will plant' expresa futuro, contrario a 'Last week'."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Procedimiento Gramatical | C: Error Temporal | D: Inversión Temporal",
+      "analisis_evaluador": {
+        "A": "Identifica correctamente el marcador de pasado simple.",
+        "B": "Usa participio presente sin auxiliar.",
+        "C": "Aplica presente simple ante un marcador de pasado.",
+        "D": "Confunde tiempo futuro con pasado."
+      },
+      "impacto_directivo": "Afianzar concordancia de tiempos verbales con marcadores temporales.",
+      "guia_acudiente": "Recuérdele buscar palabras de tiempo como 'last week' o 'yesterday' antes de elegir el verbo.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-ING-063",
+      "orden_prueba": 63.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 5.0,
+      "materia": "Inglés",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B5",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B5",
+        "materia": "Inglés",
+        "items": "#63-#64",
+        "tipo": "Cómic de apertura en inglés sencillo (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/16nRSDn9ibkgAIW7rgQKbl136tzJC-IjZ/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B5.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B5.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B5.jpg]\n\nLook at the OPENING COMIC OF BLOCK 5, where Mateo and Sofía are at a bus station checking the departure board.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B5.jpg"
+      ],
+      "enunciado": "According to the departure board in Panel 2 of the comic, which platform does the 10:15 bus to Green Town leave from?",
+      "opciones": {
+        "A": "Platform 1.",
+        "B": "Platform 2.",
+        "C": "Platform 4.",
+        "D": "Platform 6."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN Guía 22 · Inglés 8°–9° (MCER B1.1 / Pre-Intermedio)]: \"Comprendo textos cortos y sencillos sobre temas cotidianos, identificando información específica, propósito comunicativo e intención en contextos reales.\"",
+        "Componente": "Lectura literal",
+        "Competencia": "Lingüística",
+        "Afirmacion": "Comprende procesos propios de 'Competencia Lingüística' en el componente lectura literal en historieta.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: According to the departure board in Panel 2 of the comic, which platform does the 10:15 bus to Green Town leave from.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-ING-063) respondiendo a: According to the departure board in Panel 2 of the comic, which platform does the 10:15 bus to Green Town leave from."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: According to the departure board in Panel 2 of the comic, which platform does the 10:15 bus to Green Town leave from?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Competencia Lingüística'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Lectura Literal Imprecisa: Platform 1 corresponde al bus hacia Lake City (10:00).",
+        "B": "Lectura Literal Imprecisa: Platform 2 corresponde al bus hacia Hill Village (10:30).",
+        "C": "Clave correcta: la fila del tablero dice '10:15 · Green Town · Platform 4'.",
+        "D": "Alucinación / Sesgo de Datos: Platform 6 no aparece en el tablero."
+      },
+      "tipologia_trampas": "A: Lectura Literal Imprecisa | B: Lectura Literal Imprecisa | C: CLAVE | D: Alucinación / Sesgo de Datos",
+      "analisis_evaluador": {
+        "A": "Lee la fila del primer destino.",
+        "B": "Lee la fila del tercer destino.",
+        "C": "Ubica con precisión destino, hora y andén en inglés.",
+        "D": "Elige un número inexistente en el tablero."
+      },
+      "impacto_directivo": "Practicar lectura de tableros de viaje y horarios en inglés.",
+      "guia_acudiente": "Pídale señalar en la historieta la fila que dice 'Green Town'.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-ING-064",
+      "orden_prueba": 64.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 5.0,
+      "materia": "Inglés",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B5",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B5",
+        "materia": "Inglés",
+        "items": "#63-#64",
+        "tipo": "Cómic de apertura en inglés sencillo (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/16nRSDn9ibkgAIW7rgQKbl136tzJC-IjZ/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B5.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B5.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B5.jpg]\n\nLook again at Panels 2 and 3 of the OPENING COMIC OF BLOCK 5, where Mateo asks Sofía if they still have time before their bus leaves.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B5.jpg"
+      ],
+      "enunciado": "Based on the clock and the departure board, what should Mateo and Sofía do right now?",
+      "opciones": {
+        "A": "Wait until 11:00 a.m. to buy a train ticket for tomorrow.",
+        "B": "Head to Platform 4 soon because they only have ten minutes left.",
+        "C": "Take the 10:30 bus to Hill Village instead of Green Town.",
+        "D": "Leave their backpacks at the station and go back home."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN Guía 22 · Inglés 8°–9° (MCER B1.1 / Pre-Intermedio)]: \"Comprendo textos cortos y sencillos sobre temas cotidianos, identificando información específica, propósito comunicativo e intención en contextos reales.\"",
+        "Componente": "Comprensión inferencial",
+        "Competencia": "Pragmática",
+        "Afirmacion": "Analiza procesos propios de 'Competencia Pragmática' en el componente comprensión inferencial en historieta.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Based on the clock and the departure board, what should Mateo and Sofía do right now.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-ING-064) respondiendo a: Based on the clock and the departure board, what should Mateo and Sofía do right now."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Based on the clock and the departure board, what should Mateo and Sofía do right now?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Competencia Pragmática'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: no van a esperar hasta las 11:00 ni a comprar tiquete de tren.",
+        "B": "Clave correcta: al combinar la hora del reloj (10:05) con la salida de las 10:15 hacia Green Town (Platform 4), deben dirigirse al andén 4 porque solo quedan diez minutos.",
+        "C": "Inversión Lógica: su destino es Green Town, no Hill Village.",
+        "D": "Alucinación: en ningún momento deciden regresar a casa."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: CLAVE | C: Inversión Lógica | D: Alucinación",
+      "analisis_evaluador": {
+        "A": "Confunde el medio de transporte y la hora.",
+        "B": "Infiere la acción adecuada combinando el tablero de salidas y el reloj.",
+        "C": "Cambia el destino original de los personajes.",
+        "D": "Introduce una acción ajena a la escena."
+      },
+      "impacto_directivo": "Consolidar comprensión de diálogos situacionales en inglés.",
+      "guia_acudiente": "Pregúntele qué hora marca el reloj en el cómic y por qué Sofía dice que caminen al andén.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    }
+  ]
+}

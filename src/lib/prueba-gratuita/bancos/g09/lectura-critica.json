@@ -1,0 +1,689 @@
+{
+  "banco": "Estandarizado G09 P1 2026",
+  "materia": "Lectura Crítica",
+  "cantidad_preguntas": 10,
+  "cantidad_recursos_visuales": 2,
+  "recursos_visuales": [
+    {
+      "recurso_id": "COMIC-G09-P1-B1",
+      "materia": "Lectura Crítica",
+      "items": "#09-#10",
+      "tipo": "Cómic de apertura (4 viñetas)",
+      "formato": "1:1",
+      "url_drive": "https://drive.google.com/file/d/17YV2gcfUM_oF_ka8P6pzqOX8ogs0Ib6X/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B1.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B1.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-LC-004",
+      "materia": "Lectura Crítica",
+      "items": "#04-#06",
+      "tipo": "Infografía comparativa (barras agrupadas)",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1E5Uv19yUkMcjnx48-6DNJyUkY2iFdwEV/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-LC-004.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "NS-G09-P1-LC-001",
+      "orden_prueba": 1.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-LC-01",
+      "recurso_visual": null,
+      "contexto": "Cuando los árboles conversan bajo la tierra'\n\nEn los bosques templados y andinos, las raíces de los árboles no actúan como islas aisladas: se entrelazan con hongos microscópicos llamados micorrizas, formando una red subterránea que intercambia carbono, agua y señales químicas de alerta. Cuando una plaga ataca un árbol maduro, este libera compuestos químicos a través de la red fúngica que activan defensas en árboles vecinos antes de que los insectos los alcancen.\n\nSin embargo, los ecólogos advierten que llamar a esta red 'altruismo vegetal' es una metáfora imprecisa: el hongo también retiene hasta el 30 % del azúcar producido por el árbol como pago metabólico, y en épocas de sequía extrema la competencia por agua puede superar la cooperación.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Según el primer párrafo, ¿qué función cumplen las micorrizas en el bosque?",
+      "opciones": {
+        "A": "Impiden que los insectos suban por el tronco de los árboles maduros del bosque.",
+        "B": "Conectan las raíces para intercambiar nutrientes y señales de alerta.",
+        "C": "Reemplazan por completo la necesidad de agua en épocas de sequía.",
+        "D": "Eliminan el 30 % del carbono del suelo para evitar plagas."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Semántico",
+        "Competencia": "Identificar y entender los contenidos locales que conforman un texto.",
+        "Afirmacion": "Comprende procesos propios de 'Identificar y entender los contenidos locales que conforman un texto' en el componente semántico.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según el primer párrafo, ¿qué función cumplen las micorrizas en el bosque.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-LC-001) respondiendo a: Según el primer párrafo, ¿qué función cumplen las micorrizas en el bosque."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según el primer párrafo, ¿qué función cumplen las micorrizas en el bosque?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Identificar y entender los contenidos locales que conforman un texto.'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: confunde la activación química de defensas con una barrera física en el tronco.",
+        "B": "Clave correcta: el primer párrafo indica explícitamente que las micorrizas entrelazan las raíces para intercambiar carbono, agua y señales químicas de alerta.",
+        "C": "Sobregeneralización: exagera la función de intercambio de agua hasta afirmar que elimina la necesidad hídrica en sequía.",
+        "D": "Inversión Causal/Numérica: mezcla el 30 % de azúcar retenido por el hongo con una supuesta eliminación de carbono del suelo."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: CLAVE | C: Sobregeneralización | D: Inversión Causal/Numérica",
+      "analisis_evaluador": {
+        "A": "El estudiante asocia 'defensas contra insectos' con bloqueo físico.",
+        "B": "Identifica correctamente información explícita en texto divulgativo.",
+        "C": "Generaliza sin respaldo textual; reforzar lectura de límites.",
+        "D": "Cruza datos numéricos del segundo párrafo fuera de contexto."
+      },
+      "impacto_directivo": "Fortalecer lectura literal precisa en textos científicos divulgativos en 9.°.",
+      "guia_acudiente": "Pídale explicar con sus palabras qué hace cada elemento mencionado en un párrafo antes de pasar al siguiente.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-002",
+      "orden_prueba": 2.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-LC-01",
+      "recurso_visual": null,
+      "contexto": "Cuando los árboles conversan bajo la tierra'\n\nEn los bosques templados y andinos, las raíces de los árboles no actúan como islas aisladas: se entrelazan con hongos microscópicos llamados micorrizas, formando una red subterránea que intercambia carbono, agua y señales químicas de alerta. Cuando una plaga ataca un árbol maduro, este libera compuestos químicos a través de la red fúngica que activan defensas en árboles vecinos antes de que los insectos los alcancen.\n\nSin embargo, los ecólogos advierten que llamar a esta red 'altruismo vegetal' es una metáfora imprecisa: el hongo también retiene hasta el 30 % del azúcar producido por el árbol como pago metabólico, y en épocas de sequía extrema la competencia por agua puede superar la cooperación.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Por qué los ecólogos consideran imprecisa la expresión 'altruismo vegetal' para describir la red subterránea?",
+      "opciones": {
+        "A": "Porque solo los árboles jóvenes reciben señales químicas de defensa.",
+        "B": "Porque los hongos destruyen las raíces cuando aparece una plaga.",
+        "C": "Porque la cooperación ocurre únicamente en bosques templados y no en los andinos.",
+        "D": "Porque existen intercambios con costo metabólico y competencia en sequías."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Pragmático",
+        "Competencia": "Comprender cómo se articulan las partes de un texto para darle un sentido global.",
+        "Afirmacion": "Analiza procesos propios de 'Comprender cómo se articulan las partes de un texto para darle un sentido global' en el componente pragmático-semántico.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Por qué los ecólogos consideran imprecisa la expresión 'altruismo vegetal' para describir la red subterránea.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-LC-002) respondiendo a: Por qué los ecólogos consideran imprecisa la expresión 'altruismo vegetal' para describir la red subterránea."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: ¿Por qué los ecólogos consideran imprecisa la expresión 'altruismo vegetal' para describir la red subterránea?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Comprender cómo se articulan las partes de un texto para darle un sentido global.'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Lectura Literal sesgada: el texto habla de árboles maduros y vecinos, nunca restringe la defensa a árboles jóvenes.",
+        "B": "Error de Campo Lógico: los hongos retienen azúcar como pago metabólico, no destruyen las raíces.",
+        "C": "Falsa Dicotomía: el primer párrafo incluye explícitamente bosques templados y andinos.",
+        "D": "Clave correcta: el segundo párrafo sustenta la imprecisión en el pago metabólico (30 % de azúcar) y la competencia en sequía extrema."
+      },
+      "tipologia_trampas": "A: Lectura Literal sesgada | B: Error de Campo Lógico | C: Falsa Dicotomía | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Introduce una restricción inexistente.",
+        "B": "Interpreta 'pago metabólico' como destrucción.",
+        "C": "Opone dos categorías que el texto presenta juntas.",
+        "D": "Integra correctamente las dos evidencias del segundo párrafo."
+      },
+      "impacto_directivo": "Trabajar la relación entre afirmaciones y evidencias en textos argumentativos.",
+      "guia_acudiente": "Pregúntele qué razones concretas da el autor para justificar una opinión o crítica.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-003",
+      "orden_prueba": 3.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-LC-01",
+      "recurso_visual": null,
+      "contexto": "Cuando los árboles conversan bajo la tierra'\n\nEn los bosques templados y andinos, las raíces de los árboles no actúan como islas aisladas: se entrelazan con hongos microscópicos llamados micorrizas, formando una red subterránea que intercambia carbono, agua y señales químicas de alerta. Cuando una plaga ataca un árbol maduro, este libera compuestos químicos a través de la red fúngica que activan defensas en árboles vecinos antes de que los insectos los alcancen.\n\nSin embargo, los ecólogos advierten que llamar a esta red 'altruismo vegetal' es una metáfora imprecisa: el hongo también retiene hasta el 30 % del azúcar producido por el árbol como pago metabólico, y en épocas de sequía extrema la competencia por agua puede superar la cooperación.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "En el segundo párrafo, la expresión 'Sin embargo' cumple principalmente la función de:",
+      "opciones": {
+        "A": "Matizar una interpretación idealizada presentando límites y costos del fenómeno.",
+        "B": "Contradecir por completo la existencia de señales químicas entre raíces.",
+        "C": "Introducir un ejemplo histórico de un bosque destruido por hongos.",
+        "D": "Resumir las ventajas de la cooperación frente a la competencia por agua."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Sintáctico",
+        "Competencia": "Reflexionar a partir de un texto y evaluar su contenido.",
+        "Afirmacion": "Evalúa procesos propios de 'Reflexionar a partir de un texto y evaluar su contenido' en el componente sintáctico-pragmático.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: En el segundo párrafo, la expresión 'Sin embargo' cumple principalmente la función de:.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-LC-003) respondiendo a: En el segundo párrafo, la expresión 'Sin embargo' cumple principalmente la función de:."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: En el segundo párrafo, la expresión 'Sin embargo' cumple principalmente la función de:",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Reflexionar a partir de un texto y evaluar su contenido.'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: el conector introduce una precisión crítica frente a la metáfora idealizada de 'altruismo vegetal'.",
+        "B": "Sobregeneralización: los ecólogos no niegan la red ni las señales químicas, sino su lectura romántica.",
+        "C": "Anacronismo/Invención: no hay ningún relato histórico en el texto.",
+        "D": "Inversión de sentido: el párrafo no resume ventajas, sino restricciones."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Sobregeneralización | C: Anacronismo/Invención | D: Inversión de sentido",
+      "analisis_evaluador": {
+        "A": "Comprende la función discursiva de los conectores adversativos.",
+        "B": "Confunde matización con negación total.",
+        "C": "Asigna un tipo textual narrativo ajeno al artículo.",
+        "D": "Invierte la orientación argumentativa del párrafo."
+      },
+      "impacto_directivo": "Reforzar análisis de marcadores discursivos en cierre de ciclo 9.°.",
+      "guia_acudiente": "Invítelo a identificar palabras clave como 'sin embargo' o 'no obstante' y explicar qué idea corrigen.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-004",
+      "orden_prueba": 4.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-LC-004",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-LC-004",
+        "materia": "Lectura Crítica",
+        "items": "#04-#06",
+        "tipo": "Infografía comparativa (barras agrupadas)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1E5Uv19yUkMcjnx48-6DNJyUkY2iFdwEV/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-LC-004.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg]\n\nEncuesta nacional aplicada a 1.200 jóvenes de 14 a 15 años (2018 vs. 2024). Porcentaje de participantes que reporta practicar cada actividad en su tiempo libre.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg"
+      ],
+      "enunciado": "De acuerdo con la gráfica, ¿qué actividad registró el mayor aumento en puntos porcentuales entre 2018 y 2024?",
+      "opciones": {
+        "A": "Lectura recreativa.",
+        "B": "Videojuegos en línea.",
+        "C": "Redes sociales y videos cortos.",
+        "D": "Deporte o actividad física."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Semántico",
+        "Competencia": "Identificar y entender los contenidos locales que conforman un texto.",
+        "Afirmacion": "Comprende procesos propios de 'Identificar y entender los contenidos locales que conforman un texto' en el componente semántico (discontinuo).",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: De acuerdo con la gráfica, ¿qué actividad registró el mayor aumento en puntos porcentuales entre 2018 y 2024.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-LC-004) respondiendo a: De acuerdo con la gráfica, ¿qué actividad registró el mayor aumento en puntos porcentuales entre 2018 y 2024."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: De acuerdo con la gráfica, ¿qué actividad registró el mayor aumento en puntos porcentuales entre 2018 y 2024?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Identificar y entender los contenidos locales que conforman un texto.'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: solo aumentó 4 puntos (18 % a 22 %).",
+        "B": "Error de Procedimiento: aumentó 14 puntos (24 % a 38 %), menor que Redes.",
+        "C": "Clave correcta: pasó de 22 % a 44 %, un aumento de 22 puntos porcentuales.",
+        "D": "Inversión de tendencia: el deporte disminuyó 10 puntos (36 % a 26 %)."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: Error de Procedimiento | C: CLAVE | D: Inversión de tendencia",
+      "analisis_evaluador": {
+        "A": "Compara valores finales sin calcular variación.",
+        "B": "Subestima la diferencia en Redes sociales.",
+        "C": "Lee y compara variaciones correctamente en gráfica agrupada.",
+        "D": "Confunde barra alta inicial con crecimiento."
+      },
+      "impacto_directivo": "Consolidar lectura directa de gráficos comparativos en 9.°.",
+      "guia_acudiente": "Practiquen comparar dos columnas de una gráfica restando el valor inicial del final.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-005",
+      "orden_prueba": 5.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-LC-004",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-LC-004",
+        "materia": "Lectura Crítica",
+        "items": "#04-#06",
+        "tipo": "Infografía comparativa (barras agrupadas)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1E5Uv19yUkMcjnx48-6DNJyUkY2iFdwEV/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-LC-004.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg]\n\nEncuesta nacional aplicada a 1.200 jóvenes de 14 a 15 años (2018 vs. 2024). Porcentaje de participantes que reporta practicar cada actividad en su tiempo libre.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg"
+      ],
+      "enunciado": "Al sumar los cuatro porcentajes de 2024 en la gráfica se obtiene 130 %. ¿Qué característica de la encuesta explica este resultado?",
+      "opciones": {
+        "A": "Cada estudiante podía seleccionar más de una actividad habitual.",
+        "B": "En 2024 se encuestó a 1.300 estudiantes en lugar de 1.200.",
+        "C": "La lectura recreativa y los videojuegos se contaron dos veces en la tabla.",
+        "D": "El porcentaje de deporte disminuyó respecto a 2018."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Pragmático",
+        "Competencia": "Comprender cómo se articulan las partes de un texto para darle un sentido global.",
+        "Afirmacion": "Analiza procesos propios de 'Comprender cómo se articulan las partes de un texto para darle un sentido global' en el componente pragmático (discontinuo).",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Al sumar los cuatro porcentajes de 2024 en la gráfica se obtiene 130 %. ¿Qué característica de la encuesta explica este resultado.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-LC-005) respondiendo a: Al sumar los cuatro porcentajes de 2024 en la gráfica se obtiene 130 %. ¿Qué característica de la encuesta explica este resultado."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Al sumar los cuatro porcentajes de 2024 en la gráfica se obtiene 130 %. ¿Qué característica de la encuesta explica este resultado?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Comprender cómo se articulan las partes de un texto para darle un sentido global.'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: cuando las categorías no son excluyentes (respuesta múltiple), la suma supera el 100 %.",
+        "B": "Error de Procedimiento/Unidad: la muestra de 1.200 no cambia la base porcentual de 100 %.",
+        "C": "Sesgo de Datos: asume un error de conteo inexistente.",
+        "D": "Correlación–Causalidad: la caída del deporte no explica que la suma total supere el 100 %."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Procedimiento/Unidad | C: Sesgo de Datos | D: Correlación–Causalidad",
+      "analisis_evaluador": {
+        "A": "Infiere correctamente la naturaleza de respuesta múltiple.",
+        "B": "Confunde tamaño muestral con porcentaje.",
+        "C": "Atribuye a error lo que es diseño de encuesta.",
+        "D": "Elige un dato cierto de la gráfica que no responde la pregunta."
+      },
+      "impacto_directivo": "Fortalecer alfabetización estadística en lectura de encuestas.",
+      "guia_acudiente": "Comenten por qué en algunas encuestas las respuestas suman más de 100 % cuando se puede elegir más de una opción.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-006",
+      "orden_prueba": 6.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-LC-004",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-LC-004",
+        "materia": "Lectura Crítica",
+        "items": "#04-#06",
+        "tipo": "Infografía comparativa (barras agrupadas)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1E5Uv19yUkMcjnx48-6DNJyUkY2iFdwEV/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-LC-004.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg]\n\nEncuesta nacional aplicada a 1.200 jóvenes de 14 a 15 años (2018 vs. 2024). Porcentaje de participantes que reporta practicar cada actividad en su tiempo libre.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-LC-004.jpg"
+      ],
+      "enunciado": "¿Cuál de las siguientes conclusiones es completamente coherente con los datos de la gráfica?",
+      "opciones": {
+        "A": "En 2024, la mayoría de los jóvenes dejó de practicar deporte para dedicarse a la lectura.",
+        "B": "Entre 2018 y 2024, todas las actividades digitales crecieron exactamente en la misma proporción.",
+        "C": "En 2018, los videojuegos en línea superaban al deporte como actividad más frecuente.",
+        "D": "Aunque el deporte bajó 10 puntos porcentuales, siguió superando a la lectura recreativa en 2024."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Pragmático",
+        "Competencia": "Reflexionar a partir de un texto y evaluar su contenido.",
+        "Afirmacion": "Evalúa procesos propios de 'Reflexionar a partir de un texto y evaluar su contenido' en el componente pragmático-semántico (discontinuo).",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Cuál de las siguientes conclusiones es completamente coherente con los datos de la gráfica.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-LC-006) respondiendo a: Cuál de las siguientes conclusiones es completamente coherente con los datos de la gráfica."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: ¿Cuál de las siguientes conclusiones es completamente coherente con los datos de la gráfica?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Reflexionar a partir de un texto y evaluar su contenido.'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Correlación–Causalidad no probada: la gráfica no establece que el descenso del deporte se deba a la lectura.",
+        "B": "Sobregeneralización: Videojuegos subió +14 pp y Redes +22 pp (no igual).",
+        "C": "Lectura Literal invertida: en 2018 Deporte (36 %) superaba a Videojuegos (24 %).",
+        "D": "Clave correcta: Deporte pasó de 36 % a 26 % (-10 pp) y 26 % sigue siendo mayor que Lectura (22 %)."
+      },
+      "tipologia_trampas": "A: Correlación–Causalidad no probada | B: Sobregeneralización | C: Lectura Literal invertida | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Inventa causalidad entre dos series.",
+        "B": "Generaliza sin verificar proporciones.",
+        "C": "Lee al revés las barras de 2018.",
+        "D": "Verifica simultáneamente variación y comparación final."
+      },
+      "impacto_directivo": "Entrenar lectura de afirmaciones compuestas en gráficos estadísticos.",
+      "guia_acudiente": "Pídale comprobar cada parte de una frase larga frente a los números de la gráfica.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-007",
+      "orden_prueba": 7.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-LC-02",
+      "recurso_visual": null,
+      "contexto": "El reloj de la estación que nadie miraba'\n\nDurante cuarenta años, el reloj de bronce de la antigua estación del tren marcó las cinco y cuarto de la tarde, la hora exacta en que un deslizamiento cerró la vía en 1986. Aunque el tren no volvió a pasar, el pueblo mantuvo el andén limpio y convirtió la sala de espera en biblioteca comunitaria. Cada sábado, los abuelos leen allí periódicos viejos junto a nietos que revisan mapas digitales en sus tabletas; el reloj sigue inmóvil, no por descuido, sino como recordatorio de que detenerse a tiempo también permite cambiar de rumbo.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Según la crónica, ¿en qué se transformó la antigua sala de espera de la estación?",
+      "opciones": {
+        "A": "En un museo ferroviario cerrado al público.",
+        "B": "En una biblioteca comunitaria donde conviven generaciones.",
+        "C": "En una oficina de mapas digitales del municipio.",
+        "D": "En un taller para reparar relojes antiguos."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Semántico",
+        "Competencia": "Identificar y entender los contenidos locales que conforman un texto.",
+        "Afirmacion": "Comprende procesos propios de 'Identificar y entender los contenidos locales que conforman un texto' en el componente semántico.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según la crónica, ¿en qué se transformó la antigua sala de espera de la estación.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-LC-007) respondiendo a: Según la crónica, ¿en qué se transformó la antigua sala de espera de la estación."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según la crónica, ¿en qué se transformó la antigua sala de espera de la estación?",
+        "Marzano": "Recuperación",
+        "Justif_Marzano": "Opera en el nivel 'Recuperación' de Marzano & Kendall integrando el estímulo con la competencia 'Identificar y entender los contenidos locales que conforman un texto.'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Lectura Literal errónea: el texto afirma que se convirtió en biblioteca comunitaria abierta los sábados.",
+        "B": "Clave correcta: menciona explícitamente la biblioteca comunitaria donde abuelos y nietos comparten lectura.",
+        "C": "Sesgo de detalle: los mapas digitales aparecen en las tabletas de los nietos, no como oficina.",
+        "D": "Error de Campo Semántico: asocia el reloj de bronce con un taller de reparación."
+      },
+      "tipologia_trampas": "A: Lectura Literal errónea | B: CLAVE | C: Sesgo de detalle | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Confunde conservación del andén con museo cerrado.",
+        "B": "Localiza información explícita con precisión.",
+        "C": "Sobredimensiona un detalle secundario.",
+        "D": "Hace asociación temática sin sustento textual."
+      },
+      "impacto_directivo": "Mantener comprensión literal sólida en textos literarios/crónicas.",
+      "guia_acudiente": "Pregúntele qué detalles del lugar y las personas describe la lectura.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-008",
+      "orden_prueba": 8.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-LC-02",
+      "recurso_visual": null,
+      "contexto": "El reloj de la estación que nadie miraba'\n\nDurante cuarenta años, el reloj de bronce de la antigua estación del tren marcó las cinco y cuarto de la tarde, la hora exacta en que un deslizamiento cerró la vía en 1986. Aunque el tren no volvió a pasar, el pueblo mantuvo el andén limpio y convirtió la sala de espera en biblioteca comunitaria. Cada sábado, los abuelos leen allí periódicos viejos junto a nietos que revisan mapas digitales en sus tabletas; el reloj sigue inmóvil, no por descuido, sino como recordatorio de que detenerse a tiempo también permite cambiar de rumbo.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Al final del texto, mantener el reloj detenido simboliza que el pueblo:",
+      "opciones": {
+        "A": "Olvidó por completo la fecha en que ocurrió el deslizamiento.",
+        "B": "Rechaza el uso de tabletas y mapas digitales en la biblioteca.",
+        "C": "Convirtió una interrupción forzosa en una oportunidad de encuentro y aprendizaje.",
+        "D": "Espera que el tren vuelva a pasar a las cinco y cuarto de la tarde."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Semántico",
+        "Competencia": "Comprender cómo se articulan las partes de un texto para darle un sentido global.",
+        "Afirmacion": "Analiza procesos propios de 'Comprender cómo se articulan las partes de un texto para darle un sentido global' en el componente semántico-pragmático.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Al final del texto, mantener el reloj detenido simboliza que el pueblo:.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-LC-008) respondiendo a: Al final del texto, mantener el reloj detenido simboliza que el pueblo:."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Al final del texto, mantener el reloj detenido simboliza que el pueblo:",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Comprender cómo se articulan las partes de un texto para darle un sentido global.'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión de sentido: el reloj es precisamente un recordatorio consciente.",
+        "B": "Falsa Dicotomía: periódicos viejos y tabletas digitales conviven en armonía.",
+        "C": "Clave correcta: 'detenerse a tiempo también permite cambiar de rumbo' sintetiza la transformación en biblioteca comunitaria.",
+        "D": "Lectura Literal: el texto aclara que el tren no volvió a pasar y el sentido es simbólico."
+      },
+      "tipologia_trampas": "A: Inversión de sentido | B: Falsa Dicotomía | C: CLAVE | D: Lectura Literal",
+      "analisis_evaluador": {
+        "A": "Lee al revés el propósito del recordatorio.",
+        "B": "Opone lo tradicional y lo digital sin evidencia.",
+        "C": "Interpreta adecuadamente el cierre metafórico de la crónica.",
+        "D": "Se queda en la literalidad de la hora."
+      },
+      "impacto_directivo": "Fortalecer lectura simbólica e inferencial en textos narrativos.",
+      "guia_acudiente": "Conversen sobre qué mensaje deja la frase final de una historia o crónica.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-009",
+      "orden_prueba": 9.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B1",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B1",
+        "materia": "Lectura Crítica",
+        "items": "#09-#10",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/17YV2gcfUM_oF_ka8P6pzqOX8ogs0Ib6X/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B1.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B1.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B1.jpg]\n\nCómic de apertura del Bloque 1 (Lectura Crítica)",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B1.jpg"
+      ],
+      "enunciado": "Al observar la Viñeta 2 del cómic, ¿por qué la diferencia entre 'Antes' (98,2 %) y 'Después' (99,2 %) parece visualmente tan grande?",
+      "opciones": {
+        "A": "Porque el eje vertical está truncado y empieza en 98 % en lugar de 0 %.",
+        "B": "Porque las barras están dibujadas en orden inverso al tiempo.",
+        "C": "Porque el gráfico mide litros de agua en lugar de porcentajes.",
+        "D": "Porque la diferencia real entre ambos valores supera el 50 %."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Semántico",
+        "Competencia": "Identificar y entender los contenidos locales que conforman un texto.",
+        "Afirmacion": "Comprende procesos propios de 'Identificar y entender los contenidos locales que conforman un texto' en el componente semántico (multimodal).",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Al observar la Viñeta 2 del cómic, ¿por qué la diferencia entre 'Antes' (98,2 %) y 'Después' (99,2 %) parece visualmente tan grande.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-LC-009) respondiendo a: Al observar la Viñeta 2 del cómic, ¿por qué la diferencia entre 'Antes' (98,2 %) y 'Después' (99,2 %) parece visualmente tan grande."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Al observar la Viñeta 2 del cómic, ¿por qué la diferencia entre 'Antes' (98,2 %) y 'Después' (99,2 %) parece visualmente tan grande?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Identificar y entender los contenidos locales que conforman un texto.'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: al iniciar el eje Y en 98 % y terminar en 100 %, un cambio de 1 punto porcentual ocupa casi toda la altura visual.",
+        "B": "Error de observación: 'Antes' aparece primero y 'Después' después.",
+        "C": "Error de Campo Semántico: las etiquetas muestran porcentajes (%).",
+        "D": "Error de Procedimiento: 99,2 % - 98,2 % = 1,0 %."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de observación | C: Error de Campo Semántico | D: Error de Procedimiento",
+      "analisis_evaluador": {
+        "A": "Identifica manipulación visual por truncamiento de eje.",
+        "B": "No verifica la secuencia temporal del gráfico.",
+        "C": "Confunde unidad de medida.",
+        "D": "Se deja llevar por la proporción visual sin restar los valores."
+      },
+      "impacto_directivo": "Desarrollar lectura crítica de gráficos engañosos en medios digitales.",
+      "guia_acudiente": "Cuando vean un gráfico en noticias o redes, revisen siempre en qué número empieza el eje vertical.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-LC-010",
+      "orden_prueba": 10.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 1.0,
+      "materia": "Lectura Crítica",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B1",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B1",
+        "materia": "Lectura Crítica",
+        "items": "#09-#10",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/17YV2gcfUM_oF_ka8P6pzqOX8ogs0Ib6X/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B1.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B1.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B1.jpg]\n\nCómic de apertura del Bloque 1 (Lectura Crítica)",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B1.jpg"
+      ],
+      "enunciado": "Además de la escala del gráfico, ¿qué dato visible en la Viñeta 2 debilita la validez del titular viral?",
+      "opciones": {
+        "A": "Que el titular use letras mayúsculas y signos de admiración.",
+        "B": "Que el estudio solo incluyó 12 voluntarios y no tuvo grupo de comparación.",
+        "C": "Que Sofía y Mateo estén conversando dentro de una biblioteca.",
+        "D": "Que el experimento haya durado exactamente 24 horas."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Comprensión e interpretación textual]: \"Comprendo e interpreto textos, teniendo en cuenta el funcionamiento de la lengua en situaciones de comunicación, el uso de estrategias de lectura y el papel del interlocutor y del contexto.\"",
+        "Componente": "Pragmático",
+        "Competencia": "Reflexionar a partir de un texto y evaluar su contenido.",
+        "Afirmacion": "Evalúa procesos propios de 'Reflexionar a partir de un texto y evaluar su contenido' en el componente pragmático (multimodal).",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel medio para responder a: Además de la escala del gráfico, ¿qué dato visible en la Viñeta 2 debilita la validez del titular viral.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-LC-010) respondiendo a: Además de la escala del gráfico, ¿qué dato visible en la Viñeta 2 debilita la validez del titular viral."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: Además de la escala del gráfico, ¿qué dato visible en la Viñeta 2 debilita la validez del titular viral?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Reflexionar a partir de un texto y evaluar su contenido.'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Lectura superficial: el formato del titular es llamativo, pero la falla de validez metodológica está en la muestra y el diseño.",
+        "B": "Clave correcta: una muestra de 12 voluntarios sin grupo de control impide atribuir la mejora al agua de mar.",
+        "C": "Error de Campo Lógico: el escenario de los personajes es ajeno al estudio.",
+        "D": "Error de Campo Semántico: la duración de 24 horas por sí sola no invalida un estudio controlado."
+      },
+      "tipologia_trampas": "A: Lectura superficial | B: CLAVE | C: Error de Campo Lógico | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Confunde estilo sensacionalista con falla metodológica.",
+        "B": "Evalúa correctamente los criterios mínimos de evidencia empírica.",
+        "C": "Mezcla el plano narrativo con el objeto evaluado.",
+        "D": "Atribuye invalidez al tiempo sin justificación."
+      },
+      "impacto_directivo": "Integrar pensamiento crítico y validación de evidencia en 9.°.",
+      "guia_acudiente": "Pregúntele cuántas personas participaron y si hubo grupo de comparación antes de creer una noticia viral.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    }
+  ]
+}

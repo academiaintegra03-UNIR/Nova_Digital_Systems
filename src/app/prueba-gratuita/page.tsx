@@ -14,11 +14,11 @@ export const metadata: Metadata = { title: "Prueba gratuita" };
 export default async function PruebaGratuitaPage() {
   const profile = await requireRole("estudiante");
   const estado = await getEstadoPrueba(profile.id);
-  const pendientes = materiasPendientes(profile.id, estado.respuestas);
+  const pendientes = materiasPendientes(profile.id, estado);
 
   if (estado.finalizada || pendientes.length === 0) redirect("/prueba-gratuita/informe");
 
-  const totalMaterias = getMateriasDisponibles().length;
+  const totalMaterias = getMateriasDisponibles(estado.grado).length;
   const materia = pendientes[0];
 
   return (
@@ -28,7 +28,7 @@ export default async function PruebaGratuitaPage() {
       materiaLabel={MATERIA_LABEL[materia]}
       numeroMateria={totalMaterias - pendientes.length + 1}
       totalMaterias={totalMaterias}
-      items={getBancoPruebaPublico(materia)}
+      items={getBancoPruebaPublico(estado.grado, materia)}
       storageKey={`prueba-gratuita:${profile.id}:${materia}`}
       segundosPrevios={tiempoTotal(estado.tiempos) ?? 0}
     />

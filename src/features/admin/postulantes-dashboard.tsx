@@ -28,6 +28,8 @@ export interface PostulanteAdminRow {
   nombre: string;
   email: string;
   telefono: string | null;
+  /** 9 o 10; null en las postulaciones anteriores a que se preguntara. */
+  grado: number | null;
   colegio: string | null;
   notificado: boolean;
   notificadoEn: string | null;
@@ -203,6 +205,7 @@ export function PostulantesDashboard({ postulantes }: { postulantes: PostulanteA
                   <TableHead>Nombre</TableHead>
                   <TableHead>Correo</TableHead>
                   <TableHead>WhatsApp</TableHead>
+                  <TableHead>Grado</TableHead>
                   <TableHead>Colegio</TableHead>
                   <TableHead>Estado</TableHead>
                   <TableHead>Prueba</TableHead>
@@ -215,6 +218,7 @@ export function PostulantesDashboard({ postulantes }: { postulantes: PostulanteA
                     <TableCell className="font-semibold">{p.nombre}</TableCell>
                     <TableCell className="text-muted-foreground">{p.email}</TableCell>
                     <TableCell className="text-muted-foreground">{p.telefono ?? "—"}</TableCell>
+                    <TableCell className="text-muted-foreground">{p.grado ? `${p.grado}°` : "—"}</TableCell>
                     <TableCell className="max-w-56 whitespace-normal text-muted-foreground">{p.colegio ?? "—"}</TableCell>
                     <TableCell>
                       <NotificarAccion postulante={p} />

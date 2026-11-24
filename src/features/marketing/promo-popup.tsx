@@ -17,6 +17,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Checkbox } from "@/components/ui/checkbox";
+import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { InstitucionCombobox } from "@/components/shared/institucion-combobox";
 import { postularPruebaGratuitaAction } from "@/features/marketing/promo-popup-actions";
@@ -33,7 +34,13 @@ const OPEN_DELAY_MS = 1200;
  */
 let yaMostrado = false;
 
-const initialForm = { nombre: "", email: "", telefono: "", colegio: "" };
+const initialForm = { nombre: "", email: "", telefono: "", grado: "", colegio: "" };
+
+/** Grados con banco de preguntas propio. El orden es el de los botones. */
+const GRADOS = [
+  { value: "9", label: "Grado 9°" },
+  { value: "10", label: "Grado 10°" },
+];
 
 export function PromoPopup() {
   const [open, setOpen] = React.useState(false);
@@ -93,6 +100,10 @@ export function PromoPopup() {
   function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setError(null);
+    if (!form.grado) {
+      setError("Elige tu grado para asignarte las preguntas correctas.");
+      return;
+    }
     if (!aceptaDatos) {
       setError("Debes aceptar el tratamiento de tus datos personales para continuar.");
       return;
@@ -172,6 +183,29 @@ export function PromoPopup() {
                   onChange={(e) => update("telefono", e.target.value)}
                   disabled={isPending}
                 />
+              </div>
+              <div className="flex flex-col gap-1.5">
+                <Label id="promo-grado-label">¿En qué grado estás?</Label>
+                {/* El valor viaja en este input; el RadioGroup solo maneja la selección. */}
+                <input type="hidden" name="grado" value={form.grado} />
+                <RadioGroup
+                  value={form.grado}
+                  onValueChange={(grado) => update("grado", grado)}
+                  disabled={isPending}
+                  aria-labelledby="promo-grado-label"
+                  className="grid-cols-2"
+                >
+                  {GRADOS.map((g) => (
+                    <Label
+                      key={g.value}
+                      htmlFor={`promo-grado-${g.value}`}
+                      className="flex cursor-pointer items-center gap-2.5 rounded-lg border border-input px-3 py-2.5 font-semibold transition-colors hover:bg-muted/50 has-data-checked:border-cta has-data-checked:bg-cta/10"
+                    >
+                      <RadioGroupItem id={`promo-grado-${g.value}`} value={g.value} />
+                      {g.label}
+                    </Label>
+                  ))}
+                </RadioGroup>
               </div>
               <div className="flex flex-col gap-1.5">
                 <Label htmlFor="promo-colegio">Colegio o institución educativa</Label>

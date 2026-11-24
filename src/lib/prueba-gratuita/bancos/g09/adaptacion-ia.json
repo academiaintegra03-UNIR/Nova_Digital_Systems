@@ -1,0 +1,583 @@
+{
+  "banco": "Estandarizado G09 P1 2026",
+  "materia": "Coeficiente de Adaptación a la IA",
+  "cantidad_preguntas": 8,
+  "cantidad_recursos_visuales": 3,
+  "recursos_visuales": [
+    {
+      "recurso_id": "COMIC-G09-P1-B6",
+      "materia": "Coeficiente de Adaptación a la IA",
+      "items": "#71-#72",
+      "tipo": "Cómic de apertura (4 viñetas)",
+      "formato": "1:1",
+      "url_drive": "https://drive.google.com/file/d/1bd6o5sq3kmox-b8-nsrpCYRDSTCfNJPm/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B6.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B6.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-CAIA-066",
+      "materia": "Coeficiente de Adaptación a la IA",
+      "items": "#66-#67",
+      "tipo": "Diagrama de flujo algorítmico",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1I3Xd9hvivrVBPM5LDBo_cpGu6Zg1DcDW/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-066.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CAIA-066.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-CAIA-069",
+      "materia": "Coeficiente de Adaptación a la IA",
+      "items": "#69",
+      "tipo": "Infografía comparativa de entrenamiento de IA (sesgo de datos)",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1DR19_PkGj1BWF_4az6H0XKeXjLmxZivv/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-069.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CAIA-069.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "NS-G09-P1-CAIA-065",
+      "orden_prueba": 65.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 6.0,
+      "materia": "Coeficiente de Adaptación a la IA",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-CAIA-65",
+      "recurso_visual": null,
+      "contexto": "En pensamiento computacional, la 'descomposición' consiste en dividir un problema grande en partes pequeñas y manejables antes de buscar una solución ordenada. Un colegio quiere organizar una jornada de reciclaje para 500 estudiantes.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuál de las siguientes acciones aplica correctamente la descomposición del problema?",
+      "opciones": {
+        "A": "Comprar bolsas de basura sin saber cuántos salones ni residuos existen.",
+        "B": "Pedir a un programa que invente un lema llamativo sin definir horarios ni puntos de acopio.",
+        "C": "Esperar al día de la jornada para decidir quién recoge cada material.",
+        "D": "Separar la organización en tareas: puntos de acopio, turnos por grado y pesaje final."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN Guía 30 · Tecnología e Informática 8°–9° / Marco TAED-CAIA]: \"Resuelvo problemas con apoyo de herramientas digitales e inteligencia artificial evaluando sesgos, confiabilidad de datos, límites éticos y criterio humano.\"",
+        "Componente": "Descomposición y Algoritmos",
+        "Competencia": "Pensamiento Computacional",
+        "Afirmacion": "Aplica procesos propios de 'Pensamiento Computacional' en el componente descomposición y algoritmos.",
+        "Evidencia": "Aplica información, relaciones o criterios del estímulo en nivel bajo para responder a: Cuál de las siguientes acciones aplica correctamente la descomposición del problema.",
+        "Tarea": "Aplicar la respuesta correcta en el estímulo (NS-G09-P1-CAIA-065) respondiendo a: Cuál de las siguientes acciones aplica correctamente la descomposición del problema."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Cuál de las siguientes acciones aplica correctamente la descomposición del problema?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Computacional'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: actúa de forma impulsiva sin dividir ni planear el problema.",
+        "B": "Error de Campo Semántico: delega un detalle secundario sin estructurar las partes del problema.",
+        "C": "Inversión Lógica: posterga la organización en lugar de dividirla previamente.",
+        "D": "Clave correcta: divide el reto general en subtareas claras y manejables (acopio, turnos, pesaje)."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: Error de Campo Semántico | C: Inversión Lógica | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Omite la planeación por subtareas.",
+        "B": "Confunde uso de herramientas con descomposición del problema.",
+        "C": "Improvisa sin estructurar etapas.",
+        "D": "Aplica correctamente la descomposición computacional."
+      },
+      "impacto_directivo": "Consolidar descomposición de problemas como base del pensamiento computacional en 9.°.",
+      "guia_acudiente": "Pídale dividir una tarea grande de la casa en tres o cuatro pasos pequeños.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CAIA-066",
+      "orden_prueba": 66.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 6.0,
+      "materia": "Coeficiente de Adaptación a la IA",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-CAIA-066",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-CAIA-066",
+        "materia": "Coeficiente de Adaptación a la IA",
+        "items": "#66-#67",
+        "tipo": "Diagrama de flujo algorítmico",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1I3Xd9hvivrVBPM5LDBo_cpGu6Zg1DcDW/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-066.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CAIA-066.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-066.jpg]\n\nObserva el diagrama de flujo del sistema automático de riego diseñado para la huerta escolar, que lee la humedad del suelo y la temperatura ambiente antes de activar la válvula de agua.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-066.jpg"
+      ],
+      "enunciado": "Si el sensor registra una humedad del suelo de 25 % y una temperatura ambiente de 28 °C, ¿qué acción ejecuta el algoritmo según el diagrama?",
+      "opciones": {
+        "A": "Activa el riego durante 10 minutos y vuelve a medir después de 1 hora.",
+        "B": "Mantiene la válvula cerrada y espera 2 horas sin regar.",
+        "C": "Activa la alarma de exceso de humedad y apaga el sistema.",
+        "D": "Riega durante 30 minutos continuos sin importar la temperatura."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN Guía 30 · Tecnología e Informática 8°–9° / Marco TAED-CAIA]: \"Resuelvo problemas con apoyo de herramientas digitales e inteligencia artificial evaluando sesgos, confiabilidad de datos, límites éticos y criterio humano.\"",
+        "Componente": "Lógica Algorítmica",
+        "Competencia": "Pensamiento Computacional",
+        "Afirmacion": "Comprende procesos propios de 'Pensamiento Computacional' en el componente lógica algorítmica.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Si el sensor registra una humedad del suelo de 25 % y una temperatura ambiente de 28 °C, ¿qué acción ejecuta el algoritmo según el diagrama.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-CAIA-066) respondiendo a: Si el sensor registra una humedad del suelo de 25 % y una temperatura ambiente de 28 °C, ¿qué acción ejecuta el algoritmo según el diagrama."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Si el sensor registra una humedad del suelo de 25 % y una temperatura ambiente de 28 °C, ¿qué acción ejecuta el algoritmo según el diagrama?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Computacional'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: humedad 25 % cumple '< 35 %' (SÍ) y temperatura 28 °C cumple '< 32 °C' (SÍ), siguiendo la ruta de activar riego 10 minutos y esperar 1 hora.",
+        "B": "Error de Lectura Gráfica: la ruta 'No regar / esperar 2 horas' solo ocurre cuando la humedad es >= 35 %.",
+        "C": "Alucinación / Sesgo de Datos: el diagrama no incluye alarma de exceso de humedad.",
+        "D": "Lectura Literal Imprecisa: el riego de 10 minutos es la única duración indicada cuando T < 32 °C."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Lectura Gráfica | C: Alucinación / Sesgo de Datos | D: Lectura Literal Imprecisa",
+      "analisis_evaluador": {
+        "A": "Sigue correctamente las dos bifurcaciones condicionales del diagrama.",
+        "B": "Toma la rama 'NO' de la primera condición.",
+        "C": "Introduce una acción inexistente en el diagrama.",
+        "D": "Ignora la condición de temperatura y la duración rotulada."
+      },
+      "impacto_directivo": "Afianzar lectura de diagramas de flujo con condicionales anidados.",
+      "guia_acudiente": "Pídale seguir con el dedo cada flecha 'SÍ' o 'NO' según los dos números dados.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CAIA-067",
+      "orden_prueba": 67.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 6.0,
+      "materia": "Coeficiente de Adaptación a la IA",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-CAIA-066",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-CAIA-066",
+        "materia": "Coeficiente de Adaptación a la IA",
+        "items": "#66-#67",
+        "tipo": "Diagrama de flujo algorítmico",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1I3Xd9hvivrVBPM5LDBo_cpGu6Zg1DcDW/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-066.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CAIA-066.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-066.jpg]\n\nCon base en el mismo diagrama de flujo de riego escolar, una tarde muy calurosa el sensor mide una humedad del suelo de 20 % y una temperatura ambiente de 35 °C.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-066.jpg"
+      ],
+      "enunciado": "Según las reglas del diagrama, ¿qué ocurre en esa situación y por qué el algoritmo evita regar de inmediato?",
+      "opciones": {
+        "A": "Activa el riego 10 minutos porque la humedad del suelo es menor a 35 %.",
+        "B": "Termina el programa para siempre porque el suelo está seco.",
+        "C": "Pospone el riego 30 minutos porque a 35 °C el agua se evapora.",
+        "D": "Cambia el umbral de humedad a 50 % de forma automática."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN Guía 30 · Tecnología e Informática 8°–9° / Marco TAED-CAIA]: \"Resuelvo problemas con apoyo de herramientas digitales e inteligencia artificial evaluando sesgos, confiabilidad de datos, límites éticos y criterio humano.\"",
+        "Componente": "Depuración y Evaluación de Algoritmos",
+        "Competencia": "Pensamiento Computacional",
+        "Afirmacion": "Analiza procesos propios de 'Pensamiento Computacional' en el componente depuración y evaluación de algoritmos.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Según las reglas del diagrama, ¿qué ocurre en esa situación y por qué el algoritmo evita regar de inmediato.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CAIA-067) respondiendo a: Según las reglas del diagrama, ¿qué ocurre en esa situación y por qué el algoritmo evita regar de inmediato."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Según las reglas del diagrama, ¿qué ocurre en esa situación y por qué el algoritmo evita regar de inmediato?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Computacional'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: evalúa solo la primera condición (humedad < 35 %) e ignora la segunda (temperatura < 32 °C).",
+        "B": "Inversión Lógica: el algoritmo vuelve a medir después de esperar, no se detiene para siempre.",
+        "C": "Clave correcta: al ser 35 °C >= 32 °C, la segunda condición toma la rama 'NO' ('Posponer riego 30 min para evitar evaporación').",
+        "D": "Alucinación: el algoritmo no modifica sus propios umbrales."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: Inversión Lógica | C: CLAVE | D: Alucinación",
+      "analisis_evaluador": {
+        "A": "Se detiene en la primera condición sin evaluar la segunda.",
+        "B": "Interpreta mal el ciclo de espera.",
+        "C": "Evalúa ambas condiciones y comprende el propósito de la regla.",
+        "D": "Supone un cambio automático de parámetros no programado."
+      },
+      "impacto_directivo": "Desarrollar trazado completo de algoritmos con múltiples condiciones.",
+      "guia_acudiente": "Converse sobre por qué en una huerta no conviene regar a pleno sol del mediodía.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CAIA-068",
+      "orden_prueba": 68.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 6.0,
+      "materia": "Coeficiente de Adaptación a la IA",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-CAIA-68",
+      "recurso_visual": null,
+      "contexto": "Un estudiante utiliza un asistente público de inteligencia artificial gratuito en internet para practicar redacción de cartas formales. Al escribir su consulta, piensa en copiar y pegar el número de documento de identidad, la dirección de su casa y el teléfono personal de su acudiente para que el texto quede completo.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuál es la práctica más segura antes de enviar la consulta al asistente de inteligencia artificial?",
+      "opciones": {
+        "A": "Subir una foto del documento de identidad para que el asistente lea los datos más rápido.",
+        "B": "Reemplazar los datos reales por marcadores genéricos como [Nombre] y [Dirección].",
+        "C": "Compartir los datos reales solo si promete borrar la conversación al final.",
+        "D": "Publicar primero la información personal en una red social y luego copiar el enlace."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN Guía 30 · Tecnología e Informática 8°–9° / Marco TAED-CAIA]: \"Resuelvo problemas con apoyo de herramientas digitales e inteligencia artificial evaluando sesgos, confiabilidad de datos, límites éticos y criterio humano.\"",
+        "Componente": "Privacidad y Protección de Datos",
+        "Competencia": "Ética, Seguridad y Ciudadanía Digital",
+        "Afirmacion": "Aplica procesos propios de 'Ética, Seguridad y Ciudadanía Digital' en el componente privacidad y protección de datos.",
+        "Evidencia": "Aplica información, relaciones o criterios del estímulo en nivel bajo para responder a: Cuál es la práctica más segura antes de enviar la consulta al asistente de inteligencia artificial.",
+        "Tarea": "Aplicar la respuesta correcta en el estímulo (NS-G09-P1-CAIA-068) respondiendo a: Cuál es la práctica más segura antes de enviar la consulta al asistente de inteligencia artificial."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Cuál es la práctica más segura antes de enviar la consulta al asistente de inteligencia artificial?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Ética, Seguridad y Ciudadanía Digital'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Seguridad Digital: expone aún más datos sensibles mediante imagen.",
+        "B": "Clave correcta: anonimizar usando marcadores genéricos protege la privacidad mientras permite obtener la estructura de la carta.",
+        "C": "Falsa Seguridad: los datos ingresados en plataformas públicas pueden quedar registrados o usarse en entrenamiento antes de borrar el chat.",
+        "D": "Error de Seguridad Digital: multiplica la exposición pública de datos personales."
+      },
+      "tipologia_trampas": "A: Error de Seguridad Digital | B: CLAVE | C: Falsa Seguridad | D: Error de Seguridad Digital",
+      "analisis_evaluador": {
+        "A": "Agrava el riesgo de exposición de identidad.",
+        "B": "Aplica anonimización preventiva al interactuar con IA pública.",
+        "C": "Confía erróneamente en el borrado local de historial.",
+        "D": "Expone datos privados en múltiples plataformas."
+      },
+      "impacto_directivo": "Fomentar higiene digital y protección de datos personales al usar IA.",
+      "guia_acudiente": "Acuerde en familia nunca escribir documentos, direcciones ni teléfonos reales en chats de internet.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CAIA-069",
+      "orden_prueba": 69.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 6.0,
+      "materia": "Coeficiente de Adaptación a la IA",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-CAIA-069",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-CAIA-069",
+        "materia": "Coeficiente de Adaptación a la IA",
+        "items": "#69",
+        "tipo": "Infografía comparativa de entrenamiento de IA (sesgo de datos)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1DR19_PkGj1BWF_4az6H0XKeXjLmxZivv/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-069.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CAIA-069.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-069.jpg]\n\nUna cooperativa agrícola escolar entrena un modelo sencillo de reconocimiento de imágenes para detectar si un tomate está listo para cosecha. Observa la infografía que compara el conjunto de entrenamiento usado (Versión 1) y sus aciertos en distintas condiciones reales.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CAIA-069.jpg"
+      ],
+      "enunciado": "Con base en la infografía, ¿qué explica la caída de aciertos de la Versión 1 en días nublados y cómo debe corregirse el modelo?",
+      "opciones": {
+        "A": "El modelo falló por falta de internet en la cámara; basta con comprar un lente óptico más costoso.",
+        "B": "Los tomates cambian de especie cuando llueve; se debe prohibir cosechar en días nublados.",
+        "C": "La Versión 1 tiene demasiadas fotos con sombra; debe quedarse solo con fotos de mediodía.",
+        "D": "Sufrió sesgo al entrenar casi solo con luz solar intensa; debe reentrenarse con fotos variadas."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN Guía 30 · Tecnología e Informática 8°–9° / Marco TAED-CAIA]: \"Resuelvo problemas con apoyo de herramientas digitales e inteligencia artificial evaluando sesgos, confiabilidad de datos, límites éticos y criterio humano.\"",
+        "Componente": "Datos, Sesgos y Entrenamiento",
+        "Competencia": "Comprensión Crítica de la IA",
+        "Afirmacion": "Evalúa procesos propios de 'Comprensión Crítica de la IA' en el componente datos, sesgos y entrenamiento.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Con base en la infografía, ¿qué explica la caída de aciertos de la Versión 1 en días nublados y cómo debe corregirse el modelo.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CAIA-069) respondiendo a: Con base en la infografía, ¿qué explica la caída de aciertos de la Versión 1 en días nublados y cómo debe corregirse el modelo."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: Con base en la infografía, ¿qué explica la caída de aciertos de la Versión 1 en días nublados y cómo debe corregirse el modelo?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Comprensión Crítica de la IA'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: la infografía muestra que la causa está en los datos de entrenamiento, no en la conexión ni en el lente.",
+        "B": "Alucinación / Falsa Dicotomía: los tomates no cambian de especie por el clima.",
+        "C": "Inversión Lógica: la Versión 1 tenía 95 % de fotos soleadas y solo 5 % con sombra/nublado.",
+        "D": "Clave correcta: un modelo entrenado con datos poco diversos (95 % sol intenso) falla fuera de ese entorno (54 % en nublado); se corrige diversificando el conjunto de entrenamiento (como la Versión 2)."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: Alucinación / Falsa Dicotomía | C: Inversión Lógica | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Atribuye a hardware un problema de sesgo en los datos.",
+        "B": "Formula una explicación biológica falsa.",
+        "C": "Invierte la composición del conjunto de entrenamiento mostrado.",
+        "D": "Diagnostica sesgo de datos y propone solución mediante diversidad muestral."
+      },
+      "impacto_directivo": "Desarrollar criterio técnico sobre sesgos de entrenamiento en sistemas de IA.",
+      "guia_acudiente": "Converse sobre por qué si alguien solo estudia un tipo de ejemplo, le cuesta reconocer casos distintos.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CAIA-070",
+      "orden_prueba": 70.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 6.0,
+      "materia": "Coeficiente de Adaptación a la IA",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-CAIA-70",
+      "recurso_visual": null,
+      "contexto": "Un estudiante de noveno grado tiene dificultades para entender cómo resolver ecuaciones lineales y decide usar una herramienta de inteligencia artificial como tutor de estudio, asegurándose de aprender el procedimiento paso a paso en lugar de copiar solo el resultado.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuál de las siguientes instrucciones ('prompts') aprovecha mejor la IA para aprender de forma autónoma?",
+      "opciones": {
+        "A": "Dame únicamente las respuestas finales de estos diez ejercicios sin explicar nada.'",
+        "B": "Escríbeme un texto largo sobre la historia antigua de los números para copiarlo.'",
+        "C": "Explícame paso a paso cómo despejar 3x + 5 = 20 en 9.° y dame un ejercicio de práctica.'",
+        "D": "Haz toda mi tarea de matemáticas de esta semana y envíala con mi nombre al profesor de grado.'"
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN Guía 30 · Tecnología e Informática 8°–9° / Marco TAED-CAIA]: \"Resuelvo problemas con apoyo de herramientas digitales e inteligencia artificial evaluando sesgos, confiabilidad de datos, límites éticos y criterio humano.\"",
+        "Componente": "Diseño de Instrucciones (Prompting)",
+        "Competencia": "Interacción Productiva con IA",
+        "Afirmacion": "Evalúa procesos propios de 'Interacción Productiva con IA' en el componente diseño de instrucciones (prompting).",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel medio para responder a: Cuál de las siguientes instrucciones ('prompts') aprovecha mejor la IA para aprender de forma autónoma.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CAIA-070) respondiendo a: Cuál de las siguientes instrucciones ('prompts') aprovecha mejor la IA para aprender de forma autónoma."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: ¿Cuál de las siguientes instrucciones ('prompts') aprovecha mejor la IA para aprender de forma autónoma?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Interacción Productiva con IA'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Uso Pasivo / Dependencia: pedir solo respuestas impide comprender el procedimiento.",
+        "B": "Error de Campo Semántico: solicita información histórica irrelevante para practicar despeje de ecuaciones.",
+        "C": "Clave correcta: define rol/nivel (grado 9.°), pide explicación paso a paso y solicita práctica activa para verificar aprendizaje.",
+        "D": "Falta Ética y Dependencia: promueve copia y suplantación académica sin aprendizaje."
+      },
+      "tipologia_trampas": "A: Uso Pasivo / Dependencia | B: Error de Campo Semántico | C: CLAVE | D: Falta Ética y Dependencia",
+      "analisis_evaluador": {
+        "A": "Prioriza el resultado inmediato sobre el aprendizaje.",
+        "B": "Formula una instrucción desalineada con el objetivo de estudio.",
+        "C": "Diseña un prompt claro, contextualizado y orientado a práctica activa.",
+        "D": "Delega íntegramente la responsabilidad académica."
+      },
+      "impacto_directivo": "Formar estudiantes capaces de usar la IA como tutor socrático y no como atajo.",
+      "guia_acudiente": "Invítelo a pedirle siempre a la herramienta explicaciones paso a paso y ejercicios de práctica.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CAIA-071",
+      "orden_prueba": 71.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 6.0,
+      "materia": "Coeficiente de Adaptación a la IA",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B6",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B6",
+        "materia": "Coeficiente de Adaptación a la IA",
+        "items": "#71-#72",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/1bd6o5sq3kmox-b8-nsrpCYRDSTCfNJPm/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B6.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B6.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B6.jpg]\n\nObserva el CÓMIC DE APERTURA DEL BLOQUE 6, donde Mateo prueba un asistente de IA escolar para buscar bibliografía sobre ríos de Colombia.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B6.jpg"
+      ],
+      "enunciado": "Según lo mostrado en las viñetas 1 y 2 del cómic, ¿qué falla cometió el asistente de IA en su respuesta?",
+      "opciones": {
+        "A": "Inventó un libro con autor y año que no existe en ningún catálogo real (alucinación).",
+        "B": "Se apagó por falta de batería antes de mostrar cualquier palabra en la pantalla.",
+        "C": "Tradujo toda la respuesta a un idioma antiguo imposible de leer.",
+        "D": "Borró automáticamente todos los apuntes previos de la libreta de Sofía."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN Guía 30 · Tecnología e Informática 8°–9° / Marco TAED-CAIA]: \"Resuelvo problemas con apoyo de herramientas digitales e inteligencia artificial evaluando sesgos, confiabilidad de datos, límites éticos y criterio humano.\"",
+        "Componente": "Verificación y Alucinaciones",
+        "Competencia": "Comprensión Crítica de la IA",
+        "Afirmacion": "Comprende procesos propios de 'Comprensión Crítica de la IA' en el componente verificación y alucinaciones.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según lo mostrado en las viñetas 1 y 2 del cómic, ¿qué falla cometió el asistente de IA en su respuesta.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-CAIA-071) respondiendo a: Según lo mostrado en las viñetas 1 y 2 del cómic, ¿qué falla cometió el asistente de IA en su respuesta."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según lo mostrado en las viñetas 1 y 2 del cómic, ¿qué falla cometió el asistente de IA en su respuesta?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Comprensión Crítica de la IA'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: en la viñeta 2 Sofía verifica en el catálogo oficial que la cita 'Ríos Invisibles, Pérez 1912' no existe, evidenciando una alucinación.",
+        "B": "Lectura Literal Imprecisa: la tableta funciona y muestra el texto citado.",
+        "C": "Alucinación / Sesgo de Datos: el texto mostrado está en español.",
+        "D": "Error de Campo Semántico: el asistente no borró la libreta física de Sofía."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Lectura Literal Imprecisa | C: Alucinación / Sesgo de Datos | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Identifica el fenómeno de alucinación o invención de fuentes en IA.",
+        "B": "Confunde un error de contenido con una falla de energía.",
+        "C": "Introduce un problema lingüístico inexistente en la escena.",
+        "D": "Atribuye una acción imposible sobre un cuaderno físico."
+      },
+      "impacto_directivo": "Enseñar a detectar alucinaciones y citas inventadas por modelos generativos.",
+      "guia_acudiente": "Recuérdele que la IA puede inventar libros o datos con tono muy seguro.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CAIA-072",
+      "orden_prueba": 72.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 6.0,
+      "materia": "Coeficiente de Adaptación a la IA",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B6",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B6",
+        "materia": "Coeficiente de Adaptación a la IA",
+        "items": "#71-#72",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/1bd6o5sq3kmox-b8-nsrpCYRDSTCfNJPm/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B6.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B6.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B6.jpg]\n\nRetoma el CÓMIC DE APERTURA DEL BLOQUE 6, donde Mateo pregunta cómo aprovechar estas herramientas sin caer en errores ni copiar sin pensar.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B6.jpg"
+      ],
+      "enunciado": "De acuerdo con la reflexión de Sofía al cierre del bloque, ¿cuál es el papel adecuado de la persona frente a una herramienta de IA?",
+      "opciones": {
+        "A": "Aceptar todo dato generado sin comprobarlo cuando suene convincente.",
+        "B": "Contrastar la información con fuentes confiables y mantener el criterio humano.",
+        "C": "Prohibir cualquier uso de calculadoras, libros o herramientas digitales en el aula.",
+        "D": "Repetir exactamente las mismas palabras de la IA aunque tengan errores."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN Guía 30 · Tecnología e Informática 8°–9° / Marco TAED-CAIA]: \"Resuelvo problemas con apoyo de herramientas digitales e inteligencia artificial evaluando sesgos, confiabilidad de datos, límites éticos y criterio humano.\"",
+        "Componente": "Criterio Humano y Uso Responsable",
+        "Competencia": "Ética, Seguridad y Ciudadanía Digital",
+        "Afirmacion": "Analiza procesos propios de 'Ética, Seguridad y Ciudadanía Digital' en el componente criterio humano y uso responsable.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: De acuerdo con la reflexión de Sofía al cierre del bloque, ¿cuál es el papel adecuado de la persona frente a una herramienta de IA.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CAIA-072) respondiendo a: De acuerdo con la reflexión de Sofía al cierre del bloque, ¿cuál es el papel adecuado de la persona frente a una herramienta de IA."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: De acuerdo con la reflexión de Sofía al cierre del bloque, ¿cuál es el papel adecuado de la persona frente a una herramienta de IA?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Ética, Seguridad y Ciudadanía Digital'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Sesgo de Autoridad: confiar ciegamente en la fluidez del texto lleva a reproducir errores.",
+        "B": "Clave correcta: la IA es un apoyo que requiere verificación humana en fuentes reales y pensamiento crítico.",
+        "C": "Falsa Dicotomía: rechaza toda herramienta en lugar de usarla con criterio.",
+        "D": "Uso Pasivo: anula la responsabilidad intelectual del estudiante."
+      },
+      "tipologia_trampas": "A: Sesgo de Autoridad | B: CLAVE | C: Falsa Dicotomía | D: Uso Pasivo",
+      "analisis_evaluador": {
+        "A": "Promueve confianza acrítica en sistemas automáticos.",
+        "B": "Integra uso productivo de IA con verificación y criterio humano.",
+        "C": "Adopta una postura extrema de rechazo tecnológico.",
+        "D": "Valida la reproducción acrítica de errores."
+      },
+      "impacto_directivo": "Cerrar la prueba consolidando autonomía intelectual y verificación frente a la IA.",
+      "guia_acudiente": "Converse sobre cómo la tecnología ayuda más cuando uno piensa, pregunta y verifica.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    }
+  ]
+}

@@ -596,6 +596,7 @@ export interface Database {
           email: string;
           telefono: string | null;
           colegio: string | null;
+          grado: number | null;
           notificado: boolean;
           notificado_en: string | null;
           profile_id: string | null;
@@ -607,6 +608,7 @@ export interface Database {
           email: string;
           telefono?: string | null;
           colegio?: string | null;
+          grado?: number | null;
           notificado?: boolean;
           notificado_en?: string | null;
           profile_id?: string | null;
@@ -618,6 +620,7 @@ export interface Database {
           email?: string;
           telefono?: string | null;
           colegio?: string | null;
+          grado?: number | null;
           notificado?: boolean;
           notificado_en?: string | null;
           profile_id?: string | null;

@@ -6,6 +6,7 @@ import {
   type IncidenciaPrueba,
   type RespuestasPrueba,
 } from "@/lib/prueba-gratuita/estado";
+import { gradoPrueba } from "@/lib/prueba-gratuita/types";
 
 async function getPostulantes(): Promise<PostulanteAdminRow[]> {
   const admin = createAdminClient();
@@ -25,10 +26,10 @@ async function getPostulantes(): Promise<PostulanteAdminRow[]> {
     : { data: [] };
   const pruebaPorPerfil = new Map((pruebas ?? []).map((p) => [p.profile_id, p]));
 
-  function resumenPrueba(profileId: string | null): PostulanteAdminRow["prueba"] {
+  function resumenPrueba(profileId: string | null, grado: number | null): PostulanteAdminRow["prueba"] {
     const prueba = profileId ? pruebaPorPerfil.get(profileId) : undefined;
     if (!prueba) return null;
-    const informe = calcularInforme(prueba.respuestas as RespuestasPrueba);
+    const informe = calcularInforme(prueba.respuestas as RespuestasPrueba, gradoPrueba(grado));
     const correctas = informe.reduce((acc, m) => acc + m.correctas, 0);
     const total = informe.reduce((acc, m) => acc + m.total, 0);
     const incidencias = resumirIncidencias((prueba.incidencias ?? []) as unknown as IncidenciaPrueba[]);
@@ -46,10 +47,11 @@ async function getPostulantes(): Promise<PostulanteAdminRow[]> {
     nombre: p.nombre,
     email: p.email,
     telefono: p.telefono,
+    grado: p.grado,
     colegio: p.colegio,
     notificado: p.notificado,
     notificadoEn: p.notificado_en,
-    prueba: resumenPrueba(p.profile_id),
+    prueba: resumenPrueba(p.profile_id, p.grado),
   }));
 }
 

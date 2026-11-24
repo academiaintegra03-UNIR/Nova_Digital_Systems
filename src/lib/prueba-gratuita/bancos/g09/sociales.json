@@ -1,0 +1,857 @@
+{
+  "banco": "Estandarizado G09 P1 2026",
+  "materia": "Sociales y Ciudadanas",
+  "cantidad_preguntas": 12,
+  "cantidad_recursos_visuales": 4,
+  "recursos_visuales": [
+    {
+      "recurso_id": "COMIC-G09-P1-B2",
+      "materia": "Sociales y Ciudadanas",
+      "items": "#21-#22",
+      "tipo": "Cómic de apertura (4 viñetas)",
+      "formato": "1:1",
+      "url_drive": "https://drive.google.com/file/d/1hzpdg3quLWfUdpNrXQGd4_sULGG_WDTT/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B2.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B2.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-SOC-013",
+      "materia": "Sociales y Ciudadanas",
+      "items": "#13-#14",
+      "tipo": "Gráfico comparativo histórico (barras agrupadas)",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1qoZGU8HWNgRFEBUa1F1LsKn-InaNCtLr/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-013.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-SOC-013.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-SOC-016",
+      "materia": "Sociales y Ciudadanas",
+      "items": "#16-#17",
+      "tipo": "Infografía comparativa económica (barras horizontales)",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/127ovqveKVFQ5DwziAL94VIAAVtSCTshV/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-016.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-SOC-016.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-CIU-020",
+      "materia": "Sociales y Ciudadanas",
+      "items": "#20",
+      "tipo": "Infografía de presupuesto participativo (tarjetas comparativas)",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1Nt3G869aNFg3diYWIIugnNBDaPwc8w0B/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CIU-020.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CIU-020.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "NS-G09-P1-SOC-011",
+      "orden_prueba": 11.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-SOC-11",
+      "recurso_visual": null,
+      "contexto": "Entre 1958 y 1974 rigió en Colombia el Frente Nacional, un pacto político mediante el cual los partidos Liberal y Conservador acordaron alternarse la Presidencia de la República cada cuatro años y repartirse por partes iguales los cargos en el Congreso, las gobernaciones y las entidades públicas. Aunque este acuerdo redujo la confrontación armada directa entre ambos partidos tradicionales, impidió que otros movimientos políticos accedieran al poder electoral con igualdad de condiciones.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "De acuerdo con el contexto, ¿cuál fue una consecuencia política directa del pacto del Frente Nacional?",
+      "opciones": {
+        "A": "Permitió la participación equitativa de partidos indígenas y obreros en el Congreso.",
+        "B": "Eliminó de manera definitiva todos los conflictos armados en las zonas rurales del país.",
+        "C": "Limitó la competencia democrática al excluir de hecho a fuerzas políticas distintas a las tradicionales.",
+        "D": "Sustituyó las elecciones presidenciales por nombramientos vitalicios realizados por las cortes."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Relaciones espaciales, ambientales, históricas y culturales]: \"Identifico y comparo algunos de los procesos políticos, económicos y ambientales que tuvieron lugar en Colombia y el mundo en los siglos XIX, XX y XXI.\"",
+        "Componente": "Historia y Cultura",
+        "Competencia": "Pensamiento Social",
+        "Afirmacion": "Comprende procesos propios de 'Pensamiento Social' en el componente historia y cultura.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: De acuerdo con el contexto, ¿cuál fue una consecuencia política directa del pacto del Frente Nacional.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-SOC-011) respondiendo a: De acuerdo con el contexto, ¿cuál fue una consecuencia política directa del pacto del Frente Nacional."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: De acuerdo con el contexto, ¿cuál fue una consecuencia política directa del pacto del Frente Nacional?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Social'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Lógica: contradice el contexto, que señala la exclusión de otros movimientos políticos.",
+        "B": "Sobregeneralización: exagera la reducción de la confrontación bipartidista como si hubiera eliminado todo conflicto armado rural.",
+        "C": "Clave correcta: el pacto reservó la alternancia presidencial y los cargos públicos a liberales y conservadores, restringiendo a terceras fuerzas.",
+        "D": "Anacronismo / Error Factual: las elecciones continuaron cada cuatro años, aunque restringidas al acuerdo bipartidista."
+      },
+      "tipologia_trampas": "A: Inversión Lógica | B: Sobregeneralización | C: CLAVE | D: Anacronismo / Error Factual",
+      "analisis_evaluador": {
+        "A": "Invierte el efecto de exclusión mencionado al final del texto.",
+        "B": "Extiende el cese de pugna bipartidista a toda violencia rural.",
+        "C": "Comprende la relación entre alternancia pactada y restricción democrática.",
+        "D": "Inventa una figura inexistente (nombramientos vitalicios por cortes)."
+      },
+      "impacto_directivo": "Reforzar análisis de efectos políticos de acuerdos institucionales en historia de Colombia del siglo XX.",
+      "guia_acudiente": "Converse con su acudido sobre por qué un acuerdo que busca paz entre dos grupos puede dejar por fuera a otros sectores de la sociedad.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-SOC-012",
+      "orden_prueba": 12.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-SOC-12",
+      "recurso_visual": null,
+      "contexto": "En varias cordilleras andinas, la expansión de cultivos comerciales y ganadería por encima de los 3.200 metros sobre el nivel del mar ha transformado ecosistemas de páramo, esenciales para captar y regular el agua que abastece a millones de habitantes en los valles. Cuando el Estado delimita estos territorios como zonas de protección ambiental y restringe la actividad agropecuaria, las familias campesinas que llevan décadas habitando la zona advierten que pierden su único sustento económico sin contar con alternativas productivas claras.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuál de las siguientes situaciones explica mejor el conflicto socioambiental descrito en el texto?",
+      "opciones": {
+        "A": "La tensión entre la conservación de fuentes hídricas estratégicas y el derecho al sustento de comunidades rurales locales.",
+        "B": "El desacuerdo entre empresas mineras extranjeras y turistas sobre el cobro de entradas a los parques naturales.",
+        "C": "La falta de lluvias en las cordilleras provocada por el traslado masivo de campesinos hacia las ciudades.",
+        "D": "La negativa de los habitantes urbanos a pagar el servicio de acueducto para financiar cultivos de papa."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Relaciones espaciales, ambientales, históricas y culturales]: \"Identifico y comparo algunos de los procesos políticos, económicos y ambientales que tuvieron lugar en Colombia y el mundo en los siglos XIX, XX y XXI.\"",
+        "Componente": "Espacio, Territorio, Ambiente y Población",
+        "Competencia": "Interpretación y Análisis de Perspectivas",
+        "Afirmacion": "Analiza procesos propios de 'Interpretación y Análisis de Perspectivas' en el componente espacio, territorio, ambiente y población.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Cuál de las siguientes situaciones explica mejor el conflicto socioambiental descrito en el texto.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-SOC-012) respondiendo a: Cuál de las siguientes situaciones explica mejor el conflicto socioambiental descrito en el texto."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: ¿Cuál de las siguientes situaciones explica mejor el conflicto socioambiental descrito en el texto?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Interpretación y Análisis de Perspectivas'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: sintetiza los dos intereses legítimos en conflicto: protección del agua del páramo y subsistencia campesina.",
+        "B": "Error de Campo Semántico: introduce actores (mineras y turistas) que no aparecen en la situación planteada.",
+        "C": "Inversión Causal: atribuye la crisis hídrica a una migración urbana no mencionada.",
+        "D": "Alucinación / Sesgo de Datos: inventa un conflicto tarifario urbano ajeno al texto."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Campo Semántico | C: Inversión Causal | D: Alucinación / Sesgo de Datos",
+      "analisis_evaluador": {
+        "A": "Identifica la tensión estructural entre conservación ambiental y economía campesina.",
+        "B": "Desplaza el conflicto hacia actores externos no presentes en el caso.",
+        "C": "Confunde causa y consecuencia territorial.",
+        "D": "Introduce supuestos económicos sin respaldo textual."
+      },
+      "impacto_directivo": "Trabajar casos de ordenamiento territorial y conflictos socioambientales en ecosistemas estratégicos.",
+      "guia_acudiente": "Pregúntele cómo se puede proteger el agua de los páramos sin dejar desamparadas a las familias que viven allí.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-SOC-013",
+      "orden_prueba": 13.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-SOC-013",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-SOC-013",
+        "materia": "Sociales y Ciudadanas",
+        "items": "#13-#14",
+        "tipo": "Gráfico comparativo histórico (barras agrupadas)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1qoZGU8HWNgRFEBUa1F1LsKn-InaNCtLr/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-013.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-SOC-013.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-013.jpg]\n\nObserva el recurso gráfico sobre la evolución porcentual de la población urbana y rural en Colombia entre 1938 y 2005.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-013.jpg"
+      ],
+      "enunciado": "Según el gráfico, ¿entre qué años censales la población urbana superó por primera vez a la población rural?",
+      "opciones": {
+        "A": "Entre 1938 y 1951.",
+        "B": "Entre 1964 y 1985.",
+        "C": "Entre 1985 y 2005.",
+        "D": "Entre 1951 y 1964."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Relaciones espaciales, ambientales, históricas y culturales]: \"Identifico y comparo algunos de los procesos políticos, económicos y ambientales que tuvieron lugar en Colombia y el mundo en los siglos XIX, XX y XXI.\"",
+        "Componente": "Espacio, Territorio, Ambiente y Población",
+        "Competencia": "Pensamiento Social",
+        "Afirmacion": "Comprende procesos propios de 'Pensamiento Social' en el componente espacio, territorio, ambiente y población.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según el gráfico, ¿entre qué años censales la población urbana superó por primera vez a la población rural.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-SOC-013) respondiendo a: Según el gráfico, ¿entre qué años censales la población urbana superó por primera vez a la población rural."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según el gráfico, ¿entre qué años censales la población urbana superó por primera vez a la población rural?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Social'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Lectura Literal Imprecisa: en 1951 la población rural (61 %) aún superaba a la urbana (39 %).",
+        "B": "Error de Lectura Temporal: en 1964 la urbana ya era mayoritaria (52 % frente a 48 %).",
+        "C": "Error de Lectura Temporal: para 1985 la urbana ya duplicaba a la rural (67 % frente a 33 %).",
+        "D": "Clave correcta: en 1951 la población urbana era 39 % (minoritaria) y en 1964 alcanzó 52 % (mayoritaria)."
+      },
+      "tipologia_trampas": "A: Lectura Literal Imprecisa | B: Error de Lectura Temporal | C: Error de Lectura Temporal | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "No verifica que en 1951 la serie rural sigue siendo superior.",
+        "B": "Ubica el cruce en el intervalo posterior al cambio real.",
+        "C": "Confunde el período de mayor brecha con el de cruce.",
+        "D": "Lee con precisión el punto de inflexión entre 1951 y 1964."
+      },
+      "impacto_directivo": "Consolidar lectura de series históricas en gráficos comparativos.",
+      "guia_acudiente": "Pídale que señale en qué año la barra o línea urbana pasa por encima del 50 %.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-SOC-014",
+      "orden_prueba": 14.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-SOC-013",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-SOC-013",
+        "materia": "Sociales y Ciudadanas",
+        "items": "#13-#14",
+        "tipo": "Gráfico comparativo histórico (barras agrupadas)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1qoZGU8HWNgRFEBUa1F1LsKn-InaNCtLr/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-013.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-SOC-013.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-013.jpg]\n\nAdemás de los datos del gráfico sobre urbanización (1938-2005), estudios históricos señalan que a mediados del siglo XX coincidieron la instalación de fábricas en las principales ciudades, la expansión de vías de comunicación y fuertes episodios de violencia bipartidista en zonas rurales.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-013.jpg"
+      ],
+      "enunciado": "¿Cómo se relacionan estos procesos históricos con la tendencia mostrada en el gráfico entre 1951 y 1985?",
+      "opciones": {
+        "A": "Explican por qué la población rural creció más rápido que la urbana al aumentar el empleo agrícola.",
+        "B": "Explican el acelerado traslado de habitantes del campo hacia las ciudades por búsqueda de seguridad y empleo urbano.",
+        "C": "Demuestran que la industrialización frenó el crecimiento de las ciudades al mantener a toda la población en el campo.",
+        "D": "Prueban que las ciudades perdieron habitantes debido a la construcción de carreteras intermunicipales."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Relaciones espaciales, ambientales, históricas y culturales]: \"Identifico y comparo algunos de los procesos políticos, económicos y ambientales que tuvieron lugar en Colombia y el mundo en los siglos XIX, XX y XXI.\"",
+        "Componente": "Historia y Cultura",
+        "Competencia": "Pensamiento Reflexivo y Sistémico",
+        "Afirmacion": "Analiza procesos propios de 'Pensamiento Reflexivo y Sistémico' en el componente historia y cultura.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Cómo se relacionan estos procesos históricos con la tendencia mostrada en el gráfico entre 1951 y 1985.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-SOC-014) respondiendo a: Cómo se relacionan estos procesos históricos con la tendencia mostrada en el gráfico entre 1951 y 1985."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: ¿Cómo se relacionan estos procesos históricos con la tendencia mostrada en el gráfico entre 1951 y 1985?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Reflexivo y Sistémico'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Causal/Visual: el gráfico muestra descenso continuo de la proporción rural, no crecimiento.",
+        "B": "Clave correcta: el salto urbano del 39 % (1951) al 67 % (1985) se explica por la atracción laboral industrial y el desplazamiento causado por la violencia rural.",
+        "C": "Inversión Lógica: contradice tanto el gráfico como el efecto atractor de la industria urbana.",
+        "D": "Correlación-Causalidad Errónea: asocia carreteras con despoblamiento urbano sin respaldo en los datos."
+      },
+      "tipologia_trampas": "A: Inversión Causal/Visual | B: CLAVE | C: Inversión Lógica | D: Correlación-Causalidad Errónea",
+      "analisis_evaluador": {
+        "A": "Contradice la tendencia descendente de la población rural en el gráfico.",
+        "B": "Integra evidencia gráfica cuantitativa con multicausalidad histórica.",
+        "C": "Invierte el efecto de la industrialización sobre la urbanización.",
+        "D": "Formula una relación causal opuesta a los datos censales."
+      },
+      "impacto_directivo": "Integrar lectura estadística demográfica con procesos históricos multicausales.",
+      "guia_acudiente": "Converse sobre cómo las oportunidades de trabajo y la seguridad influyen en que las familias migren del campo a la ciudad.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CIU-015",
+      "orden_prueba": 15.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-CIU-15",
+      "recurso_visual": null,
+      "contexto": "La Constitución Política de 1991 definió a Colombia como un Estado Social de Derecho, pluralista y participativo. A diferencia de la Constitución de 1886, que promovía una visión cultural homogénea, la carta de 1991 reconoció explícitamente la diversidad étnica y cultural de la nación y creó mecanismos como la acción de tutela para que cualquier persona proteja sus derechos fundamentales ante un juez.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuál de las siguientes situaciones refleja de forma directa el cambio constitucional introducido en 1991?",
+      "opciones": {
+        "A": "Un municipio prohíbe enseñar lenguas indígenas en las escuelas para unificar el idioma nacional.",
+        "B": "Un ciudadano debe esperar cinco años a que el Congreso apruebe una ley especial antes de reclamar su derecho a la salud.",
+        "C": "Una comunidad afrodescendiente exige respeto a su autonomía cultural y un paciente acude a la tutela por atención médica urgente.",
+        "D": "El presidente disuelve las alcaldías locales para centralizar todas las decisiones culturales en la capital."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Convivencia, participación democrática y pluralidad]: \"Participo o lidero iniciativas democráticas en mi medio escolar o en mi comunidad, con criterios de justicia, solidaridad y equidad, y en defensa de los derechos fundamentales.\"",
+        "Componente": "Constitución y Democracia",
+        "Competencia": "Pensamiento Social",
+        "Afirmacion": "Aplica procesos propios de 'Pensamiento Social' en el componente constitución y democracia.",
+        "Evidencia": "Aplica información, relaciones o criterios del estímulo en nivel bajo para responder a: Cuál de las siguientes situaciones refleja de forma directa el cambio constitucional introducido en 1991.",
+        "Tarea": "Aplicar la respuesta correcta en el estímulo (NS-G09-P1-CIU-015) respondiendo a: Cuál de las siguientes situaciones refleja de forma directa el cambio constitucional introducido en 1991."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Cuál de las siguientes situaciones refleja de forma directa el cambio constitucional introducido en 1991?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Social'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Anacronismo: corresponde al modelo centralista y culturalmente homogéneo anterior a 1991.",
+        "B": "Error de Procedimiento: la tutela es un mecanismo ágil e inmediato, contrario a esperar leyes del Congreso.",
+        "C": "Clave correcta: ejemplifica tanto el reconocimiento de la diversidad étnica y cultural como el uso de la acción de tutela.",
+        "D": "Inversión Lógica: contradice la descentralización y el pluralismo de la Constitución de 1991."
+      },
+      "tipologia_trampas": "A: Anacronismo | B: Error de Procedimiento | C: CLAVE | D: Inversión Lógica",
+      "analisis_evaluador": {
+        "A": "Confunde el modelo de 1886 con los principios pluralistas de 1991.",
+        "B": "Desconoce la inmediatez de la acción de tutela.",
+        "C": "Aplica correctamente los principios de diversidad y protección de derechos de 1991.",
+        "D": "Asocia la carta de 1991 con centralización autoritaria."
+      },
+      "impacto_directivo": "Afianzar comprensión práctica de los principios del Estado Social de Derecho.",
+      "guia_acudiente": "Pregúntele para qué sirve la acción de tutela en la vida cotidiana de una familia.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-SOC-016",
+      "orden_prueba": 16.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-SOC-016",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-SOC-016",
+        "materia": "Sociales y Ciudadanas",
+        "items": "#16-#17",
+        "tipo": "Infografía comparativa económica (barras horizontales)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/127ovqveKVFQ5DwziAL94VIAAVtSCTshV/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-016.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-SOC-016.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-016.jpg]\n\nObserva la infografía sobre el comercio exterior de la región del Valle del Sol durante el año 2024 (valores en millones de dólares).",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-016.jpg"
+      ],
+      "enunciado": "A partir de los datos de la infografía, ¿qué conclusión describe con exactitud la balanza comercial de la región en 2024?",
+      "opciones": {
+        "A": "La región obtuvo un superávit comercial porque exportó más manufacturas que maquinaria.",
+        "B": "Las exportaciones digitales superaron ampliamente a las importaciones de alimentos procesados.",
+        "C": "La balanza comercial quedó equilibrada porque ambos totales sumaron exactamente 1.000 millones USD.",
+        "D": "La región tuvo déficit de 100 millones y sus ventas externas fueron sobre todo bienes primarios."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Relaciones espaciales, ambientales, históricas y culturales]: \"Identifico y comparo algunos de los procesos políticos, económicos y ambientales que tuvieron lugar en Colombia y el mundo en los siglos XIX, XX y XXI.\"",
+        "Componente": "Economía y Globalización",
+        "Competencia": "Pensamiento Social",
+        "Afirmacion": "Analiza procesos propios de 'Pensamiento Social' en el componente economía y globalización.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: A partir de los datos de la infografía, ¿qué conclusión describe con exactitud la balanza comercial de la región en 2024.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-SOC-016) respondiendo a: A partir de los datos de la infografía, ¿qué conclusión describe con exactitud la balanza comercial de la región en 2024."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: A partir de los datos de la infografía, ¿qué conclusión describe con exactitud la balanza comercial de la región en 2024?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Social'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento/Lectura: exportaciones (1.000 M) fueron menores que importaciones (1.100 M), por lo que no hay superávit.",
+        "B": "Lectura Literal Errónea: servicios digitales (60 M) fue menor que alimentos procesados (150 M).",
+        "C": "Alucinación / Sesgo de Datos: ignora que el total de importaciones asciende a 1.100 millones.",
+        "D": "Clave correcta: 1.000 M exportados frente a 1.100 M importados generan déficit de 100 M; café, frutas y minerales suman 800 M (80 %)."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento/Lectura | B: Lectura Literal Errónea | C: Alucinación / Sesgo de Datos | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Invierte la relación entre exportaciones e importaciones.",
+        "B": "Compara erróneamente los valores de las barras.",
+        "C": "No suma correctamente los rubros de importación.",
+        "D": "Calcula el saldo comercial y caracteriza la estructura exportadora."
+      },
+      "impacto_directivo": "Fortalecer análisis cuantitativo de balanza comercial y estructura productiva.",
+      "guia_acudiente": "Pídale sumar ambos lados de la gráfica para verificar si entra más dinero del que sale.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-SOC-017",
+      "orden_prueba": 17.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-SOC-016",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-SOC-016",
+        "materia": "Sociales y Ciudadanas",
+        "items": "#16-#17",
+        "tipo": "Infografía comparativa económica (barras horizontales)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/127ovqveKVFQ5DwziAL94VIAAVtSCTshV/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-016.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-SOC-016.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-016.jpg]\n\nCon base en la misma infografía comercial del Valle del Sol (2024), el Consejo Regional propone financiar toda la inversión pública de los próximos cinco años exclusivamente con las regalías de minerales y los ingresos del café, sin impulsar manufacturas ni servicios.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-SOC-016.jpg"
+      ],
+      "enunciado": "¿Cuál es la principal vulnerabilidad económica de esa propuesta frente a la estructura mostrada en el gráfico?",
+      "opciones": {
+        "A": "Dejar el presupuesto expuesto a caídas de precios externos mientras sigue importando tecnología.",
+        "B": "Impedir que los agricultores vendan alimentos procesados al elevar el valor de la maquinaria.",
+        "C": "Lograr que los servicios digitales reemplacen por completo las ventas de minerales a corto plazo.",
+        "D": "Eliminar la compra externa de insumos químicos al concentrar la inversión en el sector cafetero."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Relaciones espaciales, ambientales, históricas y culturales]: \"Identifico y comparo algunos de los procesos políticos, económicos y ambientales que tuvieron lugar en Colombia y el mundo en los siglos XIX, XX y XXI.\"",
+        "Componente": "Economía y Globalización",
+        "Competencia": "Pensamiento Reflexivo y Sistémico",
+        "Afirmacion": "Evalúa procesos propios de 'Pensamiento Reflexivo y Sistémico' en el componente economía y globalización.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Cuál es la principal vulnerabilidad económica de esa propuesta frente a la estructura mostrada en el gráfico.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-SOC-017) respondiendo a: Cuál es la principal vulnerabilidad económica de esa propuesta frente a la estructura mostrada en el gráfico."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: ¿Cuál es la principal vulnerabilidad económica de esa propuesta frente a la estructura mostrada en el gráfico?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Reflexivo y Sistémico'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: la alta concentración en bienes primarios (80 %) junto con importación de maquinaria e insumos (750 M) hace vulnerable la economía ante fluctuaciones externas.",
+        "B": "Error de Campo Semántico: confunde importación de bienes procesados con prohibición de ventas agrícolas locales.",
+        "C": "Inversión Lógica: contradice la propuesta de no impulsar servicios ni manufacturas.",
+        "D": "Falsa Dicotomía / Error Causal: financiar el presupuesto con café no elimina la demanda industrial de insumos químicos."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Campo Semántico | C: Inversión Lógica | D: Falsa Dicotomía / Error Causal",
+      "analisis_evaluador": {
+        "A": "Evalúa riesgos sistémicos de reprimarización y dependencia tecnológica.",
+        "B": "Confunde comercio exterior con regulación de mercados locales.",
+        "C": "Contradice el enunciado de la política propuesta.",
+        "D": "Asume un reemplazo productivo inexistente."
+      },
+      "impacto_directivo": "Promover evaluación crítica de políticas de diversificación productiva en 9.°.",
+      "guia_acudiente": "Converse sobre por qué depender de un solo producto (como en una familia con una sola fuente de ingresos) aumenta el riesgo económico.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CIU-018",
+      "orden_prueba": 18.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-CIU-18",
+      "recurso_visual": null,
+      "contexto": "Mateo, un estudiante sordo de noveno grado, recibe la notificación de su colegio público indicando que no le asignarán intérprete de lengua de señas durante el año escolar por falta de presupuesto interno. Su familia ya presentó un reclamo por escrito ante la rectoría hace veinte días sin obtener solución efectiva y las clases ya comenzaron.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Qué mecanismo constitucional es el más adecuado para que la familia proteja de manera urgente el derecho a la educación e igualdad del estudiante?",
+      "opciones": {
+        "A": "Un referendo aprobatorio convocado ante la Registraduría municipal.",
+        "B": "Una acción de tutela ante un juez por vulneración de derechos fundamentales.",
+        "C": "Una moción de censura presentada por los padres contra el consejo estudiantil.",
+        "D": "Una consulta popular para reformar el manual de convivencia del país."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Convivencia, participación democrática y pluralidad]: \"Participo o lidero iniciativas democráticas en mi medio escolar o en mi comunidad, con criterios de justicia, solidaridad y equidad, y en defensa de los derechos fundamentales.\"",
+        "Componente": "Constitución y Democracia",
+        "Competencia": "Pensamiento Social",
+        "Afirmacion": "Aplica procesos propios de 'Pensamiento Social' en el componente constitución y democracia.",
+        "Evidencia": "Aplica información, relaciones o criterios del estímulo en nivel bajo para responder a: Qué mecanismo constitucional es el más adecuado para que la familia proteja de manera urgente el derecho a la educación e igualdad del estudiante.",
+        "Tarea": "Aplicar la respuesta correcta en el estímulo (NS-G09-P1-CIU-018) respondiendo a: Qué mecanismo constitucional es el más adecuado para que la familia proteja de manera urgente el derecho a la educación e igualdad del estudiante."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Qué mecanismo constitucional es el más adecuado para que la familia proteja de manera urgente el derecho a la educación e igualdad del estudiante?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Social'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: el referendo sirve para aprobar o derogar normas, no para proteger derechos individuales urgentes.",
+        "B": "Clave correcta: la acción de tutela procede de forma preferente y sumaria ante la vulneración inmediata de derechos fundamentales como la educación inclusiva.",
+        "C": "Error de Procedimiento: la moción de censura es un control político legislativo sobre ministros o secretarios, no aplica a un colegio ni protege derechos urgentes.",
+        "D": "Sobregeneralización: la consulta popular decide asuntos de interés general territorial, no casos individuales."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: CLAVE | C: Error de Procedimiento | D: Sobregeneralización",
+      "analisis_evaluador": {
+        "A": "Confunde mecanismos de participación normativa con acciones judiciales.",
+        "B": "Selecciona el mecanismo constitucional idóneo para protección inmediata.",
+        "C": "Aplica una figura de control político legislativo fuera de contexto.",
+        "D": "Confunde un caso individual con una consulta territorial."
+      },
+      "impacto_directivo": "Asegurar diferenciación entre mecanismos de participación y acciones de protección de derechos.",
+      "guia_acudiente": "Repase en casa la diferencia entre votar una iniciativa (participación) y acudir a un juez por un derecho vulnerado (tutela).",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CIU-019",
+      "orden_prueba": 19.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-CIU-19",
+      "recurso_visual": null,
+      "contexto": "En el centro de una ciudad, la alcaldía planea despejar los andenes ocupados por 120 vendedores informales para recuperar el espacio público y facilitar el paso de peatones y personas con movilidad reducida. Los comerciantes formales apoyan el desalojo inmediato argumentando competencia desleal por no pagar arriendos ni impuestos. Por su parte, los vendedores informales rechazan la medida porque no tienen otra fuente de ingreso y señalan que las reubicaciones anteriores en bodegas lejanas los dejaron sin clientes.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuál de las siguientes alternativas aborda el conflicto buscando conciliar los derechos e intereses de los actores involucrados?",
+      "opciones": {
+        "A": "Autorizar el desalojo nocturno con fuerza pública sin ofrecer alternativas económicas a los vendedores.",
+        "B": "Permitir que los vendedores ocupen también los carriles vehiculares para evitar enfrentamientos con los peatones.",
+        "C": "Cerrar todos los locales comerciales formales los fines de semana para equilibrar las ventas con el sector informal.",
+        "D": "Concertar zonas peatonales habilitadas de alto flujo y programas de formalización gradual mientras se despejan los andenes."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Convivencia, participación democrática y pluralidad]: \"Participo o lidero iniciativas democráticas en mi medio escolar o en mi comunidad, con criterios de justicia, solidaridad y equidad, y en defensa de los derechos fundamentales.\"",
+        "Componente": "Convivencia y Paz",
+        "Competencia": "Interpretación y Análisis de Perspectivas",
+        "Afirmacion": "Evalúa procesos propios de 'Interpretación y Análisis de Perspectivas' en el componente convivencia y paz.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Cuál de las siguientes alternativas aborda el conflicto buscando conciliar los derechos e intereses de los actores involucrados.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CIU-019) respondiendo a: Cuál de las siguientes alternativas aborda el conflicto buscando conciliar los derechos e intereses de los actores involucrados."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: ¿Cuál de las siguientes alternativas aborda el conflicto buscando conciliar los derechos e intereses de los actores involucrados?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Interpretación y Análisis de Perspectivas'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Falsa Dicotomía / Exclusión: prioriza un solo interés (espacio público) vulnerando el mínimo vital de los vendedores.",
+        "B": "Error de Campo Semántico / Lógico: agrava el problema de movilidad y seguridad vial.",
+        "C": "Inversión Lógica: perjudica al sector formal sin resolver la recuperación de andenes.",
+        "D": "Clave correcta: protege la movilidad peatonal en andenes y ofrece reubicación viable con tránsito hacia la formalización."
+      },
+      "tipologia_trampas": "A: Falsa Dicotomía / Exclusión | B: Error de Campo Semántico / Lógico | C: Inversión Lógica | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Opta por una salida punitiva que ignora el derecho al trabajo.",
+        "B": "Traslada el conflicto a otro espacio crítico.",
+        "C": "Propone una sanción arbitraria contra un actor.",
+        "D": "Integra múltiples perspectivas en una solución constitucionalmente equilibrada."
+      },
+      "impacto_directivo": "Desarrollar competencias de multiperspectivismo y resolución pacífica de conflictos urbanos.",
+      "guia_acudiente": "Pregúntele cómo se pueden respetar al mismo tiempo el derecho a caminar seguro y el derecho a trabajar.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CIU-020",
+      "orden_prueba": 20.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-CIU-020",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-CIU-020",
+        "materia": "Sociales y Ciudadanas",
+        "items": "#20",
+        "tipo": "Infografía de presupuesto participativo (tarjetas comparativas)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1Nt3G869aNFg3diYWIIugnNBDaPwc8w0B/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CIU-020.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CIU-020.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CIU-020.jpg]\n\nLa Junta Administradora Local de la Comuna Norte dispone de un presupuesto total de 450 millones de pesos para ejecutar proyectos elegidos por la ciudadanía en 2025. Observa la infografía con los resultados de la votación, el costo y la población beneficiada por cada iniciativa.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CIU-020.jpg"
+      ],
+      "enunciado": "Si la Comuna decide ejecutar la mayor cantidad de proyectos posibles dentro del presupuesto de 450 millones y priorizando el mayor número total de habitantes beneficiados, ¿qué combinación debe elegir?",
+      "opciones": {
+        "A": "Cancha sintética cubierta e Iluminación solar de senderos.",
+        "B": "Reparación de puente peatonal escolar y Ampliación de red de acueducto veredal.",
+        "C": "Iluminación solar de senderos y Ampliación de red de acueducto veredal.",
+        "D": "Cancha sintética cubierta y Reparación de puente peatonal escolar."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Convivencia, participación democrática y pluralidad]: \"Participo o lidero iniciativas democráticas en mi medio escolar o en mi comunidad, con criterios de justicia, solidaridad y equidad, y en defensa de los derechos fundamentales.\"",
+        "Componente": "Constitución y Democracia",
+        "Competencia": "Pensamiento Reflexivo y Sistémico",
+        "Afirmacion": "Evalúa procesos propios de 'Pensamiento Reflexivo y Sistémico' en el componente constitución y democracia.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Si la Comuna decide ejecutar la mayor cantidad de proyectos posibles dentro del presupuesto de 450 millones y priorizando el mayor número total de habitantes beneficiados, ¿qué combinación debe elegir.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CIU-020) respondiendo a: Si la Comuna decide ejecutar la mayor cantidad de proyectos posibles dentro del presupuesto de 450 millones y priorizando el mayor número total de habitantes beneficiados, ¿qué combinación debe elegir."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: Si la Comuna decide ejecutar la mayor cantidad de proyectos posibles dentro del presupuesto de 450 millones y priorizando el mayor número total de habitantes beneficiados, ¿qué combinación debe elegir?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Reflexivo y Sistémico'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Alucinación / Error de Cálculo: suma $530 millones ($350M + $180M), excediendo el presupuesto máximo de $450 millones.",
+        "B": "Error de Procedimiento / Optimización: cuesta $460 millones ($220M + $240M), por lo que también supera el tope de $450 millones.",
+        "C": "Clave correcta: cuesta $420 millones ($180M + $240M <= $450M) y beneficia a 5.700 habitantes (3.200 + 2.500), superando cualquier otra combinación viable (como Iluminación + Puente = $400M y 5.000 hab.).",
+        "D": "Error de Cálculo: suma $570 millones ($350M + $220M), inviable presupuestalmente."
+      },
+      "tipologia_trampas": "A: Alucinación / Error de Cálculo | B: Error de Procedimiento / Optimización | C: CLAVE | D: Error de Cálculo",
+      "analisis_evaluador": {
+        "A": "Elige la opción más votada sin verificar la restricción presupuestal.",
+        "B": "Supera el presupuesto disponible por 10 millones.",
+        "C": "Verifica restricción presupuestal y maximiza población beneficiada.",
+        "D": "Ignora el tope financiero total de la comuna."
+      },
+      "impacto_directivo": "Fomentar toma de decisiones ciudadanas bajo restricciones reales de presupuesto y cobertura.",
+      "guia_acudiente": "Invítelo a sumar primero los costos antes de elegir, igual que en un presupuesto familiar.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CIU-021",
+      "orden_prueba": 21.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B2",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B2",
+        "materia": "Sociales y Ciudadanas",
+        "items": "#21-#22",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/1hzpdg3quLWfUdpNrXQGd4_sULGG_WDTT/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B2.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B2.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B2.jpg]\n\nObserva el CÓMIC DE APERTURA DEL BLOQUE 2 sobre el proyecto de corredor vial en la zona del humedal El Juncal.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B2.jpg"
+      ],
+      "enunciado": "Según los carteles y diálogos del cómic, ¿qué preocupación expresa el Comité Ambiental frente al trazado propuesto del corredor vial?",
+      "opciones": {
+        "A": "Que la vía sobre el humedal destruya el hábitat de aves y cause inundaciones.",
+        "B": "Que los buses intermunicipales reduzcan el tiempo de viaje de los trabajadores hacia el centro.",
+        "C": "Que la alcaldía cobre un peaje adicional a las bicicletas que circulan por el parque.",
+        "D": "Que los habitantes de la zona se nieguen a asistir a la audiencia pública convocada."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Convivencia, participación democrática y pluralidad]: \"Participo o lidero iniciativas democráticas en mi medio escolar o en mi comunidad, con criterios de justicia, solidaridad y equidad, y en defensa de los derechos fundamentales.\"",
+        "Componente": "Convivencia y Paz",
+        "Competencia": "Interpretación y Análisis de Perspectivas",
+        "Afirmacion": "Comprende procesos propios de 'Interpretación y Análisis de Perspectivas' en el componente convivencia y paz.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según los carteles y diálogos del cómic, ¿qué preocupación expresa el Comité Ambiental frente al trazado propuesto del corredor vial.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-CIU-021) respondiendo a: Según los carteles y diálogos del cómic, ¿qué preocupación expresa el Comité Ambiental frente al trazado propuesto del corredor vial."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según los carteles y diálogos del cómic, ¿qué preocupación expresa el Comité Ambiental frente al trazado propuesto del corredor vial?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Interpretación y Análisis de Perspectivas'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: recoge exactamente la postura expresada por el Comité Ambiental en el cómic.",
+        "B": "Error de Campo Semántico: esa es la razón de apoyo al corredor vial de otro actor, no la preocupación ambiental.",
+        "C": "Alucinación / Sesgo de Datos: no se menciona ningún peaje a bicicletas en el cómic.",
+        "D": "Inversión Lógica: en el cómic los actores participan activamente y Sofía propone revisar el mecanismo de audiencia."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Campo Semántico | C: Alucinación / Sesgo de Datos | D: Inversión Lógica",
+      "analisis_evaluador": {
+        "A": "Identifica fielmente el argumento ambiental representado en la escena.",
+        "B": "Confunde la postura de quienes defienden la obra con la del comité ambiental.",
+        "C": "Introduce información inexistente en la narrativa visual.",
+        "D": "Invierte la disposición participativa mostrada en las viñetas."
+      },
+      "impacto_directivo": "Ejercitar identificación de actores e intereses en debates cívicos locales.",
+      "guia_acudiente": "Pídale leer los carteles de cada grupo en la historieta y explicar qué defiende cada uno.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CIU-022",
+      "orden_prueba": 22.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 2.0,
+      "materia": "Sociales y Ciudadanas",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B2",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B2",
+        "materia": "Sociales y Ciudadanas",
+        "items": "#21-#22",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/1hzpdg3quLWfUdpNrXQGd4_sULGG_WDTT/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B2.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B2.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B2.jpg]\n\nRetoma el CÓMIC DE APERTURA DEL BLOQUE 2, donde Mateo pregunta cómo puede la comunidad incidir antes de que se firme la obra definitiva.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B2.jpg"
+      ],
+      "enunciado": "¿Por qué el diálogo de Sofía en la tercera viñeta destaca la importancia de exigir estudios técnicos y participación ciudadana previa?",
+      "opciones": {
+        "A": "Porque permite reemplazar las decisiones judiciales por votaciones informales en la calle.",
+        "B": "Porque facilita evaluar rutas alternativas y escuchar a los afectados antes de contratar.",
+        "C": "Porque obliga a suspender cualquier obra de transporte público en todo el municipio.",
+        "D": "Porque exime a la alcaldía de rendir cuentas sobre el uso de los recursos públicos."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Convivencia, participación democrática y pluralidad]: \"Participo o lidero iniciativas democráticas en mi medio escolar o en mi comunidad, con criterios de justicia, solidaridad y equidad, y en defensa de los derechos fundamentales.\"",
+        "Componente": "Constitución y Democracia",
+        "Competencia": "Pensamiento Reflexivo y Sistémico",
+        "Afirmacion": "Analiza procesos propios de 'Pensamiento Reflexivo y Sistémico' en el componente constitución y democracia.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Por qué el diálogo de Sofía en la tercera viñeta destaca la importancia de exigir estudios técnicos y participación ciudadana previa.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CIU-022) respondiendo a: Por qué el diálogo de Sofía en la tercera viñeta destaca la importancia de exigir estudios técnicos y participación ciudadana previa."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: ¿Por qué el diálogo de Sofía en la tercera viñeta destaca la importancia de exigir estudios técnicos y participación ciudadana previa?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Pensamiento Reflexivo y Sistémico'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: la participación previa no sustituye la función judicial sino que fortalece la planeación pública.",
+        "B": "Clave correcta: la consulta informada y los estudios técnicos previos permiten prevenir daños irreversibles y evaluar alternativas antes de comprometer recursos.",
+        "C": "Sobregeneralización: exigir estudios y diálogo busca mejorar o ajustar el proyecto, no prohibir todo transporte público.",
+        "D": "Inversión Lógica: la participación ciudadana fortalece la rendición de cuentas, no la elimina."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: CLAVE | C: Sobregeneralización | D: Inversión Lógica",
+      "analisis_evaluador": {
+        "A": "Confunde participación administrativa previa con decisiones judiciales.",
+        "B": "Comprende la función preventiva y democrática de la participación informada.",
+        "C": "Exagera el alcance de los estudios técnicos hacia una prohibición absoluta.",
+        "D": "Invierte el efecto de transparencia de los mecanismos ciudadanos."
+      },
+      "impacto_directivo": "Valorar el rol preventivo de los estudios ambientales y audiencias públicas en proyectos de infraestructura.",
+      "guia_acudiente": "Converse sobre por qué es mejor escuchar a los vecinos y revisar estudios antes de empezar una construcción.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    }
+  ]
+}

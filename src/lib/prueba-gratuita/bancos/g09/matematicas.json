@@ -1,0 +1,714 @@
+{
+  "banco": "Estandarizado G09 P1 2026",
+  "materia": "Matemáticas",
+  "cantidad_preguntas": 10,
+  "cantidad_recursos_visuales": 3,
+  "recursos_visuales": [
+    {
+      "recurso_id": "COMIC-G09-P1-B4",
+      "materia": "Matemáticas",
+      "items": "#55-#56",
+      "tipo": "Cómic de apertura (4 viñetas)",
+      "formato": "1:1",
+      "url_drive": "https://drive.google.com/file/d/14MXNniNKr4cuBmq9rOPg9VGxMxi33RP6/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B4.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B4.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-MAT-048",
+      "materia": "Matemáticas",
+      "items": "#48-#49",
+      "tipo": "Gráfico lineal cartesiano (costo vs distancia)",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/179At9AgrjVvJe7CP8K19N5JNDx_1S0vu/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-048.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-MAT-048.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-MAT-052",
+      "materia": "Matemáticas",
+      "items": "#52-#53",
+      "tipo": "Plano geométrico acotado de figura compuesta",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1KE7EYgNIif84xHDWNH--Xs1M7EwvG5D_/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-052.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-MAT-052.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "NS-G09-P1-MAT-047",
+      "orden_prueba": 47.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-MAT-47",
+      "recurso_visual": null,
+      "contexto": "En una biblioteca municipal hay 800 libros registrados en total. El 35 % corresponde a literatura, el 25 % a ciencias y el resto a historia y geografía.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuántos libros de la biblioteca corresponden a historia y geografía?",
+      "opciones": {
+        "A": "200 libros.",
+        "B": "280 libros.",
+        "C": "320 libros.",
+        "D": "480 libros."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Numérico - Variacional",
+        "Competencia": "Interpretación y representación",
+        "Afirmacion": "Aplica procesos propios de 'Interpretación y representación' en el componente numérico - variacional.",
+        "Evidencia": "Resuelve información, relaciones o criterios del estímulo en nivel bajo para responder a: Cuántos libros de la biblioteca corresponden a historia y geografía.",
+        "Tarea": "Calcular la respuesta correcta en el estímulo (NS-G09-P1-MAT-047) respondiendo a: Cuántos libros de la biblioteca corresponden a historia y geografía."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Cuántos libros de la biblioteca corresponden a historia y geografía?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Interpretación y representación'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: calcula únicamente el 25 % de 800 (ciencias = 200).",
+        "B": "Error de Procedimiento: calcula únicamente el 35 % de 800 (literatura = 280).",
+        "C": "Clave correcta: historia y geografía equivale a 100 % - (35 % + 25 %) = 40 %; el 40 % de 800 es 320 libros.",
+        "D": "Inversión Lógica: suma literatura y ciencias (60 % = 480) en lugar de hallar el complemento."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: Error de Procedimiento | C: CLAVE | D: Inversión Lógica",
+      "analisis_evaluador": {
+        "A": "Confunde el porcentaje de ciencias con el resto.",
+        "B": "Confunde el porcentaje de literatura con el resto.",
+        "C": "Calcula correctamente el porcentaje complementario y su cantidad.",
+        "D": "Suma los porcentajes dados sin restarlos del 100 %."
+      },
+      "impacto_directivo": "Consolidar cálculo de porcentajes complementarios en contextos cotidianos.",
+      "guia_acudiente": "Pídale restar primero los porcentajes conocidos de 100 % antes de multiplicar.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-048",
+      "orden_prueba": 48.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-MAT-048",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-MAT-048",
+        "materia": "Matemáticas",
+        "items": "#48-#49",
+        "tipo": "Gráfico lineal cartesiano (costo vs distancia)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/179At9AgrjVvJe7CP8K19N5JNDx_1S0vu/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-048.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-MAT-048.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-048.jpg]\n\nObserva el gráfico lineal del servicio comunitario de transporte de carga liviana, que relaciona la distancia recorrida (en kilómetros) con el costo total del viaje (en pesos).",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-048.jpg"
+      ],
+      "enunciado": "Según el gráfico, ¿cuál es el costo total de un viaje de 4 kilómetros?",
+      "opciones": {
+        "A": "$10.000.",
+        "B": "$7.000.",
+        "C": "$13.000.",
+        "D": "$4.000."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Numérico - Variacional",
+        "Competencia": "Interpretación y representación",
+        "Afirmacion": "Comprende procesos propios de 'Interpretación y representación' en el componente numérico - variacional.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según el gráfico, ¿cuál es el costo total de un viaje de 4 kilómetros.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-MAT-048) respondiendo a: Según el gráfico, ¿cuál es el costo total de un viaje de 4 kilómetros."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según el gráfico, ¿cuál es el costo total de un viaje de 4 kilómetros?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Interpretación y representación'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: el punto rotulado sobre la recta para x = 4 km corresponde a y = $10.000.",
+        "B": "Lectura Literal Imprecisa: $7.000 corresponde a 2 kilómetros.",
+        "C": "Lectura Literal Imprecisa: $13.000 corresponde a 6 kilómetros.",
+        "D": "Error de Lectura Gráfica: $4.000 es el valor inicial para 0 kilómetros."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Lectura Literal Imprecisa | C: Lectura Literal Imprecisa | D: Error de Lectura Gráfica",
+      "analisis_evaluador": {
+        "A": "Lee con precisión coordenadas en el plano cartesiano.",
+        "B": "Lee la coordenada de x = 2 km.",
+        "C": "Lee la coordenada de x = 6 km.",
+        "D": "Confunde el intercepto inicial con el valor en x = 4 km."
+      },
+      "impacto_directivo": "Afianzar lectura directa de funciones lineales en el plano cartesiano.",
+      "guia_acudiente": "Pídale ubicar 4 km en el eje horizontal y subir hasta la línea.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-049",
+      "orden_prueba": 49.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-MAT-048",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-MAT-048",
+        "materia": "Matemáticas",
+        "items": "#48-#49",
+        "tipo": "Gráfico lineal cartesiano (costo vs distancia)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/179At9AgrjVvJe7CP8K19N5JNDx_1S0vu/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-048.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-MAT-048.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-048.jpg]\n\nCon base en el mismo gráfico lineal del servicio de transporte (donde 0 km cuesta $4.000, 2 km cuesta $7.000, 4 km cuesta $10.000 y 6 km cuesta $13.000):",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-048.jpg"
+      ],
+      "enunciado": "¿Qué expresión modela el costo total C(x) en función de los x kilómetros recorridos y cuánto cuesta un viaje de 10 kilómetros?",
+      "opciones": {
+        "A": "C(x) = 4.000x + 1.500, y un viaje de 10 km cuesta $41.500.",
+        "B": "C(x) = 2.500x + 4.000, y un viaje de 10 km cuesta $29.000.",
+        "C": "C(x) = 1.500x, y un viaje de 10 km cuesta $15.000.",
+        "D": "C(x) = 1.500x + 4.000, y un viaje de 10 km cuesta $19.000."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Numérico - Variacional",
+        "Competencia": "Formulación y ejecución",
+        "Afirmacion": "Analiza procesos propios de 'Formulación y ejecución' en el componente numérico - variacional.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Qué expresión modela el costo total C(x) en función de los x kilómetros recorridos y cuánto cuesta un viaje de 10 kilómetros.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-MAT-049) respondiendo a: Qué expresión modela el costo total C(x) en función de los x kilómetros recorridos y cuánto cuesta un viaje de 10 kilómetros."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: ¿Qué expresión modela el costo total C(x) en función de los x kilómetros recorridos y cuánto cuesta un viaje de 10 kilómetros?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Formulación y ejecución'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión de Parámetros: intercambia la pendiente ($1.500/km) con el cargo fijo ($4.000).",
+        "B": "Error de Procedimiento: calcula mal la pendiente al restar valores sin dividir entre el incremento en x.",
+        "C": "Error de Lectura Gráfica: omite el cargo fijo inicial de $4.000 en x = 0.",
+        "D": "Clave correcta: la razón de cambio es (7.000 - 4.000)/2 = $1.500 por km y el intercepto es $4.000; para x = 10, C(10) = 1.500(10) + 4.000 = $19.000."
+      },
+      "tipologia_trampas": "A: Inversión de Parámetros | B: Error de Procedimiento | C: Error de Lectura Gráfica | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Intercambia pendiente e intercepto de la función lineal.",
+        "B": "Obtiene una pendiente errónea al no dividir entre Δx.",
+        "C": "Modela proporcionalidad directa ignorando el término independiente.",
+        "D": "Deduce correctamente la función afín y la evalúa para x = 10."
+      },
+      "impacto_directivo": "Fortalecer modelación algebraica de funciones lineales afines en 9.°.",
+      "guia_acudiente": "Converse sobre qué parte del cobro es fija (arranque) y qué parte sube por cada kilómetro.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-050",
+      "orden_prueba": 50.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-MAT-50",
+      "recurso_visual": null,
+      "contexto": "En la tienda escolar de un colegio, dos empanadas y un jugo natural cuestan $6.500 en total. Por otra parte, una empanada y un jugo natural cuestan $4.500 en total.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuál es el precio de una empanada y el de un jugo natural por separado?",
+      "opciones": {
+        "A": "Empanada $1.500 y jugo $3.000.",
+        "B": "Empanada $2.500 y jugo $2.000.",
+        "C": "Empanada $2.000 y jugo $2.500.",
+        "D": "Empanada $3.000 y jugo $1.500."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Numérico - Variacional",
+        "Competencia": "Formulación y ejecución",
+        "Afirmacion": "Aplica procesos propios de 'Formulación y ejecución' en el componente numérico - variacional.",
+        "Evidencia": "Resuelve información, relaciones o criterios del estímulo en nivel medio para responder a: Cuál es el precio de una empanada y el de un jugo natural por separado.",
+        "Tarea": "Calcular la respuesta correcta en el estímulo (NS-G09-P1-MAT-050) respondiendo a: Cuál es el precio de una empanada y el de un jugo natural por separado."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Cuál es el precio de una empanada y el de un jugo natural por separado?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Formulación y ejecución'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: cumple la segunda ecuación (1.500 + 3.000 = 4.500) pero no la primera (3.000 + 3.000 = 6.000).",
+        "B": "Inversión de Variables: invierte los valores de la empanada y del jugo.",
+        "C": "Clave correcta: al restar ambas compras, la diferencia ($6.500 - $4.500 = $2.000) corresponde a una empanada; luego el jugo vale $4.500 - $2.000 = $2.500.",
+        "D": "Error de Procedimiento: falla en la primera condición (6.000 + 1.500 = 7.500)."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: Inversión de Variables | C: CLAVE | D: Error de Procedimiento",
+      "analisis_evaluador": {
+        "A": "Verifica solo una de las dos ecuaciones del sistema.",
+        "B": "Invierte las incógnitas halladas.",
+        "C": "Resuelve correctamente el sistema 2×2 por reducción.",
+        "D": "Asigna valores arbitrarios que suman $4.500."
+      },
+      "impacto_directivo": "Consolidar resolución de sistemas de ecuaciones lineales 2×2.",
+      "guia_acudiente": "Pídale comparar las dos compras para ver qué producto extra explica los $2.000 de diferencia.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-051",
+      "orden_prueba": 51.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-MAT-51",
+      "recurso_visual": null,
+      "contexto": "Para reparar el techo de un salón escolar, se apoya una escalera recta sobre una pared vertical que forma un ángulo de 90° con el piso horizontal. La base de la escalera queda a 6 metros de la pared y la parte superior alcanza una altura de 8 metros sobre el piso.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuál es la longitud total de la escalera?",
+      "opciones": {
+        "A": "14 metros.",
+        "B": "10 metros.",
+        "C": "12 metros.",
+        "D": "48 metros."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Geométrico - Métrico",
+        "Competencia": "Formulación y ejecución",
+        "Afirmacion": "Aplica procesos propios de 'Formulación y ejecución' en el componente geométrico - métrico.",
+        "Evidencia": "Resuelve información, relaciones o criterios del estímulo en nivel bajo para responder a: Cuál es la longitud total de la escalera.",
+        "Tarea": "Calcular la respuesta correcta en el estímulo (NS-G09-P1-MAT-051) respondiendo a: Cuál es la longitud total de la escalera."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Cuál es la longitud total de la escalera?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Formulación y ejecución'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: suma directamente los catetos (6 + 8 = 14) sin aplicar Pitágoras.",
+        "B": "Clave correcta: por el teorema de Pitágoras, h = √(6² + 8²) = √(36 + 64) = √100 = 10 metros.",
+        "C": "Error de Estimación: aproxima sin calcular los cuadrados.",
+        "D": "Error de Campo Semántico: multiplica los catetos (6 × 8 = 48) confundiendo longitud con producto."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: CLAVE | C: Error de Estimación | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Suma linealmente los lados del triángulo rectángulo.",
+        "B": "Aplica correctamente el teorema de Pitágoras.",
+        "C": "Estima un valor intermedio sin procedimiento.",
+        "D": "Multiplica las longitudes dadas."
+      },
+      "impacto_directivo": "Afianzar aplicación del teorema de Pitágoras en triángulos rectángulos.",
+      "guia_acudiente": "Repase con su acudido cómo se elevan al cuadrado ambos lados y se saca la raíz.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-052",
+      "orden_prueba": 52.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-MAT-052",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-MAT-052",
+        "materia": "Matemáticas",
+        "items": "#52-#53",
+        "tipo": "Plano geométrico acotado de figura compuesta",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1KE7EYgNIif84xHDWNH--Xs1M7EwvG5D_/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-052.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-MAT-052.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-052.jpg]\n\nObserva el plano de una huerta escolar compuesta por un rectángulo de 12 metros de largo por 8 metros de ancho y un semicírculo adosado exactamente sobre uno de sus lados de 8 metros (toma π ≈ 3,14).",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-052.jpg"
+      ],
+      "enunciado": "¿Cuál es el área total aproximada de la huerta escolar?",
+      "opciones": {
+        "A": "146,24 m².",
+        "B": "196,48 m².",
+        "C": "108,56 m².",
+        "D": "121,12 m²."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Geométrico - Métrico",
+        "Competencia": "Formulación y ejecución",
+        "Afirmacion": "Evalúa procesos propios de 'Formulación y ejecución' en el componente geométrico - métrico.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Cuál es el área total aproximada de la huerta escolar.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-MAT-052) respondiendo a: Cuál es el área total aproximada de la huerta escolar."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: ¿Cuál es el área total aproximada de la huerta escolar?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Formulación y ejecución'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: suma el área del círculo completo (3,14 × 4² = 50,24) sin dividir entre 2 (96 + 50,24).",
+        "B": "Error de Procedimiento: usa el diámetro r = 8 m en lugar del radio r = 4 m en la fórmula del semicírculo.",
+        "C": "Error de Campo Semántico: suma el área rectangular (96) con la longitud del arco semicircular (12,56).",
+        "D": "Clave correcta: área rectángulo = 12 × 8 = 96 m²; radio = 4 m, área semicírculo = (3,14 × 4²) / 2 = 25,12 m²; total = 121,12 m²."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: Error de Procedimiento | C: Error de Campo Semántico | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Olvida dividir entre 2 el área circular para obtener el semicírculo.",
+        "B": "Confunde diámetro con radio en πr².",
+        "C": "Suma unidades de área con longitud de arco.",
+        "D": "Descompone y calcula con exactitud el área de la figura compuesta."
+      },
+      "impacto_directivo": "Fortalecer cálculo de áreas de figuras geométricas compuestas.",
+      "guia_acudiente": "Pídale dividir primero el diámetro (8 m) entre 2 para hallar el radio antes de calcular.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-053",
+      "orden_prueba": 53.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-MAT-052",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-MAT-052",
+        "materia": "Matemáticas",
+        "items": "#52-#53",
+        "tipo": "Plano geométrico acotado de figura compuesta",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1KE7EYgNIif84xHDWNH--Xs1M7EwvG5D_/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-052.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-MAT-052.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-052.jpg]\n\nPara proteger los cultivos de la misma huerta escolar del plano (rectángulo de 12 m × 8 m con semicírculo adosado de diámetro 8 m; usa π ≈ 3,14), se instalará malla alrededor de todo su borde exterior.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-MAT-052.jpg"
+      ],
+      "enunciado": "¿Cuántos metros de malla se necesitan aproximadamente para cercar el perímetro exterior de la huerta?",
+      "opciones": {
+        "A": "44,56 metros.",
+        "B": "52,56 metros.",
+        "C": "57,12 metros.",
+        "D": "40,00 metros."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Geométrico - Métrico",
+        "Competencia": "Argumentación",
+        "Afirmacion": "Evalúa procesos propios de 'Argumentación' en el componente geométrico - métrico.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Cuántos metros de malla se necesitan aproximadamente para cercar el perímetro exterior de la huerta.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-MAT-053) respondiendo a: Cuántos metros de malla se necesitan aproximadamente para cercar el perímetro exterior de la huerta."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: ¿Cuántos metros de malla se necesitan aproximadamente para cercar el perímetro exterior de la huerta?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Argumentación'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: el borde exterior incluye dos lados de 12 m, un lado de 8 m (el otro queda interior) y la semicircunferencia (π × r = 3,14 × 4 = 12,56 m): 12 + 12 + 8 + 12,56 = 44,56 m.",
+        "B": "Error de Procedimiento: suma el lado interno de 8 m que separa el rectángulo del semicírculo.",
+        "C": "Error de Procedimiento: suma la circunferencia completa (25,12 m) en lugar de la semicircunferencia.",
+        "D": "Error de Campo Semántico: calcula únicamente el perímetro del rectángulo (40 m) ignorando la curva."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Procedimiento | C: Error de Procedimiento | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Identifica qué bordes son exteriores y calcula la longitud semicircular.",
+        "B": "Incluye la línea divisoria interna en el perímetro exterior.",
+        "C": "Duplica la longitud de la curva semicircular.",
+        "D": "Omite el tramo semicircular del contorno."
+      },
+      "impacto_directivo": "Diferenciar contorno exterior de líneas auxiliares internas en perímetros compuestos.",
+      "guia_acudiente": "Invítelo a trazar con el dedo solo el borde por donde iría la cerca sin pasar por la mitad.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-054",
+      "orden_prueba": 54.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-MAT-54",
+      "recurso_visual": null,
+      "contexto": "En cinco pruebas cortas de matemáticas, un estudiante obtuvo las siguientes calificaciones sobre 10 puntos: 6, 7, 7, 8 y 10.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuáles son, respectivamente, la mediana y la media aritmética de esas cinco calificaciones?",
+      "opciones": {
+        "A": "Mediana 7,6 y media 7.",
+        "B": "Mediana 8 y media 7,6.",
+        "C": "Mediana 7 y media 7,6.",
+        "D": "Mediana 7 y media 8."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Aleatorio",
+        "Competencia": "Interpretación y representación",
+        "Afirmacion": "Aplica procesos propios de 'Interpretación y representación' en el componente aleatorio.",
+        "Evidencia": "Resuelve información, relaciones o criterios del estímulo en nivel medio para responder a: Cuáles son, respectivamente, la mediana y la media aritmética de esas cinco calificaciones.",
+        "Tarea": "Calcular la respuesta correcta en el estímulo (NS-G09-P1-MAT-054) respondiendo a: Cuáles son, respectivamente, la mediana y la media aritmética de esas cinco calificaciones."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Cuáles son, respectivamente, la mediana y la media aritmética de esas cinco calificaciones?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Interpretación y representación'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión de Conceptos: intercambia los valores de la mediana y de la media.",
+        "B": "Error de Procedimiento: toma el cuarto dato (8) como mediana.",
+        "C": "Clave correcta: ordenados los 5 datos (6, 7, 7, 8, 10), el dato central es 7 (mediana) y la suma 38 / 5 = 7,6 (media).",
+        "D": "Error de Procedimiento: redondea o calcula incorrectamente el promedio."
+      },
+      "tipologia_trampas": "A: Inversión de Conceptos | B: Error de Procedimiento | C: CLAVE | D: Error de Procedimiento",
+      "analisis_evaluador": {
+        "A": "Calcula ambos estadísticos pero invierte sus nombres.",
+        "B": "Ubica erróneamente la posición central de la mediana.",
+        "C": "Calcula con exactitud mediana y media aritmética.",
+        "D": "Obtiene una media incorrecta."
+      },
+      "impacto_directivo": "Afianzar distinción entre medidas de tendencia central en 9.°.",
+      "guia_acudiente": "Pídale explicar la diferencia entre el dato del medio (mediana) y el promedio (media).",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-055",
+      "orden_prueba": 55.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B4",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B4",
+        "materia": "Matemáticas",
+        "items": "#55-#56",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/14MXNniNKr4cuBmq9rOPg9VGxMxi33RP6/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B4.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B4.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B4.jpg]\n\nObserva el CÓMIC DE APERTURA DEL BLOQUE 4, donde Mateo y Sofía revisan la ruleta justa de 8 sectores iguales del festival matemático escolar.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B4.jpg"
+      ],
+      "enunciado": "Al girar una vez la ruleta de 8 sectores iguales numerados del 1 al 8 visibles en el cómic, ¿cuál es la probabilidad de obtener un número primo?",
+      "opciones": {
+        "A": "3/8, porque solo 3, 5 y 7 son primos.",
+        "B": "5/8, porque incluye al 1 como número primo.",
+        "C": "1/4, porque únicamente 2 y 3 son primos.",
+        "D": "1/2, porque 2, 3, 5 y 7 son primos."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Aleatorio",
+        "Competencia": "Formulación y ejecución",
+        "Afirmacion": "Aplica procesos propios de 'Formulación y ejecución' en el componente aleatorio.",
+        "Evidencia": "Resuelve información, relaciones o criterios del estímulo en nivel medio para responder a: Al girar una vez la ruleta de 8 sectores iguales numerados del 1 al 8 visibles en el cómic, ¿cuál es la probabilidad de obtener un número primo.",
+        "Tarea": "Calcular la respuesta correcta en el estímulo (NS-G09-P1-MAT-055) respondiendo a: Al girar una vez la ruleta de 8 sectores iguales numerados del 1 al 8 visibles en el cómic, ¿cuál es la probabilidad de obtener un número primo."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: Al girar una vez la ruleta de 8 sectores iguales numerados del 1 al 8 visibles en el cómic, ¿cuál es la probabilidad de obtener un número primo?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Formulación y ejecución'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: olvida que 2 es el único número primo par.",
+        "B": "Error de Campo Semántico: incluye el 1, que por definición matemática no es primo.",
+        "C": "Error de Conteo: omite los primos 5 y 7.",
+        "D": "Clave correcta: entre los números del 1 al 8 hay 4 primos (2, 3, 5, 7); 4/8 simplificado equivale a 1/2."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: Error de Campo Semántico | C: Error de Conteo | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Excluye el 2 de los números primos.",
+        "B": "Considera erróneamente al 1 como número primo.",
+        "C": "Cuenta de forma incompleta los casos favorables.",
+        "D": "Identifica los casos favorables y simplifica la probabilidad."
+      },
+      "impacto_directivo": "Integrar teoría de números básica con probabilidad laplaciana.",
+      "guia_acudiente": "Recuérdele que el número 1 no es primo y que el 2 sí es primo.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-MAT-056",
+      "orden_prueba": 56.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 4.0,
+      "materia": "Matemáticas",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B4",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B4",
+        "materia": "Matemáticas",
+        "items": "#55-#56",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/14MXNniNKr4cuBmq9rOPg9VGxMxi33RP6/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B4.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B4.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B4.jpg]\n\nRetoma el CÓMIC DE APERTURA DEL BLOQUE 4, donde Sofía señala el tablero de puntajes del juego de la ruleta.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B4.jpg"
+      ],
+      "enunciado": "Según los puntajes mostrados en la pizarra del cómic (Equipo Sol: 12, 18, 15 puntos; Equipo Brisa: 10, 20, 15 puntos), ¿qué afirmación compara correctamente ambos promedios?",
+      "opciones": {
+        "A": "El Equipo Brisa tiene mayor promedio porque alcanzó un puntaje máximo de 20.",
+        "B": "Ambos equipos tienen exactamente el mismo promedio de 15 puntos.",
+        "C": "El Equipo Sol tiene mayor promedio porque su puntaje mínimo fue 12.",
+        "D": "El Equipo Brisa supera por 2 puntos el promedio del Equipo Sol."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Pensamiento numérico, variacional, espacial y aleatorio]: \"Uso modelos matemáticos, representaciones algebraicas, geométricas y probabilísticas para resolver problemas en contextos reales.\"",
+        "Componente": "Aleatorio",
+        "Competencia": "Argumentación",
+        "Afirmacion": "Analiza procesos propios de 'Argumentación' en el componente aleatorio.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel bajo para responder a: Según los puntajes mostrados en la pizarra del cómic (Equipo Sol: 12, 18, 15 puntos; Equipo Brisa: 10, 20, 15 puntos), ¿qué afirmación compara correctamente ambos promedios.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-MAT-056) respondiendo a: Según los puntajes mostrados en la pizarra del cómic (Equipo Sol: 12, 18, 15 puntos; Equipo Brisa: 10, 20, 15 puntos), ¿qué afirmación compara correctamente ambos promedios."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Según los puntajes mostrados en la pizarra del cómic (Equipo Sol: 12, 18, 15 puntos; Equipo Brisa: 10, 20, 15 puntos), ¿qué afirmación compara correctamente ambos promedios?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Argumentación'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: confunde el valor máximo (20) con el promedio.",
+        "B": "Clave correcta: (12 + 18 + 15) / 3 = 45 / 3 = 15; (10 + 20 + 15) / 3 = 45 / 3 = 15.",
+        "C": "Error de Campo Semántico: confunde el valor mínimo (12) con el promedio.",
+        "D": "Error de Cálculo: no suma correctamente los tres puntajes de cada equipo."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: CLAVE | C: Error de Campo Semántico | D: Error de Cálculo",
+      "analisis_evaluador": {
+        "A": "Juzga el promedio por el dato extremo superior.",
+        "B": "Calcula y compara ambos promedios con exactitud.",
+        "C": "Juzga el promedio por el dato extremo inferior.",
+        "D": "Calcula erróneamente la suma de los puntajes."
+      },
+      "impacto_directivo": "Diferenciar promedio aritmético de valores extremos en conjuntos de datos.",
+      "guia_acudiente": "Pídale sumar los tres puntajes de cada equipo y dividir entre 3.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    }
+  ]
+}

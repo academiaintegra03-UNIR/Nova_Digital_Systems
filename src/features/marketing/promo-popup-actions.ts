@@ -15,6 +15,9 @@ export interface PostularPruebaGratuitaState {
 const RATE_LIMIT = 5;
 const RATE_LIMIT_WINDOW_MS = 10 * 60 * 1000;
 
+/** Grados que pueden presentar la prueba; coincide con el check de 0032. */
+const GRADOS_PRUEBA = [9, 10];
+
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 export async function postularPruebaGratuitaAction(
@@ -24,9 +27,13 @@ export async function postularPruebaGratuitaAction(
   const email = String(formData.get("email") ?? "").trim();
   const telefono = String(formData.get("telefono") ?? "").trim();
   const colegio = normalizarColegio(formData.get("colegio"));
+  const grado = Number(formData.get("grado"));
 
   if (!nombre || !email || !telefono || !colegio) {
     return { error: "Completa tu nombre, correo, WhatsApp y colegio." };
+  }
+  if (!GRADOS_PRUEBA.includes(grado)) {
+    return { error: "Elige tu grado (9° o 10°)." };
   }
   if (!EMAIL_REGEX.test(email)) {
     return { error: "El correo no es válido." };
@@ -46,6 +53,7 @@ export async function postularPruebaGratuitaAction(
     email,
     telefono,
     colegio,
+    grado,
   });
 
   if (error) {
@@ -63,6 +71,7 @@ export async function postularPruebaGratuitaAction(
       ["Nombre", nombre],
       ["Correo", email],
       ["WhatsApp", telefono],
+      ["Grado", `${grado}°`],
       ["Colegio", colegio],
     ],
     replyTo: email,

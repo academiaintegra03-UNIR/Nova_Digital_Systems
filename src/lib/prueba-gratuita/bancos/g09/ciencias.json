@@ -1,0 +1,1692 @@
+{
+  "banco": "Estandarizado G09 P1 2026",
+  "materia": "Ciencias Naturales",
+  "cantidad_preguntas": 24,
+  "cantidad_recursos_visuales": 7,
+  "recursos_visuales": [
+    {
+      "recurso_id": "COMIC-G09-P1-B3",
+      "materia": "Ciencias Naturales",
+      "items": "#45-#46",
+      "tipo": "Cómic de apertura (4 viñetas)",
+      "formato": "1:1",
+      "url_drive": "https://drive.google.com/file/d/1otg-1Vm7Ht8RHbMb8eA6neruKv54rNWg/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B3.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B3.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-FIS-024",
+      "materia": "Ciencias Naturales",
+      "items": "#24-#25",
+      "tipo": "Gráfico cinemático distancia-tiempo (líneas con marcadores)",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1hgfjTta9mTMYpVcJ9yA5_gwX4DQD_E6j/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-024.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-FIS-024.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-FIS-027",
+      "materia": "Ciencias Naturales",
+      "items": "#27-#28",
+      "tipo": "Diagrama de circuito eléctrico en paralelo",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1uc3xHTwp6pmPDM51fa1AwKVoO-ynfzQk/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-027.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-FIS-027.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-QUI-030",
+      "materia": "Ciencias Naturales",
+      "items": "#30-#31",
+      "tipo": "Gráfico de curvas de solubilidad",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1O5k0tQ66rqDRTpBi8AUjfBsGSKswyq7Q/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-030.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-QUI-030.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-QUI-033",
+      "materia": "Ciencias Naturales",
+      "items": "#33-#34",
+      "tipo": "Infografía escala de pH y tabla de indicador natural",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1tVtjyTy_Hbz8NlGQdu29mEZ2Q7-YgTjN/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-033.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-QUI-033.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-BIO-037",
+      "materia": "Ciencias Naturales",
+      "items": "#37-#38",
+      "tipo": "Diagrama de red trófica de humedal",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1aqRyoA3t0IJt8NePAd_P8en-GUTEOLvr/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-BIO-037.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-BIO-037.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    },
+    {
+      "recurso_id": "REC-G09-P1-CTS-042",
+      "materia": "Ciencias Naturales",
+      "items": "#42-#43",
+      "tipo": "Infografía comparativa de matriz energética",
+      "formato": "16:9",
+      "url_drive": "https://drive.google.com/file/d/1VnCYZsrJ_C3RYDpWmP2n1hrdg67TwNA-/view",
+      "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CTS-042.jpg",
+      "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CTS-042.png",
+      "estado_imagen": "APROBADA (2B)",
+      "estado_http": "Color 200 / BN 200"
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "NS-G09-P1-FIS-023",
+      "orden_prueba": 23.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-FIS-23",
+      "recurso_visual": null,
+      "contexto": "En una práctica escolar sobre energía mecánica, una esfera metálica se suelta desde el reposo en la parte más alta de una rampa lisa sin fricción, a 2 metros de altura respecto al suelo. A medida que desciende, su rapidez aumenta progresivamente hasta llegar a la base de la rampa.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Durante el descenso de la esfera por la rampa sin fricción, ¿qué transformación de energía ocurre principalmente?",
+      "opciones": {
+        "A": "La energía cinética se convierte en energía química almacenada en la esfera.",
+        "B": "La energía térmica del suelo se transforma en energía potencial gravitacional.",
+        "C": "La energía eléctrica del ambiente se convierte en energía sonora en la rampa.",
+        "D": "La energía potencial gravitacional se transforma en energía cinética."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico]: \"Explico condiciones de cambio y conservación en diversos sistemas teniendo en cuenta transferencia y transporte de energía y su interacción con la materia.\"",
+        "Componente": "Entorno Físico",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Comprende procesos propios de 'Uso comprensivo del conocimiento científico' en el componente entorno físico.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Durante el descenso de la esfera por la rampa sin fricción, ¿qué transformación de energía ocurre principalmente.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-FIS-023) respondiendo a: Durante el descenso de la esfera por la rampa sin fricción, ¿qué transformación de energía ocurre principalmente."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Durante el descenso de la esfera por la rampa sin fricción, ¿qué transformación de energía ocurre principalmente?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: no hay reacciones químicas involucradas en el descenso mecánico.",
+        "B": "Inversión Causal: al bajar disminuye la altura y por tanto la energía potencial, no aumenta.",
+        "C": "Alucinación / Sesgo de Datos: el sistema no involucra energía eléctrica.",
+        "D": "Clave correcta: al disminuir la altura se reduce la energía potencial gravitacional y aumenta la rapidez (energía cinética)."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: Inversión Causal | C: Alucinación / Sesgo de Datos | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Asocia movimiento mecánico con energía química.",
+        "B": "Invierte el sentido de la transformación potencial-cinética.",
+        "C": "Introduce formas de energía ausentes en el sistema.",
+        "D": "Identifica la conservación y transformación de energía mecánica."
+      },
+      "impacto_directivo": "Consolidar el principio de conservación de la energía mecánica en 9.°.",
+      "guia_acudiente": "Pregúntele por qué un objeto en lo alto tiene energía acumulada que se vuelve movimiento al caer.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-FIS-024",
+      "orden_prueba": 24.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-FIS-024",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-FIS-024",
+        "materia": "Ciencias Naturales",
+        "items": "#24-#25",
+        "tipo": "Gráfico cinemático distancia-tiempo (líneas con marcadores)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1hgfjTta9mTMYpVcJ9yA5_gwX4DQD_E6j/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-024.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-FIS-024.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-024.jpg]\n\nDos estudiantes, Camilo y Lucía, recorren en bicicleta una pista recta. Observa el gráfico de distancia (en metros) frente al tiempo (en segundos) que registra el desplazamiento de ambos durante 40 segundos.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-024.jpg"
+      ],
+      "enunciado": "Según el gráfico, ¿qué ocurrió con Lucía entre los 10 s y los 25 s?",
+      "opciones": {
+        "A": "Permaneció detenida en la posición de 100 metros.",
+        "B": "Aumentó su rapidez de forma constante hasta los 300 metros.",
+        "C": "Se devolvió hacia el punto de partida a velocidad constante.",
+        "D": "Superó la distancia alcanzada por Camilo a los 20 segundos."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico]: \"Explico condiciones de cambio y conservación en diversos sistemas teniendo en cuenta transferencia y transporte de energía y su interacción con la materia.\"",
+        "Componente": "Entorno Físico",
+        "Competencia": "Indagación",
+        "Afirmacion": "Comprende procesos propios de 'Indagación' en el componente entorno físico.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según el gráfico, ¿qué ocurrió con Lucía entre los 10 s y los 25 s.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-FIS-024) respondiendo a: Según el gráfico, ¿qué ocurrió con Lucía entre los 10 s y los 25 s."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según el gráfico, ¿qué ocurrió con Lucía entre los 10 s y los 25 s?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Indagación'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: la línea horizontal en d = 100 m entre t = 10 s y t = 25 s indica que su posición no cambió (reposo).",
+        "B": "Error de Lectura Gráfica: confunde un tramo horizontal con rapidez constante creciente.",
+        "C": "Lectura Literal Imprecisa: la gráfica no desciende hacia 0 m en ese intervalo.",
+        "D": "Error de Lectura Gráfica: a los 20 s Camilo está en 160 m y Lucía en 100 m."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Lectura Gráfica | C: Lectura Literal Imprecisa | D: Error de Lectura Gráfica",
+      "analisis_evaluador": {
+        "A": "Interpreta correctamente una pendiente cero en un gráfico d vs t.",
+        "B": "Confunde posición constante con velocidad constante no nula.",
+        "C": "Lee erróneamente la inclinación del segmento.",
+        "D": "Invierte las series de Camilo y Lucía."
+      },
+      "impacto_directivo": "Reforzar lectura de gráficas cinemáticas posición-tiempo.",
+      "guia_acudiente": "Pídale explicar qué significa una línea plana cuando el eje vertical mide distancia.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-FIS-025",
+      "orden_prueba": 25.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-FIS-024",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-FIS-024",
+        "materia": "Ciencias Naturales",
+        "items": "#24-#25",
+        "tipo": "Gráfico cinemático distancia-tiempo (líneas con marcadores)",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1hgfjTta9mTMYpVcJ9yA5_gwX4DQD_E6j/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-024.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-FIS-024.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-024.jpg]\n\nCon base en el mismo gráfico distancia-tiempo de Camilo y Lucía durante los 40 segundos de recorrido en línea recta:",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-024.jpg"
+      ],
+      "enunciado": "¿Cuál fue la rapidez media aproximada de Camilo durante todo el recorrido de 40 segundos?",
+      "opciones": {
+        "A": "4 m/s, porque dividió 160 m entre 40 s.",
+        "B": "10 m/s, porque avanzó 400 m en 40 s.",
+        "C": "8 m/s, porque recorrió 320 m en 40 s.",
+        "D": "6 m/s, porque recorrió 240 m en 40 s."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico]: \"Explico condiciones de cambio y conservación en diversos sistemas teniendo en cuenta transferencia y transporte de energía y su interacción con la materia.\"",
+        "Componente": "Entorno Físico",
+        "Competencia": "Explicación de fenómenos",
+        "Afirmacion": "Aplica procesos propios de 'Explicación de fenómenos' en el componente entorno físico.",
+        "Evidencia": "Resuelve información, relaciones o criterios del estímulo en nivel medio para responder a: Cuál fue la rapidez media aproximada de Camilo durante todo el recorrido de 40 segundos.",
+        "Tarea": "Calcular la respuesta correcta en el estímulo (NS-G09-P1-FIS-025) respondiendo a: Cuál fue la rapidez media aproximada de Camilo durante todo el recorrido de 40 segundos."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Cuál fue la rapidez media aproximada de Camilo durante todo el recorrido de 40 segundos?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Explicación de fenómenos'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: usa la posición a los 20 s (160 m) pero divide entre el tiempo total (40 s).",
+        "B": "Alucinación / Sesgo de Datos: Camilo alcanza 320 m a los 40 s, no 400 m.",
+        "C": "Clave correcta: rapidez media = distancia total / tiempo total = 320 m / 40 s = 8 m/s.",
+        "D": "Error de Lectura Gráfica: 240 m corresponde a la posición final de Lucía, no de Camilo."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: Alucinación / Sesgo de Datos | C: CLAVE | D: Error de Lectura Gráfica",
+      "analisis_evaluador": {
+        "A": "Mezcla coordenadas de instantes distintos al calcular la razón.",
+        "B": "Lee un valor final superior al de la serie.",
+        "C": "Calcula correctamente la rapidez media usando los extremos del gráfico.",
+        "D": "Calcula la rapidez media de Lucía en lugar de la de Camilo."
+      },
+      "impacto_directivo": "Fortalecer cálculo de razones físicas a partir de gráficas experimentales.",
+      "guia_acudiente": "Repase cómo se calcula la velocidad promedio dividiendo distancia total entre tiempo total.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-FIS-026",
+      "orden_prueba": 26.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-FIS-26",
+      "recurso_visual": null,
+      "contexto": "En una piscina tranquila, un niño golpea suavemente la superficie del agua con la mano cada segundo, generando ondas circulares que se propagan hacia los bordes. Al colocar un corcho liviano sobre el agua a 2 metros de distancia, observa que el corcho sube y baja en el mismo sitio cuando pasan las olas, sin avanzar hacia el borde.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Qué propiedad fundamental de las ondas explica que el corcho suba y baje sin desplazarse hacia el borde?",
+      "opciones": {
+        "A": "Las ondas en el agua solo existen cuando no hay ningún objeto flotando.",
+        "B": "Las ondas transportan energía a través del medio sin transportar materia de forma neta.",
+        "C": "Al duplicar la distancia entre las cargas la fuerza disminuye a la mitad de su valor inicial.",
+        "D": "El corcho absorbe toda la energía de la onda y la convierte en masa."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico]: \"Explico condiciones de cambio y conservación en diversos sistemas teniendo en cuenta transferencia y transporte de energía y su interacción con la materia.\"",
+        "Componente": "Entorno Físico",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Comprende procesos propios de 'Uso comprensivo del conocimiento científico' en el componente entorno físico.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Qué propiedad fundamental de las ondas explica que el corcho suba y baje sin desplazarse hacia el borde.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-FIS-026) respondiendo a: Qué propiedad fundamental de las ondas explica que el corcho suba y baje sin desplazarse hacia el borde."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: ¿Qué propiedad fundamental de las ondas explica que el corcho suba y baje sin desplazarse hacia el borde?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Falsa Dicotomía: la presencia del corcho permite observar la onda, no la impide.",
+        "B": "Clave correcta: las ondas mecánicas transfieren energía haciendo oscilar las partículas del medio alrededor de su posición de equilibrio.",
+        "C": "Inversión Lógica: el medio sí transmite la vibración como se observa en las olas.",
+        "D": "Error de Campo Semántico: la energía ondulatoria no se convierte en masa del corcho."
+      },
+      "tipologia_trampas": "A: Falsa Dicotomía | B: CLAVE | C: Inversión Lógica | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Formula una condición inexistente sobre propagación.",
+        "B": "Comprende la diferencia entre transporte de energía y transporte de materia.",
+        "C": "Niega el fenómeno ondulatorio descrito.",
+        "D": "Confunde energía mecánica con creación de masa."
+      },
+      "impacto_directivo": "Afianzar el concepto ondulatorio básico en fenómenos cotidianos.",
+      "guia_acudiente": "Pídale observar qué pasa con una hoja sobre el agua cuando cae una gota.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-FIS-027",
+      "orden_prueba": 27.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-FIS-027",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-FIS-027",
+        "materia": "Ciencias Naturales",
+        "items": "#27-#28",
+        "tipo": "Diagrama de circuito eléctrico en paralelo",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1uc3xHTwp6pmPDM51fa1AwKVoO-ynfzQk/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-027.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-FIS-027.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-027.jpg]\n\nObserva el diagrama del circuito eléctrico de un aula de ciencias, alimentado por una batería de 9 V, con dos bombillos idénticos (L1 y L2) y dos interruptores (S1 y S2) dispuestos en ramas paralelas.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-027.jpg"
+      ],
+      "enunciado": "Si inicialmente ambos interruptores S1 y S2 están cerrados (encendidos) y luego se abre únicamente S1, ¿qué sucede con el bombillo L2?",
+      "opciones": {
+        "A": "Se apaga inmediatamente porque la corriente deja de salir de la batería.",
+        "B": "Se funde al recibir el doble de voltaje de la batería.",
+        "C": "Disminuye su brillo a la mitad porque pierde la conexión con L1.",
+        "D": "Permanece encendido con el mismo brillo porque su rama sigue cerrada."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico]: \"Explico condiciones de cambio y conservación en diversos sistemas teniendo en cuenta transferencia y transporte de energía y su interacción con la materia.\"",
+        "Componente": "Entorno Físico",
+        "Competencia": "Explicación de fenómenos",
+        "Afirmacion": "Analiza procesos propios de 'Explicación de fenómenos' en el componente entorno físico.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Si inicialmente ambos interruptores S1 y S2 están cerrados (encendidos) y luego se abre únicamente S1, ¿qué sucede con el bombillo L2.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-FIS-027) respondiendo a: Si inicialmente ambos interruptores S1 y S2 están cerrados (encendidos) y luego se abre únicamente S1, ¿qué sucede con el bombillo L2."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Si inicialmente ambos interruptores S1 y S2 están cerrados (encendidos) y luego se abre únicamente S1, ¿qué sucede con el bombillo L2?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Explicación de fenómenos'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: confunde circuito en paralelo con circuito en serie.",
+        "B": "Error de Procedimiento/Ley Física: en paralelo cada rama recibe los mismos 9 V de la fuente independientemente de la otra.",
+        "C": "Inversión Causal: en paralelo la corriente por L2 depende del voltaje de la fuente y la resistencia de L2, que no cambian.",
+        "D": "Clave correcta: al estar en ramas paralelas independientes, abrir S1 solo interrumpe la rama de L1 mientras L2 mantiene 9 V."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: Error de Procedimiento/Ley Física | C: Inversión Causal | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Aplica reglas de circuito en serie a un circuito en paralelo.",
+        "B": "Supone erróneamente que el voltaje se duplica al abrir una rama.",
+        "C": "Asume caída de brillo sin cambio de voltaje en la rama.",
+        "D": "Distingue la independencia funcional de ramas en paralelo."
+      },
+      "impacto_directivo": "Diferenciar comportamiento de circuitos en serie y en paralelo.",
+      "guia_acudiente": "Converse sobre por qué en una casa al apagar un bombillo los demás siguen encendidos.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-FIS-028",
+      "orden_prueba": 28.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-FIS-027",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-FIS-027",
+        "materia": "Ciencias Naturales",
+        "items": "#27-#28",
+        "tipo": "Diagrama de circuito eléctrico en paralelo",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1uc3xHTwp6pmPDM51fa1AwKVoO-ynfzQk/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-027.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-FIS-027.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-027.jpg]\n\nEn el mismo circuito en paralelo del diagrama (batería de 9 V, L1 y L2 idénticos con resistencia de 3 ohmios cada uno y un amperímetro general A ubicado junto a la batería), recuerda que la corriente eléctrica (I) en una rama se calcula como I = V / R.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-FIS-027.jpg"
+      ],
+      "enunciado": "Cuando S1 y S2 están cerrados al mismo tiempo, ¿qué lectura total marca el amperímetro general A junto a la batería?",
+      "opciones": {
+        "A": "6 A, porque por cada rama circulan 3 A que se suman en el nodo principal.",
+        "B": "3 A, porque la corriente total se mantiene igual sin importar cuántas ramas haya.",
+        "C": "1,5 A, porque los 9 V se reparten en 4,5 V para cada bombillo.",
+        "D": "9 A, porque se multiplica la resistencia de cada bombillo por los 3 A."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico]: \"Explico condiciones de cambio y conservación en diversos sistemas teniendo en cuenta transferencia y transporte de energía y su interacción con la materia.\"",
+        "Componente": "Entorno Físico",
+        "Competencia": "Indagación",
+        "Afirmacion": "Evalúa procesos propios de 'Indagación' en el componente entorno físico.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Cuando S1 y S2 están cerrados al mismo tiempo, ¿qué lectura total marca el amperímetro general A junto a la batería.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-FIS-028) respondiendo a: Cuando S1 y S2 están cerrados al mismo tiempo, ¿qué lectura total marca el amperímetro general A junto a la batería."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: Cuando S1 y S2 están cerrados al mismo tiempo, ¿qué lectura total marca el amperímetro general A junto a la batería?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Indagación'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: cada rama recibe 9 V / 3 ohmios = 3 A; la corriente total que sale de la batería es 3 A + 3 A = 6 A.",
+        "B": "Error de Procedimiento: olvida sumar las corrientes de ambas ramas en el circuito paralelo.",
+        "C": "Error de Campo Semántico: reparte el voltaje como si las resistencias estuvieran en serie.",
+        "D": "Error de Procedimiento: opera incorrectamente I = R * I en vez de aplicar la ley de Ohm."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Procedimiento | C: Error de Campo Semántico | D: Error de Procedimiento",
+      "analisis_evaluador": {
+        "A": "Aplica ley de Ohm por rama y suma corrientes en circuito paralelo.",
+        "B": "Calcula solo una rama y omite la corriente total.",
+        "C": "Aplica divisor de voltaje propio de un circuito en serie.",
+        "D": "Confunde magnitudes eléctricas en el cálculo."
+      },
+      "impacto_directivo": "Integrar cálculo con ley de Ohm y análisis de nodos en circuitos paralelos.",
+      "guia_acudiente": "Pídale seguir con el dedo los dos caminos que toma la corriente desde la batería.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-QUI-029",
+      "orden_prueba": 29.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-QUI-29",
+      "recurso_visual": null,
+      "contexto": "En una cocina rural, accidentalmente se mezcla arena limpia con agua salada en un balde. Para recuperar por separado la arena sólida, el agua pura y la sal disuelta, un grupo de estudiantes diseña un procedimiento de laboratorio en dos pasos consecutivos.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Qué secuencia de métodos de separación permite recuperar primero la arena y luego separar la sal del agua?",
+      "opciones": {
+        "A": "Imantación para atraer la arena y decantación para separar la sal.",
+        "B": "Filtración para retener la arena y destilación simple para separar agua y sal.",
+        "C": "Tamizado para disolver la sal y cromatografía para recoger la arena.",
+        "D": "Centrifugación para evaporar el agua y sublimación para fundir la arena."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico y químico]: \"Explico la variabilidad en las sustancias, reacciones químicas y conservación de la masa en procesos cotidianos y ambientales.\"",
+        "Componente": "Entorno Químico",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Aplica procesos propios de 'Uso comprensivo del conocimiento científico' en el componente entorno químico.",
+        "Evidencia": "Resuelve información, relaciones o criterios del estímulo en nivel medio para responder a: Qué secuencia de métodos de separación permite recuperar primero la arena y luego separar la sal del agua.",
+        "Tarea": "Calcular la respuesta correcta en el estímulo (NS-G09-P1-QUI-029) respondiendo a: Qué secuencia de métodos de separación permite recuperar primero la arena y luego separar la sal del agua."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: ¿Qué secuencia de métodos de separación permite recuperar primero la arena y luego separar la sal del agua?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: la arena no es magnética y la sal está disuelta, no decanta.",
+        "B": "Clave correcta: la filtración separa el sólido insoluble (arena) y la destilación evapora y condensa el agua dejando la sal.",
+        "C": "Error de Procedimiento: el tamizado separa sólidos de distinto tamaño y la cromatografía no separa arena.",
+        "D": "Alucinación / Error de Campo Semántico: mezcla procesos térmicos y mecánicos improcedentes."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: CLAVE | C: Error de Procedimiento | D: Alucinación / Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Asigna propiedades magnéticas falsas a la arena.",
+        "B": "Selecciona correctamente separación heterogénea seguida de homogénea.",
+        "C": "Confunde métodos de separación física.",
+        "D": "Aplica conceptos de cambio de estado incorrectamente."
+      },
+      "impacto_directivo": "Consolidar selección de métodos de separación según el tipo de mezcla.",
+      "guia_acudiente": "Pregúntele cómo se usa un colador en la cocina y en qué se parece a la filtración.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-QUI-030",
+      "orden_prueba": 30.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-QUI-030",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-QUI-030",
+        "materia": "Ciencias Naturales",
+        "items": "#30-#31",
+        "tipo": "Gráfico de curvas de solubilidad",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1O5k0tQ66rqDRTpBi8AUjfBsGSKswyq7Q/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-030.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-QUI-030.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-030.jpg]\n\nObserva el gráfico de curvas de solubilidad que muestra la cantidad máxima de tres sales sólidas (Sal A, Sal B y Sal C) que se disuelven completamente en 100 g de agua a distintas temperaturas entre 0 °C y 80 °C.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-030.jpg"
+      ],
+      "enunciado": "Según el gráfico, ¿cuál sal presenta la mayor solubilidad en 100 g de agua a 60 °C?",
+      "opciones": {
+        "A": "La Sal C, porque su curva desciende con la temperatura.",
+        "B": "La Sal B, porque alcanza 50 g disueltos a 60 °C.",
+        "C": "La Sal A, porque alcanza 110 g disueltos a 60 °C.",
+        "D": "Las tres sales tienen exactamente la misma solubilidad a 60 °C."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico y químico]: \"Explico la variabilidad en las sustancias, reacciones químicas y conservación de la masa en procesos cotidianos y ambientales.\"",
+        "Componente": "Entorno Químico",
+        "Competencia": "Indagación",
+        "Afirmacion": "Comprende procesos propios de 'Indagación' en el componente entorno químico.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según el gráfico, ¿cuál sal presenta la mayor solubilidad en 100 g de agua a 60 °C.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-QUI-030) respondiendo a: Según el gráfico, ¿cuál sal presenta la mayor solubilidad en 100 g de agua a 60 °C."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según el gráfico, ¿cuál sal presenta la mayor solubilidad en 100 g de agua a 60 °C?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Indagación'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Visual: a 60 °C la Sal C es la de menor solubilidad (20 g).",
+        "B": "Lectura Literal Imprecisa: 50 g es menor que los 110 g de la Sal A.",
+        "C": "Clave correcta: a 60 °C la curva de Sal A marca 110 g / 100 g de agua, superando a B (50 g) y C (20 g).",
+        "D": "Alucinación / Sesgo de Datos: las tres curvas no coinciden en un mismo punto a 60 °C."
+      },
+      "tipologia_trampas": "A: Inversión Visual | B: Lectura Literal Imprecisa | C: CLAVE | D: Alucinación / Sesgo de Datos",
+      "analisis_evaluador": {
+        "A": "Confunde pendiente negativa con mayor valor en 60 °C.",
+        "B": "Lee un valor intermedio sin comparar el máximo.",
+        "C": "Lee con precisión coordenadas en curvas de solubilidad.",
+        "D": "Ignora la separación evidente entre las tres curvas."
+      },
+      "impacto_directivo": "Ejercitar lectura directa de gráficas multiserie en química.",
+      "guia_acudiente": "Pídale ubicar 60 °C en la base del gráfico y subir hasta cada curva.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-QUI-031",
+      "orden_prueba": 31.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-QUI-030",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-QUI-030",
+        "materia": "Ciencias Naturales",
+        "items": "#30-#31",
+        "tipo": "Gráfico de curvas de solubilidad",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1O5k0tQ66rqDRTpBi8AUjfBsGSKswyq7Q/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-030.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-QUI-030.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-030.jpg]\n\nUn estudiante prepara una mezcla agregando 80 g de Sal A en 100 g de agua a 60 °C y agita hasta disolverla por completo. Luego deja enfriar lentamente el recipiente hasta 20 °C, temperatura a la cual la solubilidad máxima de la Sal A es de 30 g por cada 100 g de agua.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-030.jpg"
+      ],
+      "enunciado": "Al alcanzar los 20 °C, ¿qué ocurre con la mezcla preparada por el estudiante?",
+      "opciones": {
+        "A": "Se cristalizan y precipitan al fondo 50 g de Sal A, quedando 30 g disueltos.",
+        "B": "Se disuelven 30 g adicionales de Sal A y la mezcla se vuelve insaturada.",
+        "C": "Los 80 g de Sal A se evaporan por completo junto con el agua al bajar la temperatura.",
+        "D": "La Sal A se transforma químicamente en Sal C por el enfriamiento."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico y químico]: \"Explico la variabilidad en las sustancias, reacciones químicas y conservación de la masa en procesos cotidianos y ambientales.\"",
+        "Componente": "Entorno Químico",
+        "Competencia": "Explicación de fenómenos",
+        "Afirmacion": "Evalúa procesos propios de 'Explicación de fenómenos' en el componente entorno químico.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Al alcanzar los 20 °C, ¿qué ocurre con la mezcla preparada por el estudiante.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-QUI-031) respondiendo a: Al alcanzar los 20 °C, ¿qué ocurre con la mezcla preparada por el estudiante."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: Al alcanzar los 20 °C, ¿qué ocurre con la mezcla preparada por el estudiante?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Explicación de fenómenos'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: a 20 °C el agua solo admite 30 g; el exceso (80 g - 30 g = 50 g) precipita como sólido en el fondo.",
+        "B": "Inversión Causal: al enfriar disminuye la solubilidad de la Sal A, no aumenta.",
+        "C": "Error de Campo Semántico: el enfriamiento no evapora la sal.",
+        "D": "Alucinación: un cambio de temperatura física no transmuta una sal en otra sustancia."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Inversión Causal | C: Error de Campo Semántico | D: Alucinación",
+      "analisis_evaluador": {
+        "A": "Calcula el exceso que precipita al pasar de disolución insaturada a saturada con precipitado.",
+        "B": "Invierte la relación temperatura-solubilidad de la Sal A.",
+        "C": "Confunde precipitación con evaporación.",
+        "D": "Confunde cambio físico de solubilidad con reacción química."
+      },
+      "impacto_directivo": "Promover análisis cuantitativo de saturación y precipitación térmica.",
+      "guia_acudiente": "Converse sobre por qué en agua fría cabe menos azúcar o sal que en agua caliente.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-QUI-032",
+      "orden_prueba": 32.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-QUI-32",
+      "recurso_visual": null,
+      "contexto": "La ley de conservación de la masa establece que en una reacción química realizada en un sistema cerrado, la masa total de los reactivos es exactamente igual a la masa total de los productos. En un experimento, 12 g de carbono reaccionan completamente con 32 g de oxígeno dentro de un frasco sellado para producir dióxido de carbono (CO2).",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Si todo el carbono y el oxígeno reaccionan dentro del frasco sellado, ¿qué masa de dióxido de carbono se obtiene?",
+      "opciones": {
+        "A": "20 g, porque el oxígeno consume parte de la masa del carbono.",
+        "B": "12 g, porque solo se conserva la masa del elemento sólido inicial.",
+        "C": "32 g, porque el gas formado tiene únicamente la masa del oxígeno.",
+        "D": "44 g, porque la masa de los productos equivale a 12 g + 32 g."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico y químico]: \"Explico la variabilidad en las sustancias, reacciones químicas y conservación de la masa en procesos cotidianos y ambientales.\"",
+        "Componente": "Entorno Químico",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Aplica procesos propios de 'Uso comprensivo del conocimiento científico' en el componente entorno químico.",
+        "Evidencia": "Resuelve información, relaciones o criterios del estímulo en nivel bajo para responder a: Si todo el carbono y el oxígeno reaccionan dentro del frasco sellado, ¿qué masa de dióxido de carbono se obtiene.",
+        "Tarea": "Calcular la respuesta correcta en el estímulo (NS-G09-P1-QUI-032) respondiendo a: Si todo el carbono y el oxígeno reaccionan dentro del frasco sellado, ¿qué masa de dióxido de carbono se obtiene."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: Si todo el carbono y el oxígeno reaccionan dentro del frasco sellado, ¿qué masa de dióxido de carbono se obtiene?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Procedimiento: resta masas (32 - 12) en lugar de sumarlas.",
+        "B": "Error de Campo Semántico: ignora la masa del gas reactivo.",
+        "C": "Error de Campo Semántico: ignora la masa del carbono sólido.",
+        "D": "Clave correcta: 12 g + 32 g = 44 g de CO2 por conservación de la masa."
+      },
+      "tipologia_trampas": "A: Error de Procedimiento | B: Error de Campo Semántico | C: Error de Campo Semántico | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Resta masas de reactivos en vez de sumarlas.",
+        "B": "Omite la masa de los gases en la conservación.",
+        "C": "Omite la masa del sólido en el producto final.",
+        "D": "Aplica directamente la conservación de la masa en sistema cerrado."
+      },
+      "impacto_directivo": "Asegurar aplicación básica de la ley de Lavoisier en reacciones simples.",
+      "guia_acudiente": "Recuérdele que en un frasco cerrado nada se pierde ni se crea: solo se transforma.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-QUI-033",
+      "orden_prueba": 33.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-QUI-033",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-QUI-033",
+        "materia": "Ciencias Naturales",
+        "items": "#33-#34",
+        "tipo": "Infografía escala de pH y tabla de indicador natural",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1tVtjyTy_Hbz8NlGQdu29mEZ2Q7-YgTjN/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-033.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-QUI-033.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-033.jpg]\n\nEn el laboratorio escolar se prepara un indicador natural con extracto de repollo morado y se mide la acidez o basicidad de varias sustancias cotidianas. Observa la tabla y la escala de pH de 0 a 14 en el recurso visual.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-033.jpg"
+      ],
+      "enunciado": "De acuerdo con la escala de pH mostrada, ¿cuál de los siguientes grupos contiene únicamente sustancias ácidas (pH menor que 7)?",
+      "opciones": {
+        "A": "Agua pura (pH 7,0) y bicarbonato de sodio (pH 8,5).",
+        "B": "Jugo de limón (pH 2,2) y vinagre (pH 3,0).",
+        "C": "Jabón líquido (pH 9,5) y leche fresca (pH 6,5).",
+        "D": "Vinagre (pH 3,0) y bicarbonato de sodio (pH 8,5)."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico y químico]: \"Explico la variabilidad en las sustancias, reacciones químicas y conservación de la masa en procesos cotidianos y ambientales.\"",
+        "Componente": "Entorno Químico",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Comprende procesos propios de 'Uso comprensivo del conocimiento científico' en el componente entorno químico.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel medio para responder a: De acuerdo con la escala de pH mostrada, ¿cuál de los siguientes grupos contiene únicamente sustancias ácidas (pH menor que 7).",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-QUI-033) respondiendo a: De acuerdo con la escala de pH mostrada, ¿cuál de los siguientes grupos contiene únicamente sustancias ácidas (pH menor que 7)."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: De acuerdo con la escala de pH mostrada, ¿cuál de los siguientes grupos contiene únicamente sustancias ácidas (pH menor que 7)?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: el agua es neutra (7,0) y el bicarbonato es básico (>7).",
+        "B": "Clave correcta: tanto el jugo de limón (2,2) como el vinagre (3,0) tienen pH < 7 y pertenecen a la zona ácida.",
+        "C": "Lectura Literal Imprecisa: el jabón líquido (9,5) es básico.",
+        "D": "Lectura Literal Imprecisa: mezcla un ácido (vinagre) con una base (bicarbonato)."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: CLAVE | C: Lectura Literal Imprecisa | D: Lectura Literal Imprecisa",
+      "analisis_evaluador": {
+        "A": "Incluye sustancia neutra y básica en el grupo ácido.",
+        "B": "Clasifica correctamente sustancias ácidas según el valor numérico de pH.",
+        "C": "Confunde el rango básico del jabón.",
+        "D": "Mezcla extremos opuestos de la escala."
+      },
+      "impacto_directivo": "Afianzar clasificación ácido-base mediante escala numérica de pH.",
+      "guia_acudiente": "Pregúntele qué número divide los ácidos de las bases en la escala de pH.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-QUI-034",
+      "orden_prueba": 34.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-QUI-033",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-QUI-033",
+        "materia": "Ciencias Naturales",
+        "items": "#33-#34",
+        "tipo": "Infografía escala de pH y tabla de indicador natural",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1tVtjyTy_Hbz8NlGQdu29mEZ2Q7-YgTjN/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-033.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-QUI-033.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-033.jpg]\n\nUna estudiante agrega 10 gotas de indicador natural de repollo morado a un vaso con vinagre (pH 3,0) y registra la etiqueta de resultado correspondiente a pH 0 a 4,9 en la tabla ('Rango A: Ácido fuerte'). Luego añade poco a poco solución de bicarbonato de sodio (pH 8,5) mientras agita hasta alcanzar exactamente pH 7,0.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-QUI-033.jpg"
+      ],
+      "enunciado": "Según la tabla del indicador, ¿qué cambio de clasificación ocurre en el vaso al pasar de pH 3,0 a pH 7,0?",
+      "opciones": {
+        "A": "Pasa de 'Rango C: Básico' a 'Rango A: Ácido fuerte' por exceso de bicarbonato.",
+        "B": "Se mantiene en 'Rango A: Ácido fuerte' porque el vinagre no reacciona.",
+        "C": "Pasa de 'Rango A: Ácido fuerte' a 'Rango B: Neutro / Moderado' por neutralización.",
+        "D": "Alcanza directamente el 'Rango D: Muy básico (pH > 11,0)' al mezclar dos líquidos."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno físico y químico]: \"Explico la variabilidad en las sustancias, reacciones químicas y conservación de la masa en procesos cotidianos y ambientales.\"",
+        "Componente": "Entorno Químico",
+        "Competencia": "Indagación",
+        "Afirmacion": "Analiza procesos propios de 'Indagación' en el componente entorno químico.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel alto para responder a: Según la tabla del indicador, ¿qué cambio de clasificación ocurre en el vaso al pasar de pH 3,0 a pH 7,0.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-QUI-034) respondiendo a: Según la tabla del indicador, ¿qué cambio de clasificación ocurre en el vaso al pasar de pH 3,0 a pH 7,0."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Según la tabla del indicador, ¿qué cambio de clasificación ocurre en el vaso al pasar de pH 3,0 a pH 7,0?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Indagación'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Causal: invierte el estado inicial (ácido) y el final (neutro).",
+        "B": "Error de Campo Semántico: ignora la reacción de neutralización entre ácido y base.",
+        "C": "Clave correcta: al agregar una base a un ácido el pH sube hasta 7,0, ubicándose en 'Rango B: Neutro / Moderado (pH 5,0 a 8,9)'.",
+        "D": "Sobregeneralización: el enunciado indica que se detiene exactamente en pH 7,0."
+      },
+      "tipologia_trampas": "A: Inversión Causal | B: Error de Campo Semántico | C: CLAVE | D: Sobregeneralización",
+      "analisis_evaluador": {
+        "A": "Invierte el sentido de la escala de pH.",
+        "B": "Desconoce el efecto neutralizante del bicarbonato sobre el vinagre.",
+        "C": "Relaciona correctamente neutralización con el cambio de rango en la tabla.",
+        "D": "Exagera el desplazamiento hacia valores extremos de basicidad."
+      },
+      "impacto_directivo": "Integrar lectura de indicadores químicos con reacciones de neutralización.",
+      "guia_acudiente": "Converse sobre cómo una sustancia básica equilibra a una ácida hasta volverla neutra.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-BIO-035",
+      "orden_prueba": 35.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-BIO-35",
+      "recurso_visual": null,
+      "contexto": "Al observar células vegetales de hoja de elodea bajo el microscopio escolar, un grupo de estudiantes identifica una estructura rígida externa que rodea la membrana plasmática y unos organelos internos encargados de captar la luz solar para producir azúcares mediante fotosíntesis.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cuáles son, en orden, la estructura rígida externa y los organelos fotosintéticos observados?",
+      "opciones": {
+        "A": "Pared celular y cloroplastos.",
+        "B": "Núcleo celular y ribosomas.",
+        "C": "Aparato de Golgi y lisosomas.",
+        "D": "Citoplasma y centriolos."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno vivo]: \"Explico la variabilidad en las poblaciones y la diversidad biológica como consecuencia de estrategias de reproducción, cambios genéticos y selección natural.\"",
+        "Componente": "Entorno Vivo",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Comprende procesos propios de 'Uso comprensivo del conocimiento científico' en el componente entorno vivo.",
+        "Evidencia": "Identifica información, relaciones o criterios del estímulo en nivel bajo para responder a: Cuáles son, en orden, la estructura rígida externa y los organelos fotosintéticos observados.",
+        "Tarea": "Localizar la respuesta correcta en el estímulo (NS-G09-P1-BIO-035) respondiendo a: Cuáles son, en orden, la estructura rígida externa y los organelos fotosintéticos observados."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Recordar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Recordar' al responder: ¿Cuáles son, en orden, la estructura rígida externa y los organelos fotosintéticos observados?",
+        "Marzano": "Recuperación",
+        "Justif_Marzano": "Opera en el nivel 'Recuperación' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 1.0,
+        "Justif_TAED": "Recuperación y verificación directa de datos explícitos en el estímulo o recurso visual.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: la pared celular brinda soporte rígido externo y los cloroplastos realizan la fotosíntesis en células vegetales.",
+        "B": "Error de Campo Semántico: el núcleo almacena ADN y los ribosomas sintetizan proteínas.",
+        "C": "Error de Campo Semántico: empaquetan sustancias y digieren desechos, no hacen fotosíntesis.",
+        "D": "Error de Campo Semántico: los centriolos participan en división celular animal, no en fotosíntesis."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Campo Semántico | C: Error de Campo Semántico | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Reconoce organelos y estructuras propias de la célula vegetal.",
+        "B": "Confunde funciones genéticas y proteicas con fotosíntesis.",
+        "C": "Asigna funciones de transporte y digestión celular.",
+        "D": "Confunde estructuras animales con organelos vegetales."
+      },
+      "impacto_directivo": "Consolidar reconocimiento funcional de estructuras de la célula vegetal.",
+      "guia_acudiente": "Pídale nombrar qué partes tienen las células de las plantas que no tienen las animales.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-BIO-036",
+      "orden_prueba": 36.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-BIO-36",
+      "recurso_visual": null,
+      "contexto": "En una planta de arveja, el alelo para semilla lisa (L) es dominante sobre el alelo para semilla rugosa (l). Un agricultor cruza dos plantas heterocigotas (Ll × Ll) y recolecta 400 semillas de la descendencia.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "De acuerdo con las leyes de Mendel, ¿cuál es la proporción fenotípica esperada entre semillas lisas y rugosas en esa descendencia?",
+      "opciones": {
+        "A": "100 % semillas rugosas (ll), porque el alelo recesivo anula al dominante.",
+        "B": "50 % semillas lisas y 50 % semillas rugosas.",
+        "C": "100 % semillas lisas (LL), porque ambos padres tienen el alelo L.",
+        "D": "75 % semillas lisas (LL o Ll) y 25 % semillas rugosas (ll)."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno vivo]: \"Explico la variabilidad en las poblaciones y la diversidad biológica como consecuencia de estrategias de reproducción, cambios genéticos y selección natural.\"",
+        "Componente": "Entorno Vivo",
+        "Competencia": "Explicación de fenómenos",
+        "Afirmacion": "Aplica procesos propios de 'Explicación de fenómenos' en el componente entorno vivo.",
+        "Evidencia": "Aplica información, relaciones o criterios del estímulo en nivel medio para responder a: De acuerdo con las leyes de Mendel, ¿cuál es la proporción fenotípica esperada entre semillas lisas y rugosas en esa descendencia.",
+        "Tarea": "Aplicar la respuesta correcta en el estímulo (NS-G09-P1-BIO-036) respondiendo a: De acuerdo con las leyes de Mendel, ¿cuál es la proporción fenotípica esperada entre semillas lisas y rugosas en esa descendencia."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Aplicar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Aplicar' al responder: De acuerdo con las leyes de Mendel, ¿cuál es la proporción fenotípica esperada entre semillas lisas y rugosas en esa descendencia?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Explicación de fenómenos'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Lógica: el alelo L domina sobre l, no al revés.",
+        "B": "Error de Procedimiento: 50 % / 50 % corresponde al cruce Ll × ll, no a Ll × Ll.",
+        "C": "Sobregeneralización: ignora que al combinarse l con l aparece el fenotipo rugoso (25 %).",
+        "D": "Clave correcta: el cuadro de Punnett de Ll × Ll produce 1 LL : 2 Ll : 1 ll, es decir, 3/4 (75 %) lisas y 1/4 (25 %) rugosas."
+      },
+      "tipologia_trampas": "A: Inversión Lógica | B: Error de Procedimiento | C: Sobregeneralización | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Invierte la relación de dominancia genética.",
+        "B": "Confunde cruce monohíbrido entre heterocigotos con cruce de prueba.",
+        "C": "Omite la recombinación de los alelos recesivos.",
+        "D": "Resuelve correctamente la proporción fenotípica mendeliana 3:1."
+      },
+      "impacto_directivo": "Reforzar predicción genética con cuadros de Punnett en 9.°.",
+      "guia_acudiente": "Invítelo a dibujar el cuadro de cuatro casillas combinando L y l de cada planta.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-BIO-037",
+      "orden_prueba": 37.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-BIO-037",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-BIO-037",
+        "materia": "Ciencias Naturales",
+        "items": "#37-#38",
+        "tipo": "Diagrama de red trófica de humedal",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1aqRyoA3t0IJt8NePAd_P8en-GUTEOLvr/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-BIO-037.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-BIO-037.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-BIO-037.jpg]\n\nObserva la red trófica de un humedal andino donde las flechas indican la dirección en que fluye la energía desde un organismo hacia quien lo consume o descompone.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-BIO-037.jpg"
+      ],
+      "enunciado": "Según la red trófica ilustrada, ¿qué organismos cumplen el papel de productores primarios al transformar la energía solar?",
+      "opciones": {
+        "A": "Los caracoles acuáticos y las ranas.",
+        "B": "Las garzas blancas y los peces omnívoros.",
+        "C": "Las algas microscópicas y los juncos.",
+        "D": "Las bacterias y hongos del sedimento."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno vivo]: \"Explico la variabilidad en las poblaciones y la diversidad biológica como consecuencia de estrategias de reproducción, cambios genéticos y selección natural.\"",
+        "Componente": "Entorno Vivo",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Comprende procesos propios de 'Uso comprensivo del conocimiento científico' en el componente entorno vivo.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según la red trófica ilustrada, ¿qué organismos cumplen el papel de productores primarios al transformar la energía solar.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-BIO-037) respondiendo a: Según la red trófica ilustrada, ¿qué organismos cumplen el papel de productores primarios al transformar la energía solar."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según la red trófica ilustrada, ¿qué organismos cumplen el papel de productores primarios al transformar la energía solar?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: son consumidores (primario y secundario).",
+        "B": "Error de Campo Semántico: corresponden a niveles tróficos superiores (consumidores).",
+        "C": "Clave correcta: las algas y los juncos realizan fotosíntesis y constituyen la base energética de la red.",
+        "D": "Error de Campo Semántico: son descomponedores que reciclan materia orgánica."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: Error de Campo Semántico | C: CLAVE | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Confunde consumidores con productores.",
+        "B": "Ubica depredadores en la base trófica.",
+        "C": "Identifica correctamente a los organismos autótrofos fotosintéticos.",
+        "D": "Confunde descomponedores con productores."
+      },
+      "impacto_directivo": "Consolidar roles tróficos en ecosistemas acuáticos.",
+      "guia_acudiente": "Pídale señalar de dónde parten todas las flechas de energía en el dibujo.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-BIO-038",
+      "orden_prueba": 38.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-BIO-037",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-BIO-037",
+        "materia": "Ciencias Naturales",
+        "items": "#37-#38",
+        "tipo": "Diagrama de red trófica de humedal",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1aqRyoA3t0IJt8NePAd_P8en-GUTEOLvr/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-BIO-037.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-BIO-037.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-BIO-037.jpg]\n\nCon base en la misma red trófica del humedal, una descarga de aguas residuales elimina por completo a la población de caracoles acuáticos en pocos meses, mientras los demás factores físicos del agua logran estabilizarse.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-BIO-037.jpg"
+      ],
+      "enunciado": "Si los caracoles desaparecen, ¿cuál es el efecto directo más probable a corto plazo sobre las poblaciones conectadas a ellos en la red?",
+      "opciones": {
+        "A": "Las garzas se vuelven organismos productores para compensar la falta de energía.",
+        "B": "Aumenta temporalmente la biomasa de algas y disminuye el alimento disponible para las ranas.",
+        "C": "Los juncos desaparecen de inmediato porque dependían de comer caracoles.",
+        "D": "Las bacterias descomponedoras dejan de recibir materia orgánica de todo el humedal."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno vivo]: \"Explico la variabilidad en las poblaciones y la diversidad biológica como consecuencia de estrategias de reproducción, cambios genéticos y selección natural.\"",
+        "Componente": "Entorno Vivo",
+        "Competencia": "Explicación de fenómenos",
+        "Afirmacion": "Analiza procesos propios de 'Explicación de fenómenos' en el componente entorno vivo.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel alto para responder a: Si los caracoles desaparecen, ¿cuál es el efecto directo más probable a corto plazo sobre las poblaciones conectadas a ellos en la red.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-BIO-038) respondiendo a: Si los caracoles desaparecen, ¿cuál es el efecto directo más probable a corto plazo sobre las poblaciones conectadas a ellos en la red."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Si los caracoles desaparecen, ¿cuál es el efecto directo más probable a corto plazo sobre las poblaciones conectadas a ellos en la red?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Explicación de fenómenos'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Alucinación Biológica: los animales no pueden volverse autótrofos.",
+        "B": "Clave correcta: al desaparecer el herbívoro (caracol), disminuye la depredación sobre las algas (sube su biomasa) y se reduce el alimento de su depredador (rana).",
+        "C": "Inversión Causal: los juncos son productores, no consumen caracoles.",
+        "D": "Sobregeneralización: las bacterias siguen recibiendo restos de juncos, algas, peces y garzas."
+      },
+      "tipologia_trampas": "A: Alucinación Biológica | B: CLAVE | C: Inversión Causal | D: Sobregeneralización",
+      "analisis_evaluador": {
+        "A": "Atribuye fotosíntesis a un consumidor terciario.",
+        "B": "Analiza efectos en cascada arriba y abajo de un eslabón removido.",
+        "C": "Invierte la dirección de las flechas tróficas.",
+        "D": "Exagera el impacto sobre el ciclo descomponedor."
+      },
+      "impacto_directivo": "Fortalecer pensamiento sistémico sobre alteraciones en redes tróficas.",
+      "guia_acudiente": "Pregúntele qué pasa con el pasto y con los zorros si desaparecen los conejos.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-BIO-039",
+      "orden_prueba": 39.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-BIO-39",
+      "recurso_visual": null,
+      "contexto": "En una vereda donde se cultiva maíz, un agricultor nota que cada año los insectos plaga resisten mejor el mismo insecticida químico aplicado a igual dosis. Al revisar el cultivo, observa que en la primera aplicación sobrevivieron unos pocos insectos que ya tenían de forma natural una variación genética que toleraba el veneno.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "Según la teoría de la selección natural, ¿por qué la población actual de insectos resiste ese insecticida?",
+      "opciones": {
+        "A": "Porque los insectos aprendieron a esconderse bajo las hojas cada vez que llueve.",
+        "B": "Porque el insecticida modificó intencionalmente el ADN de todos los insectos presentes para ayudarlos.",
+        "C": "Porque cada insecto decidió volverse fuerte durante su vida al probar el veneno.",
+        "D": "Porque los individuos con resistencia previa sobrevivieron y heredaron ese rasgo a sus crías."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno vivo]: \"Explico la variabilidad en las poblaciones y la diversidad biológica como consecuencia de estrategias de reproducción, cambios genéticos y selección natural.\"",
+        "Componente": "Entorno Vivo",
+        "Competencia": "Explicación de fenómenos",
+        "Afirmacion": "Analiza procesos propios de 'Explicación de fenómenos' en el componente entorno vivo.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Según la teoría de la selección natural, ¿por qué la población actual de insectos resiste ese insecticida.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-BIO-039) respondiendo a: Según la teoría de la selección natural, ¿por qué la población actual de insectos resiste ese insecticida."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Según la teoría de la selección natural, ¿por qué la población actual de insectos resiste ese insecticida?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Explicación de fenómenos'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Error de Campo Semántico: atribuye la resistencia a un hábito de evasión no genético.",
+        "B": "Alucinación / Teleología: el químico actúa como agente selector, no como diseñador intencional.",
+        "C": "Lamarckismo / Inversión Causal: los rasgos no surgen por voluntad del individuo frente al ambiente.",
+        "D": "Clave correcta: la selección natural actúa sobre variación heredable previa, aumentando su frecuencia en las generaciones siguientes."
+      },
+      "tipologia_trampas": "A: Error de Campo Semántico | B: Alucinación / Teleología | C: Lamarckismo / Inversión Causal | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Confunde respuesta conductual con evolución genética.",
+        "B": "Atribuye intencionalidad al agente químico.",
+        "C": "Aplica la idea errónea de herencia de caracteres adquiridos por esfuerzo.",
+        "D": "Explica la resistencia mediante supervivencia diferencial y herencia."
+      },
+      "impacto_directivo": "Corregir concepciones lamarckistas sobre evolución y resistencia biológica.",
+      "guia_acudiente": "Converse sobre por qué los rasgos que ayudan a sobrevivir pasan de padres a hijos.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-BIO-040",
+      "orden_prueba": 40.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-BIO-40",
+      "recurso_visual": null,
+      "contexto": "Durante una carrera atlética escolar, el cuerpo de una estudiante mantiene su temperatura interna estable cerca de 37 °C gracias a la sudoración y a la dilatación de los vasos sanguíneos de la piel, mientras aumenta su frecuencia respiratoria para suministrar más oxígeno a los músculos.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Cómo se denomina esta capacidad de los organismos para regular su medio interno frente a los cambios del esfuerzo físico?",
+      "opciones": {
+        "A": "Homeostasis.",
+        "B": "Metamorfosis.",
+        "C": "Fermentación.",
+        "D": "Especiación."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Entorno vivo]: \"Explico la variabilidad en las poblaciones y la diversidad biológica como consecuencia de estrategias de reproducción, cambios genéticos y selección natural.\"",
+        "Componente": "Entorno Vivo",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Comprende procesos propios de 'Uso comprensivo del conocimiento científico' en el componente entorno vivo.",
+        "Evidencia": "Identifica información, relaciones o criterios del estímulo en nivel bajo para responder a: Cómo se denomina esta capacidad de los organismos para regular su medio interno frente a los cambios del esfuerzo físico.",
+        "Tarea": "Localizar la respuesta correcta en el estímulo (NS-G09-P1-BIO-040) respondiendo a: Cómo se denomina esta capacidad de los organismos para regular su medio interno frente a los cambios del esfuerzo físico."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Recordar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Recordar' al responder: ¿Cómo se denomina esta capacidad de los organismos para regular su medio interno frente a los cambios del esfuerzo físico?",
+        "Marzano": "Recuperación",
+        "Justif_Marzano": "Opera en el nivel 'Recuperación' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 1.0,
+        "Justif_TAED": "Recuperación y verificación directa de datos explícitos en el estímulo o recurso visual.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: la homeostasis es el mantenimiento del equilibrio interno (temperatura, gases, agua) ante variaciones externas o internas.",
+        "B": "Error de Campo Semántico: la metamorfosis es una transformación del desarrollo en insectos o anfibios.",
+        "C": "Error de Campo Semántico: la fermentación es una ruta metabólica anaerobia.",
+        "D": "Error de Campo Semántico: la especiación es la formación de nuevas especies a escala evolutiva."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Error de Campo Semántico | C: Error de Campo Semántico | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Reconoce el concepto fisiológico de homeostasis.",
+        "B": "Confunde regulación fisiológica con desarrollo morfológico.",
+        "C": "Confunde regulación sistémica con ruta bioquímica.",
+        "D": "Confunde fisiología individual con proceso evolutivo."
+      },
+      "impacto_directivo": "Afianzar vocabulario científico fundamental sobre regulación fisiológica.",
+      "guia_acudiente": "Pregúntele por qué sudamos cuando hace calor o corremos.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CTS-041",
+      "orden_prueba": 41.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-CTS-41",
+      "recurso_visual": null,
+      "contexto": "Un municipio estudia instalar un relleno sanitario técnico para reemplazar un botadero a cielo abierto donde actualmente se mezclan residuos orgánicos, plásticos y pilas usadas sin impermeabilizar el suelo. Los técnicos explican que, al filtrarse el agua lluvia entre la basura del botadero actual, se forman líquidos contaminantes llamados lixiviados que llegan a las quebradas.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Por qué resulta prioritario impermeabilizar la base del nuevo relleno sanitario y separar las pilas usadas?",
+      "opciones": {
+        "A": "Para acelerar la mezcla de metales pesados con las aguas subterráneas.",
+        "B": "Para evitar que las plantas del bosque cercano realicen fotosíntesis.",
+        "C": "Para impedir que los lixiviados con metales tóxicos contaminen el suelo y las quebradas.",
+        "D": "Para convertir automáticamente los plásticos en agua potable dentro del relleno."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Ciencia, Tecnología y Sociedad]: \"Analizo el potencial de los recursos naturales y las implicaciones éticas, ambientales y sociales del desarrollo científico y tecnológico.\"",
+        "Componente": "Ciencia, Tecnología y Sociedad",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Comprende procesos propios de 'Uso comprensivo del conocimiento científico' en el componente ciencia, tecnología y sociedad.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Por qué resulta prioritario impermeabilizar la base del nuevo relleno sanitario y separar las pilas usadas.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-CTS-041) respondiendo a: Por qué resulta prioritario impermeabilizar la base del nuevo relleno sanitario y separar las pilas usadas."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: ¿Por qué resulta prioritario impermeabilizar la base del nuevo relleno sanitario y separar las pilas usadas?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Lógica: la impermeabilización busca evitar esa mezcla, no acelerarla.",
+        "B": "Alucinación: el relleno no tiene como fin inhibir la fotosíntesis.",
+        "C": "Clave correcta: la geomembrana retiene lixiviados y separar pilas evita metales pesados en fuentes hídricas.",
+        "D": "Error de Campo Semántico: el relleno no convierte plástico en agua potable."
+      },
+      "tipologia_trampas": "A: Inversión Lógica | B: Alucinación | C: CLAVE | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Invierte el objetivo ambiental de la obra.",
+        "B": "Introduce un efecto biológico ajeno.",
+        "C": "Comprende la función sanitaria de barreras físicas y manejo de residuos peligrosos.",
+        "D": "Atribuye una transformación química imposible al relleno."
+      },
+      "impacto_directivo": "Promover comprensión CTS sobre gestión de residuos sólidos y protección hídrica.",
+      "guia_acudiente": "Converse en casa por qué las pilas usadas no deben ir a la basura común.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CTS-042",
+      "orden_prueba": 42.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-CTS-042",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-CTS-042",
+        "materia": "Ciencias Naturales",
+        "items": "#42-#43",
+        "tipo": "Infografía comparativa de matriz energética",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1VnCYZsrJ_C3RYDpWmP2n1hrdg67TwNA-/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CTS-042.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CTS-042.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CTS-042.jpg]\n\nObserva la infografía sobre la matriz de generación eléctrica de la Región Cordillera en 2024, que compara cuatro fuentes: hidroeléctrica, solar fotovoltaica, eólica y termoeléctrica a carbón.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CTS-042.jpg"
+      ],
+      "enunciado": "Con base en los datos de la infografía, ¿qué característica distingue a la energía hidroeléctrica frente a la termoeléctrica a carbón en esa región?",
+      "opciones": {
+        "A": "Emite más gramos de CO2 por kWh que la termoeléctrica a carbón.",
+        "B": "Aporta el 55 % de la matriz con bajas emisiones (24 g CO2/kWh), aunque depende de las lluvias.",
+        "C": "Funciona únicamente durante la noche y no requiere agua para operar.",
+        "D": "Aporta solo el 10 % de la matriz eléctrica y tiene disponibilidad climática constante todo el año."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Ciencia, Tecnología y Sociedad]: \"Analizo el potencial de los recursos naturales y las implicaciones éticas, ambientales y sociales del desarrollo científico y tecnológico.\"",
+        "Componente": "Ciencia, Tecnología y Sociedad",
+        "Competencia": "Indagación",
+        "Afirmacion": "Analiza procesos propios de 'Indagación' en el componente ciencia, tecnología y sociedad.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Con base en los datos de la infografía, ¿qué característica distingue a la energía hidroeléctrica frente a la termoeléctrica a carbón en esa región.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CTS-042) respondiendo a: Con base en los datos de la infografía, ¿qué característica distingue a la energía hidroeléctrica frente a la termoeléctrica a carbón en esa región."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: Con base en los datos de la infografía, ¿qué característica distingue a la energía hidroeléctrica frente a la termoeléctrica a carbón en esa región?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Indagación'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Visual: el carbón emite 820 g CO2/kWh frente a 24 g CO2/kWh de la hidroeléctrica.",
+        "B": "Clave correcta: la tabla/infografía muestra 55 % de aporte, 24 g CO2/kWh y sensibilidad a sequías.",
+        "C": "Error de Campo Semántico: confunde características nocturnas y descarta el agua.",
+        "D": "Lectura Literal Imprecisa: 10 % y disponibilidad constante corresponden a otros rubros mal mezclados."
+      },
+      "tipologia_trampas": "A: Inversión Visual | B: CLAVE | C: Error de Campo Semántico | D: Lectura Literal Imprecisa",
+      "analisis_evaluador": {
+        "A": "Invierte las emisiones comparadas de ambas fuentes.",
+        "B": "Integra tres variables de la infografía (aporte, emisiones y vulnerabilidad climática).",
+        "C": "Atribuye propiedades falsas a la generación hidráulica.",
+        "D": "Lee erróneamente los porcentajes de la matriz."
+      },
+      "impacto_directivo": "Fortalecer lectura multivariable de matrices energéticas.",
+      "guia_acudiente": "Pregúntele por qué cuando hay sequía prolongada pueden bajar los embalses de energía.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CTS-043",
+      "orden_prueba": 43.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "discontinuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "REC-G09-P1-CTS-042",
+      "recurso_visual": {
+        "recurso_id": "REC-G09-P1-CTS-042",
+        "materia": "Ciencias Naturales",
+        "items": "#42-#43",
+        "tipo": "Infografía comparativa de matriz energética",
+        "formato": "16:9",
+        "url_drive": "https://drive.google.com/file/d/1VnCYZsrJ_C3RYDpWmP2n1hrdg67TwNA-/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CTS-042.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/REC-G09-P1-CTS-042.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CTS-042.jpg]\n\nConsiderando la misma infografía de la Región Cordillera, los meteorólogos pronostican una sequía severa de ocho meses que reducirá a la mitad la capacidad hidroeléctrica. Para evitar apagones mientras se reduce la huella de carbono a mediano plazo, el comité técnico evalúa alternativas.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/REC-G09-P1-CTS-042.jpg"
+      ],
+      "enunciado": "¿Cuál estrategia responde de manera más equilibrada al riesgo de sequía y al objetivo de bajas emisiones mostrado en la infografía?",
+      "opciones": {
+        "A": "Eliminar todas las plantas solares y eólicas del país para construir únicamente más represas hidroeléctricas.",
+        "B": "Apagar las redes eléctricas rurales durante ocho meses para ahorrar el agua de los ríos.",
+        "C": "Sustituir toda la matriz por termoeléctricas a carbón porque tienen el menor impacto en CO2.",
+        "D": "Ampliar la capacidad solar y eólica con sistemas de respaldo para diversificar la matriz ante la sequía."
+      },
+      "clave": "D",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Ciencia, Tecnología y Sociedad]: \"Analizo el potencial de los recursos naturales y las implicaciones éticas, ambientales y sociales del desarrollo científico y tecnológico.\"",
+        "Componente": "Ciencia, Tecnología y Sociedad",
+        "Competencia": "Explicación de fenómenos",
+        "Afirmacion": "Evalúa procesos propios de 'Explicación de fenómenos' en el componente ciencia, tecnología y sociedad.",
+        "Evidencia": "Contrasta información, relaciones o criterios del estímulo en nivel alto para responder a: Cuál estrategia responde de manera más equilibrada al riesgo de sequía y al objetivo de bajas emisiones mostrado en la infografía.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CTS-043) respondiendo a: Cuál estrategia responde de manera más equilibrada al riesgo de sequía y al objetivo de bajas emisiones mostrado en la infografía."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Evaluar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Evaluar' al responder: ¿Cuál estrategia responde de manera más equilibrada al riesgo de sequía y al objetivo de bajas emisiones mostrado en la infografía?",
+        "Marzano": "Utilización del conocimiento",
+        "Justif_Marzano": "Opera en el nivel 'Utilización del conocimiento' de Marzano & Kendall integrando el estímulo con la competencia 'Explicación de fenómenos'.",
+        "TAED": 4.0,
+        "Justif_TAED": "Evaluación de supuestos, sesgos, validez metodológica o implicaciones éticas/ambientales.",
+        "Descriptor_Nivel": "Nivel 4 (Avanzado): evalúa críticamente argumentos, modela situaciones complejas o detecta sesgos y supuestos implícitos.",
+        "Complejidad": "Alto",
+        "Justif_Complejidad": "Complejidad Alto: requiere evaluación crítica, modelación multivariable o detección de sesgos."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Lógica: más represas no resuelven la vulnerabilidad ante una sequía regional.",
+        "B": "Falsa Dicotomía / Inviable: deja sin servicio esencial a la población rural.",
+        "C": "Alucinación / Sesgo de Datos: el carbón tiene las emisiones más altas (820 g CO2/kWh).",
+        "D": "Clave correcta: solar (45 g CO2/kWh) y eólica (12 g CO2/kWh) diversifican fuentes no dependientes de lluvias manteniendo bajas emisiones."
+      },
+      "tipologia_trampas": "A: Inversión Lógica | B: Falsa Dicotomía / Inviable | C: Alucinación / Sesgo de Datos | D: CLAVE",
+      "analisis_evaluador": {
+        "A": "Profundiza la dependencia hídrica frente a una sequía.",
+        "B": "Propone una medida excluyente sin solución técnica.",
+        "C": "Contradice los datos de emisiones de la infografía.",
+        "D": "Evalúa transición energética equilibrando seguridad y sostenibilidad."
+      },
+      "impacto_directivo": "Desarrollar criterio científico-ciudadano sobre transición y seguridad energética.",
+      "guia_acudiente": "Converse sobre por qué conviene combinar varias fuentes de energía limpia y no depender de una sola.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CTS-044",
+      "orden_prueba": 44.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "continuo",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "TXT-G09-P1-CTS-44",
+      "recurso_visual": null,
+      "contexto": "En una campaña de salud pública escolar se explica que el uso frecuente de antibióticos sin fórmula médica para tratar resfriados comunes (causados por virus) no cura el resfriado y favorece la aparición de bacterias resistentes en el organismo.",
+      "url_imagenes_en_contexto": [],
+      "enunciado": "¿Por qué es ineficaz y riesgoso usar antibióticos contra un resfriado viral?",
+      "opciones": {
+        "A": "Porque los antibióticos actúan sobre bacterias, no sobre virus, y seleccionan cepas bacterianas resistentes.",
+        "B": "Porque los antibióticos fortalecen directamente a los virus al convertirse en vitaminas.",
+        "C": "Porque los resfriados virales se curan únicamente aumentando la dosis diaria de antibióticos.",
+        "D": "Porque las bacterias beneficiosas se transforman en virus cuando entran en contacto con el medicamento."
+      },
+      "clave": "A",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Ciencia, Tecnología y Sociedad]: \"Analizo el potencial de los recursos naturales y las implicaciones éticas, ambientales y sociales del desarrollo científico y tecnológico.\"",
+        "Componente": "Ciencia, Tecnología y Sociedad",
+        "Competencia": "Uso comprensivo del conocimiento científico",
+        "Afirmacion": "Comprende procesos propios de 'Uso comprensivo del conocimiento científico' en el componente ciencia, tecnología y sociedad.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Por qué es ineficaz y riesgoso usar antibióticos contra un resfriado viral.",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-CTS-044) respondiendo a: Por qué es ineficaz y riesgoso usar antibióticos contra un resfriado viral."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: ¿Por qué es ineficaz y riesgoso usar antibióticos contra un resfriado viral?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Uso comprensivo del conocimiento científico'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Clave correcta: los antibióticos atacan estructuras bacterianas inexistentes en virus y su uso innecesario selecciona bacterias resistentes.",
+        "B": "Alucinación Biológica: los antibióticos no se convierten en vitaminas ni nutren virus.",
+        "C": "Inversión Lógica: aumentar la dosis no hace eficaz un antibiótico contra un virus.",
+        "D": "Error de Campo Semántico: una bacteria no se transforma en virus."
+      },
+      "tipologia_trampas": "A: CLAVE | B: Alucinación Biológica | C: Inversión Lógica | D: Error de Campo Semántico",
+      "analisis_evaluador": {
+        "A": "Diferencia agentes bacterianos de virales y comprende el riesgo de automedicación.",
+        "B": "Atribuye propiedades nutricionales falsas al antibiótico.",
+        "C": "Refuerza la creencia errónea de la automedicación.",
+        "D": "Confunde microorganismos distintos."
+      },
+      "impacto_directivo": "Reforzar alfabetización en salud pública y uso responsable de antibióticos.",
+      "guia_acudiente": "Recuerde en familia que los antibióticos solo deben usarse bajo fórmula médica.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CTS-045",
+      "orden_prueba": 45.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B3",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B3",
+        "materia": "Ciencias Naturales",
+        "items": "#45-#46",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/1otg-1Vm7Ht8RHbMb8eA6neruKv54rNWg/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B3.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B3.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B3.jpg]\n\nObserva el CÓMIC DE APERTURA DEL BLOQUE 3, donde Mateo y Sofía visitan el laboratorio escolar de monitoreo del río y revisan la tabla de muestras tomada en dos puntos distintos.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B3.jpg"
+      ],
+      "enunciado": "Según los datos visibles en la libreta de campo del cómic, ¿qué diferencia se registró entre el Punto 1 (aguas arriba del pueblo) y el Punto 2 (después del vertimiento sin tratar)?",
+      "opciones": {
+        "A": "En el Punto 2 aumentó el oxígeno disuelto y desapareció la turbidez del agua.",
+        "B": "Ambos puntos mantuvieron exactamente el mismo nivel de oxígeno disuelto y turbidez.",
+        "C": "En el Punto 2 disminuyó el oxígeno disuelto de 8,0 mg/L a 3,5 mg/L y aumentó la turbidez.",
+        "D": "En el Punto 1 el agua presentó mayor turbidez y menor oxígeno que en el Punto 2."
+      },
+      "clave": "C",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Ciencia, Tecnología y Sociedad]: \"Analizo el potencial de los recursos naturales y las implicaciones éticas, ambientales y sociales del desarrollo científico y tecnológico.\"",
+        "Componente": "Ciencia, Tecnología y Sociedad",
+        "Competencia": "Indagación",
+        "Afirmacion": "Comprende procesos propios de 'Indagación' en el componente ciencia, tecnología y sociedad.",
+        "Evidencia": "Interpreta información, relaciones o criterios del estímulo en nivel bajo para responder a: Según los datos visibles en la libreta de campo del cómic, ¿qué diferencia se registró entre el Punto 1 (aguas arriba del pueblo) y el Punto 2 (después del vertimiento sin tratar).",
+        "Tarea": "Determinar la respuesta correcta en el estímulo (NS-G09-P1-CTS-045) respondiendo a: Según los datos visibles en la libreta de campo del cómic, ¿qué diferencia se registró entre el Punto 1 (aguas arriba del pueblo) y el Punto 2 (después del vertimiento sin tratar)."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Comprender",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Comprender' al responder: Según los datos visibles en la libreta de campo del cómic, ¿qué diferencia se registró entre el Punto 1 (aguas arriba del pueblo) y el Punto 2 (después del vertimiento sin tratar)?",
+        "Marzano": "Comprensión",
+        "Justif_Marzano": "Opera en el nivel 'Comprensión' de Marzano & Kendall integrando el estímulo con la competencia 'Indagación'.",
+        "TAED": 2.0,
+        "Justif_TAED": "Procesamiento e interpretación de relaciones lógicas, causales o cuantitativas en el contexto.",
+        "Descriptor_Nivel": "Nivel 2 (Mínimo): localiza información explícita o aplica conceptos directos en contextos familiares.",
+        "Complejidad": "Bajo",
+        "Justif_Complejidad": "Complejidad Bajo: requiere localización directa y verificación literal."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Visual: el oxígeno disuelto bajó y la turbidez subió en el Punto 2.",
+        "B": "Lectura Literal Imprecisa: los valores registrados en la libreta son distintos.",
+        "C": "Clave correcta: recoge fielmente la lectura de la libreta del cómic (8,0 mg/L a 3,5 mg/L y aumento de turbidez).",
+        "D": "Inversión Lógica: invierte los datos del Punto 1 y del Punto 2."
+      },
+      "tipologia_trampas": "A: Inversión Visual | B: Lectura Literal Imprecisa | C: CLAVE | D: Inversión Lógica",
+      "analisis_evaluador": {
+        "A": "Invierte la dirección de ambos indicadores de calidad hídrica.",
+        "B": "Ignora las diferencias numéricas visibles en el cómic.",
+        "C": "Extrae con exactitud los datos experimentales de la viñeta.",
+        "D": "Confunde los dos puntos de muestreo."
+      },
+      "impacto_directivo": "Practicar lectura de datos experimentales integrados en narrativa visual.",
+      "guia_acudiente": "Pídale leer en la historieta los números de oxígeno antes y después del vertimiento.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    },
+    {
+      "id": "NS-G09-P1-CTS-046",
+      "orden_prueba": 46.0,
+      "codigo_prueba": "NS-G09-P1-2026",
+      "grado": 9.0,
+      "bloque": 3.0,
+      "materia": "Ciencias Naturales",
+      "formato_contexto": "comic_estandarizado",
+      "formato_opciones": "texto",
+      "numero_opciones": 4.0,
+      "recurso_id": "COMIC-G09-P1-B3",
+      "recurso_visual": {
+        "recurso_id": "COMIC-G09-P1-B3",
+        "materia": "Ciencias Naturales",
+        "items": "#45-#46",
+        "tipo": "Cómic de apertura (4 viñetas)",
+        "formato": "1:1",
+        "url_drive": "https://drive.google.com/file/d/1otg-1Vm7Ht8RHbMb8eA6neruKv54rNWg/view",
+        "url_color": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B3.jpg",
+        "url_blanco_negro": "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/COMIC-G09-P1-B3.png",
+        "estado_imagen": "APROBADA (2B)",
+        "estado_http": "Color 200 / BN 200"
+      },
+      "contexto": "[Imagen: https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B3.jpg]\n\nRetoma el CÓMIC DE APERTURA DEL BLOQUE 3, donde Mateo pregunta cómo comprobar de forma científica si una planta de tratamiento mejora la calidad del río antes de declararla exitosa.",
+      "url_imagenes_en_contexto": [
+        "https://nova-saber-web.ndss.workers.dev/recursos/g09-p1/color/COMIC-G09-P1-B3.jpg"
+      ],
+      "enunciado": "¿Por qué Sofía insiste en medir los mismos indicadores antes y después del tratamiento en varias fechas distintas?",
+      "opciones": {
+        "A": "Para demostrar que el agua del río nunca cambia sin importar la época del año.",
+        "B": "Para contar con datos comparables y verificar si la mejora se mantiene en el tiempo.",
+        "C": "Para evitar que los estudiantes utilicen termómetros o sensores durante la práctica.",
+        "D": "Para reemplazar las mediciones numéricas por opiniones personales de los visitantes."
+      },
+      "clave": "B",
+      "curriculo": {
+        "EBC": "[MEN EBC 8°–9° · Ciencia, Tecnología y Sociedad]: \"Analizo el potencial de los recursos naturales y las implicaciones éticas, ambientales y sociales del desarrollo científico y tecnológico.\"",
+        "Componente": "Ciencia, Tecnología y Sociedad",
+        "Competencia": "Indagación",
+        "Afirmacion": "Analiza procesos propios de 'Indagación' en el componente ciencia, tecnología y sociedad.",
+        "Evidencia": "Relaciona información, relaciones o criterios del estímulo en nivel medio para responder a: Por qué Sofía insiste en medir los mismos indicadores antes y después del tratamiento en varias fechas distintas.",
+        "Tarea": "Comparar la respuesta correcta en el estímulo (NS-G09-P1-CTS-046) respondiendo a: Por qué Sofía insiste en medir los mismos indicadores antes y después del tratamiento en varias fechas distintas."
+      },
+      "clasificacion_cognitiva": {
+        "Bloom": "Analizar",
+        "Justif_Bloom": "El estudiante ejecuta el proceso cognitivo 'Analizar' al responder: ¿Por qué Sofía insiste en medir los mismos indicadores antes y después del tratamiento en varias fechas distintas?",
+        "Marzano": "Análisis",
+        "Justif_Marzano": "Opera en el nivel 'Análisis' de Marzano & Kendall integrando el estímulo con la competencia 'Indagación'.",
+        "TAED": 3.0,
+        "Justif_TAED": "Análisis crítico, modelación o contraste entre fuentes, variables o representaciones.",
+        "Descriptor_Nivel": "Nivel 3 (Satisfactorio): relaciona variables, infiere causas o interpreta representaciones discontinuas para resolver problemas.",
+        "Complejidad": "Medio",
+        "Justif_Complejidad": "Complejidad Medio: requiere relación de variables o inferencia sobre el estímulo."
+      },
+      "retroalimentacion_estudiante": {
+        "A": "Inversión Lógica: se mide en varias fechas justamente porque el río puede variar.",
+        "B": "Clave correcta: comparar mediciones estandarizadas en distintos momentos permite evaluar eficacia real y reproducibilidad.",
+        "C": "Error de Campo Semántico: medir requiere instrumentos, no evitarlos.",
+        "D": "Inversión Lógica: busca objetividad cuantitativa, no reemplazarla por opiniones."
+      },
+      "tipologia_trampas": "A: Inversión Lógica | B: CLAVE | C: Error de Campo Semántico | D: Inversión Lógica",
+      "analisis_evaluador": {
+        "A": "Niega la variabilidad natural de los ecosistemas fluviales.",
+        "B": "Comprende la importancia del control experimental y el seguimiento temporal.",
+        "C": "Contradice el uso de instrumentos de medición.",
+        "D": "Confunde evidencia científica con percepción subjetiva."
+      },
+      "impacto_directivo": "Reforzar diseño experimental y monitoreo ambiental en 9.°.",
+      "guia_acudiente": "Converse sobre por qué en ciencia se mide más de una vez antes de sacar conclusiones.",
+      "autoevaluacion_ok": true,
+      "dictamen_revisores": "APROBADO 3/3 (Doble Ciclo de Cierre: 0 hallazgos)"
+    }
+  ]
+}

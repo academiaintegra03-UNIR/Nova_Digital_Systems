@@ -4,7 +4,7 @@ import { cache } from "react";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { getActiveSubscription } from "@/lib/queries/subscription";
 import { getBancoPrueba, getMateriasDisponibles } from "@/lib/prueba-gratuita/banco";
-import type { ItemPrueba, MateriaPrueba, Opcion } from "@/lib/prueba-gratuita/types";
+import { gradoPrueba, type GradoPrueba, type ItemPrueba, type MateriaPrueba, type Opcion } from "@/lib/prueba-gratuita/types";
 import type { Profile } from "@/lib/types/session";
 import type { Incidencia } from "@/lib/diagnostico/types";
 
@@ -21,6 +21,8 @@ export interface IncidenciaPrueba extends Incidencia {
 export type TiemposPrueba = Partial<Record<MateriaPrueba, number>>;
 
 export interface EstadoPrueba {
+  /** Grado de la postulación: decide el banco de preguntas. */
+  grado: GradoPrueba;
   respuestas: RespuestasPrueba;
   incidencias: IncidenciaPrueba[];
   tiempos: TiemposPrueba;
@@ -57,13 +59,23 @@ export const esCuentaPruebaGratuita = cache(async (profile: Profile): Promise<bo
 
 export async function getEstadoPrueba(profileId: string): Promise<EstadoPrueba> {
   const admin = createAdminClient();
-  const { data } = await admin
-    .from("pruebas_gratuitas")
-    .select("respuestas, incidencias, tiempos, finalizada_en")
-    .eq("profile_id", profileId)
-    .maybeSingle();
+  const [{ data }, { data: postulacion }] = await Promise.all([
+    admin
+      .from("pruebas_gratuitas")
+      .select("respuestas, incidencias, tiempos, finalizada_en")
+      .eq("profile_id", profileId)
+      .maybeSingle(),
+    admin
+      .from("postulaciones_prueba_gratuita")
+      .select("grado")
+      .eq("profile_id", profileId)
+      .order("created_at", { ascending: false })
+      .limit(1)
+      .maybeSingle(),
+  ]);
 
   return {
+    grado: gradoPrueba(postulacion?.grado),
     respuestas: (data?.respuestas ?? {}) as RespuestasPrueba,
     incidencias: (data?.incidencias ?? []) as unknown as IncidenciaPrueba[],
     tiempos: (data?.tiempos ?? {}) as TiemposPrueba,
@@ -103,9 +115,9 @@ export function tiempoTotal(tiempos: TiemposPrueba): number | null {
  * derivada de su id. Así no todos empiezan por la misma materia, y el
  * orden no cambia al recargar ni hay que guardarlo en la base.
  */
-export function ordenMaterias(profileId: string): MateriaPrueba[] {
+export function ordenMaterias(profileId: string, grado: GradoPrueba): MateriaPrueba[] {
   const hash = createHash("sha256").update(`prueba-gratuita:${profileId}`).digest();
-  const materias = [...getMateriasDisponibles()];
+  const materias = [...getMateriasDisponibles(grado)];
   for (let i = materias.length - 1; i > 0; i--) {
     const j = hash.readUInt32BE((i * 4) % (hash.length - 3)) % (i + 1);
     [materias[i], materias[j]] = [materias[j], materias[i]];
@@ -114,8 +126,11 @@ export function ordenMaterias(profileId: string): MateriaPrueba[] {
 }
 
 /** Materias que el estudiante todavía no ha enviado, en su orden. */
-export function materiasPendientes(profileId: string, respuestas: RespuestasPrueba): MateriaPrueba[] {
-  return ordenMaterias(profileId).filter((materia) => !respuestas[materia]);
+export function materiasPendientes(
+  profileId: string,
+  { grado, respuestas }: Pick<EstadoPrueba, "grado" | "respuestas">
+): MateriaPrueba[] {
+  return ordenMaterias(profileId, grado).filter((materia) => !respuestas[materia]);
 }
 
 export interface ResultadoItem {
@@ -134,10 +149,10 @@ export interface ResultadoMateria {
 }
 
 /** Califica contra el banco actual — el puntaje no se guarda en la base. */
-export function calcularInforme(respuestas: RespuestasPrueba): ResultadoMateria[] {
+export function calcularInforme(respuestas: RespuestasPrueba, grado: GradoPrueba): ResultadoMateria[] {
   return (Object.keys(respuestas) as MateriaPrueba[]).map((materia) => {
     const elegidas = respuestas[materia] ?? {};
-    const items = getBancoPrueba(materia).map((item) => {
+    const items = getBancoPrueba(grado, materia).map((item) => {
       const elegida = elegidas[item.id] ?? null;
       return { item, elegida, correcta: elegida === item.clave };
     });

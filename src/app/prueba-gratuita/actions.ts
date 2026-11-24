@@ -56,12 +56,12 @@ export async function enviarMateriaPruebaAction(
   const estado = await getEstadoPrueba(profile.id);
   if (estado.finalizada) return { error: "Ya terminaste la prueba gratuita." };
 
-  const pendientes = materiasPendientes(profile.id, estado.respuestas);
+  const pendientes = materiasPendientes(profile.id, estado);
   if (pendientes[0] !== materia) {
     return { error: "Esta materia ya fue enviada o no es la siguiente. Recarga la página." };
   }
 
-  const banco = getBancoPrueba(materia as MateriaPrueba);
+  const banco = getBancoPrueba(estado.grado, materia as MateriaPrueba);
   const respuestas: Record<string, Opcion> = {};
   for (const item of banco) {
     const elegida = respuestasCliente[item.id] as Opcion;

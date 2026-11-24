@@ -16,7 +16,7 @@ export const metadata: Metadata = { title: "Informe de tu prueba gratuita" };
 export default async function InformePruebaGratuitaPage() {
   const profile = await requireRole("estudiante");
   const estado = await getEstadoPrueba(profile.id);
-  if (!estado.finalizada && materiasPendientes(profile.id, estado.respuestas).length > 0) redirect("/prueba-gratuita");
+  if (!estado.finalizada && materiasPendientes(profile.id, estado).length > 0) redirect("/prueba-gratuita");
 
   const { data, resultados } = construirInforme(profile.nombre, estado);
 
