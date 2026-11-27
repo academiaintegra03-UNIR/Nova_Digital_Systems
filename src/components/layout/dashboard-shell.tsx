@@ -30,6 +30,7 @@ import {
   SidebarProvider,
   SidebarRail,
   SidebarTrigger,
+  useSidebar,
 } from "@/components/ui/sidebar";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -44,6 +45,15 @@ export interface DashboardNavItem {
    * boundary, but a pre-rendered element is.
    */
   icon: React.ReactNode;
+}
+
+/** En el celular el menú es un panel superpuesto: se cierra al cambiar de página. */
+function CerrarMenuAlNavegar({ pathname }: { pathname: string }) {
+  const { setOpenMobile } = useSidebar();
+  React.useEffect(() => {
+    setOpenMobile(false);
+  }, [pathname, setOpenMobile]);
+  return null;
 }
 
 export function DashboardShell({
@@ -67,6 +77,7 @@ export function DashboardShell({
   return (
     <TooltipProvider>
       <SidebarProvider>
+        <CerrarMenuAlNavegar pathname={pathname} />
         <Sidebar collapsible="icon">
           <SidebarHeader className="border-b border-sidebar-border px-3 py-4">
             <Link
@@ -140,14 +151,17 @@ export function DashboardShell({
           </SidebarFooter>
           <SidebarRail />
         </Sidebar>
-        <SidebarInset className="relative isolate bg-transparent">
+        {/* min-w-0 + overflow-x-clip: sin esto los resplandores decorativos y las
+            tablas anchas ensanchan toda la página en el celular. `clip` (no
+            `hidden`) para no romper el header sticky. */}
+        <SidebarInset className="relative isolate min-w-0 overflow-x-clip bg-transparent">
           {/* Ambiente del panel: resplandores Glacier difusos, como en la portada. */}
           <div className="tech-glow pointer-events-none absolute -top-32 -right-24 -z-10 size-[30rem] opacity-40" aria-hidden="true" />
           <div className="tech-glow pointer-events-none absolute -bottom-40 left-0 -z-10 size-[34rem] opacity-30" aria-hidden="true" />
-          <header className="sticky top-0 z-30 flex items-center justify-between gap-4 border-b border-border bg-background/70 px-4 py-3 backdrop-blur-md sm:px-8">
-            <div className="flex items-center gap-3">
+          <header className="sticky top-0 z-30 flex items-center justify-between gap-3 border-b border-border bg-background/70 px-4 py-3 backdrop-blur-md sm:px-8">
+            <div className="flex min-w-0 items-center gap-3">
               <SidebarTrigger />
-              <div>
+              <div className="min-w-0">
                 <Breadcrumb className="hidden sm:block">
                   <BreadcrumbList>
                     <BreadcrumbItem>
@@ -161,15 +175,16 @@ export function DashboardShell({
                     </BreadcrumbItem>
                   </BreadcrumbList>
                 </Breadcrumb>
-                <h1 className="text-lg font-extrabold text-heading sm:text-xl">{pageTitle}</h1>
+                <h1 className="truncate text-lg font-extrabold text-heading sm:text-xl">{pageTitle}</h1>
                 {pageSubtitle ? (
-                  <p className="text-xs text-muted-foreground">{pageSubtitle}</p>
+                  <p className="truncate text-xs text-muted-foreground">{pageSubtitle}</p>
                 ) : null}
               </div>
             </div>
             <UserMenu profile={profile} />
           </header>
-          <main className="flex-1 p-4 sm:p-8">{children}</main>
+          {/* SidebarInset ya es <main>: aquí va un div para no anidar dos <main>. */}
+          <div className="min-w-0 flex-1 p-4 sm:p-8">{children}</div>
         </SidebarInset>
       </SidebarProvider>
     </TooltipProvider>

@@ -35,7 +35,7 @@ export async function getPaymentReceiptAction(reference: string): Promise<Paymen
   const admin = createAdminClient();
   const { data: payment } = await admin
     .from("payments")
-    .select("plan_id, amount_cop, status, created_at, reference, nombre, email, profile_id")
+    .select("plan_id, amount_cop, cupos, status, created_at, reference, nombre, email, profile_id")
     .eq("reference", reference)
     .single();
 
@@ -67,7 +67,7 @@ export async function getPaymentReceiptAction(reference: string): Promise<Paymen
     email: payment.email,
     tipoDocumento,
     numeroDocumento,
-    planName: plan?.name ?? "Plan",
+    planName: `${plan?.name ?? "Plan"}${payment.cupos ? ` (${payment.cupos} estudiantes)` : ""}`,
     planDescription: plan?.description ?? "",
     planPeriod: plan?.period ?? "",
     amountCop: payment.amount_cop,

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { CalendarDays, Check, MessageCircle, School, Sparkles, Target, Trophy, X } from "lucide-react";
+import { CalendarDays, Check, Lock, MessageCircle, School, Sparkles, Target, Trophy, X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Button } from "@/components/ui/button";
@@ -8,6 +8,10 @@ import { Card, CardContent } from "@/components/ui/card";
 import { IconTile } from "@/components/shared/icon-tile";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { getWhatsAppLink } from "@/lib/whatsapp";
+import { PLAN_SLUGS } from "@/lib/data/preicfes-2027";
+import { getPlanPorSlug } from "@/lib/planes/plan-por-slug";
+import { formatCop } from "@/lib/receipt-pdf";
+import { InscripcionCta } from "@/features/planes-precios/inscripcion-cta";
 
 export const metadata: Metadata = {
   title: "Grupos y colegios — Preicfes grado 11 (2027)",
@@ -15,7 +19,8 @@ export const metadata: Metadata = {
     "Alianza 100% virtual para colegios y grupos de 4 a 10 estudiantes: preicfes Saber 11 Calendario A 2027 con simulacros de 4,5 horas y enfoque en becas.",
 };
 
-const PRECIO = "$888.000 COP";
+/** Solo se muestra si el plan aún no existe en la base de datos. */
+const PRECIO_REFERENCIA = 888000;
 
 const WHATSAPP_LINK = getWhatsAppLink(
   "Hola, somos del colegio y deseamos coordinar la propuesta institucional para Grado 11° Calendario A 2027 (inicio 6 de marzo)."
@@ -111,7 +116,10 @@ const faqs: { q: string; a: string }[] = [
   },
 ];
 
-export default function GruposYColegiosPage() {
+export default async function GruposYColegiosPage() {
+  const plan = await getPlanPorSlug(PLAN_SLUGS.gruposColegios);
+  const precio = formatCop(plan?.priceCop ?? PRECIO_REFERENCIA);
+
   return (
     <div className="mx-auto max-w-5xl px-4 py-12 sm:px-8">
       <Link href="/planes-precios" className="text-sm font-bold text-secondary-foreground">
@@ -261,12 +269,17 @@ export default function GruposYColegiosPage() {
           <section className="rounded-2xl border border-border bg-card p-6 text-center sm:p-8">
             <h2 className="mb-2 text-2xl font-extrabold text-heading">Asegura los cupos de tu colegio</h2>
             <p className="mx-auto mb-5 max-w-xl text-sm leading-relaxed text-muted-foreground">
-              Habla con la dirección pedagógica para coordinar la delegación de tu colegio, resolver preguntas
-              específicas o agendar una llamada.
+              {plan
+                ? "Elige cuántos estudiantes inscribes, de 4 a 10, y paga en línea en pocos minutos."
+                : "Habla con la dirección pedagógica para coordinar la delegación de tu colegio, resolver preguntas específicas o agendar una llamada."}
             </p>
             <div className="flex flex-col justify-center gap-2.5 sm:flex-row">
               <Button variant="cta" size="lg" asChild>
-                {WHATSAPP_LINK ? (
+                {plan ? (
+                  <Link href={plan.checkoutHref}>
+                    <Lock aria-hidden="true" /> Inscribir estudiantes y pagar
+                  </Link>
+                ) : WHATSAPP_LINK ? (
                   <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
                     <MessageCircle aria-hidden="true" /> Hablar con la dirección pedagógica
                     <span className="sr-only">(se abre en otra pestaña)</span>
@@ -293,7 +306,7 @@ export default function GruposYColegiosPage() {
                     Inversión y matrícula
                   </h2>
                 </div>
-                <div className="text-3xl font-extrabold text-heading">{PRECIO}</div>
+                <div className="text-3xl font-extrabold text-heading">{precio}</div>
                 <div className="mb-4 text-sm text-muted-foreground">Por estudiante · programa completo</div>
                 <div className="mb-4 flex items-start gap-2.5 rounded-lg bg-muted/50 p-3 text-sm text-foreground/80">
                   <CalendarDays className="mt-0.5 size-4 shrink-0 text-secondary-foreground" aria-hidden="true" />
@@ -309,19 +322,11 @@ export default function GruposYColegiosPage() {
                     </li>
                   ))}
                 </ul>
-                <div className="space-y-2.5">
-                  {WHATSAPP_LINK ? (
-                    <Button variant="cta" size="lg" className="w-full" asChild>
-                      <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-                        <MessageCircle aria-hidden="true" /> Coordinar por WhatsApp
-                        <span className="sr-only">(se abre en otra pestaña)</span>
-                      </a>
-                    </Button>
-                  ) : null}
-                  <Button variant={WHATSAPP_LINK ? "outline" : "cta"} size="lg" className="w-full" asChild>
-                    <Link href="/contacto">Escribir a la dirección pedagógica</Link>
-                  </Button>
-                </div>
+                <InscripcionCta
+                  checkoutHref={plan?.checkoutHref ?? null}
+                  whatsappLink={WHATSAPP_LINK}
+                  label="Inscribir estudiantes y pagar"
+                />
               </CardContent>
             </Card>
 

@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { CreditCard, Lock, Mail, Phone, ShieldCheck, User } from "lucide-react";
+import { CreditCard, Lock, Mail, Minus, Phone, Plus, ShieldCheck, User } from "lucide-react";
 import { startCheckoutAction } from "@/app/checkout/[planId]/actions";
 import { documentTypes } from "@/lib/data/document-types";
 import { Button } from "@/components/ui/button";
@@ -12,6 +12,21 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { cn } from "@/lib/utils";
+import type { PlanType } from "@/lib/supabase/database.types";
+
+/** A quién corresponden los datos del formulario: con ese correo se crea la cuenta. */
+const COMPRADOR_POR_TIPO: Record<PlanType, string> = {
+  individual: "Escribe los datos del estudiante: con este correo entrará a la plataforma.",
+  grupal: "Escribe los datos del acudiente: desde su cuenta se vinculan los estudiantes.",
+  institucional:
+    "Escribe los datos de quien coordina el grupo o el colegio: desde esa cuenta se inscriben los estudiantes.",
+};
+
+function formatCop(value: number) {
+  return new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 }).format(
+    value
+  );
+}
 
 const NO_DOC_TYPE = "__none__";
 
@@ -28,8 +43,18 @@ function IconField({
   );
 }
 
-export function CheckoutForm({ planId }: { planId: string }) {
+interface CheckoutFormProps {
+  planId: string;
+  planType: PlanType;
+  precioCop: number;
+  /** Solo en planes que cobran por estudiante. */
+  cupos: { minimo: number; maximo: number } | null;
+}
+
+export function CheckoutForm({ planId, planType, precioCop, cupos }: CheckoutFormProps) {
   const [error, setError] = React.useState<string>();
+  const [cantidad, setCantidad] = React.useState(cupos?.minimo ?? 1);
+  const total = precioCop * (cupos ? cantidad : 1);
   const [tipoDocumento, setTipoDocumento] = React.useState("");
   const [aceptaDatos, setAceptaDatos] = React.useState(false);
   const [isPending, startTransition] = React.useTransition();
@@ -74,10 +99,61 @@ export function CheckoutForm({ planId }: { planId: string }) {
         <input type="hidden" name="plan_id" value={planId} />
 
         {error ? (
-          <Alert variant="destructive">
+          <Alert variant="destructive" role="alert">
             <AlertDescription>{error}</AlertDescription>
           </Alert>
         ) : null}
+
+        {cupos ? (
+          <div className="space-y-1.5">
+            <Label htmlFor="checkout-cupos">Número de estudiantes</Label>
+            <div className="flex items-center gap-2">
+              <Button
+                type="button"
+                variant="outline"
+                size="icon"
+                aria-label="Quitar un estudiante"
+                onClick={() => setCantidad((n) => Math.max(cupos.minimo, n - 1))}
+                disabled={isPending || cantidad <= cupos.minimo}
+              >
+                <Minus aria-hidden="true" />
+              </Button>
+              <Input
+                id="checkout-cupos"
+                name="cupos"
+                type="number"
+                inputMode="numeric"
+                min={cupos.minimo}
+                max={cupos.maximo}
+                step={1}
+                required
+                value={cantidad}
+                onChange={(e) => {
+                  const n = Number.parseInt(e.target.value, 10);
+                  if (!Number.isNaN(n)) setCantidad(Math.min(cupos.maximo, Math.max(cupos.minimo, n)));
+                }}
+                disabled={isPending}
+                className="w-20 text-center"
+                aria-describedby="checkout-cupos-ayuda"
+              />
+              <Button
+                type="button"
+                variant="outline"
+                size="icon"
+                aria-label="Agregar un estudiante"
+                onClick={() => setCantidad((n) => Math.min(cupos.maximo, n + 1))}
+                disabled={isPending || cantidad >= cupos.maximo}
+              >
+                <Plus aria-hidden="true" />
+              </Button>
+            </div>
+            <p id="checkout-cupos-ayuda" className="text-xs text-muted-foreground">
+              De {cupos.minimo} a {cupos.maximo} estudiantes · {formatCop(precioCop)} por estudiante.
+            </p>
+          </div>
+        ) : null}
+
+        <p className="rounded-lg bg-muted/50 p-3 text-xs text-foreground/80">{COMPRADOR_POR_TIPO[planType]}</p>
 
         <div className="space-y-1.5">
           <Label htmlFor="checkout-nombre">Nombre completo</Label>
@@ -160,6 +236,13 @@ export function CheckoutForm({ planId }: { planId: string }) {
             </Link>
             .
           </Label>
+        </div>
+
+        <div className="flex items-end justify-between border-t border-border pt-3" aria-live="polite">
+          <span className="text-sm font-semibold text-muted-foreground">
+            Total a pagar{cupos ? ` (${cantidad} estudiantes)` : ""}
+          </span>
+          <span className="text-xl font-extrabold text-heading">{formatCop(total)}</span>
         </div>
 
         <Button type="submit" size="lg" className="w-full gap-2" disabled={isPending}>

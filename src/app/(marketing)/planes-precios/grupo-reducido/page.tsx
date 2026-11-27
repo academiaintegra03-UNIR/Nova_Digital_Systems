@@ -6,7 +6,6 @@ import {
   CalendarDays,
   Check,
   HeartHandshake,
-  MessageCircle,
   MonitorPlay,
   Sparkles,
   Target,
@@ -15,11 +14,14 @@ import {
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { IconTile } from "@/components/shared/icon-tile";
 import { SectionHeading } from "@/components/shared/section-heading";
 import { getWhatsAppLink } from "@/lib/whatsapp";
+import { PLAN_SLUGS } from "@/lib/data/preicfes-2027";
+import { getPlanPorSlug } from "@/lib/planes/plan-por-slug";
+import { formatCop } from "@/lib/receipt-pdf";
+import { InscripcionCta } from "@/features/planes-precios/inscripcion-cta";
 
 export const metadata: Metadata = {
   title: "Grupo reducido — Preicfes grado 11 (2027)",
@@ -27,7 +29,8 @@ export const metadata: Metadata = {
     "Preicfes Saber 11 Calendario A 2027, 100% virtual en vivo, en aulas de máximo 3 estudiantes con horario consensuado y mentoría 1 a 1.",
 };
 
-const PRECIO = "$1.112.000 COP";
+/** Solo se muestra si el plan aún no existe en la base de datos. */
+const PRECIO_REFERENCIA = 1112000;
 
 const WHATSAPP_LINK = getWhatsAppLink(
   "Hola, deseo inscribir a mi hijo en el plan Grupo reducido (Premium) de Grado 11° Calendario A 2027 (100% virtual)."
@@ -108,7 +111,10 @@ const faqs: { q: string; a: string }[] = [
   },
 ];
 
-export default function GrupoReducidoPage() {
+export default async function GrupoReducidoPage() {
+  const plan = await getPlanPorSlug(PLAN_SLUGS.grupoReducido);
+  const precio = formatCop(plan?.priceCop ?? PRECIO_REFERENCIA);
+
   return (
     <div className="mx-auto max-w-5xl px-4 py-12 sm:px-8">
       <Link href="/planes-precios" className="text-sm font-bold text-secondary-foreground">
@@ -264,7 +270,7 @@ export default function GrupoReducidoPage() {
                     Inversión y matrícula
                   </h2>
                 </div>
-                <div className="text-3xl font-extrabold text-heading">{PRECIO}</div>
+                <div className="text-3xl font-extrabold text-heading">{precio}</div>
                 <div className="mb-4 text-sm text-muted-foreground">Programa completo · Calendario A 2027</div>
                 <ul className="mb-5 space-y-2">
                   {incluye.map((item) => (
@@ -274,19 +280,11 @@ export default function GrupoReducidoPage() {
                     </li>
                   ))}
                 </ul>
-                <div className="space-y-2.5">
-                  {WHATSAPP_LINK ? (
-                    <Button variant="cta" size="lg" className="w-full" asChild>
-                      <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-                        <MessageCircle aria-hidden="true" /> Inscribirme por WhatsApp
-                        <span className="sr-only">(se abre en otra pestaña)</span>
-                      </a>
-                    </Button>
-                  ) : null}
-                  <Button variant={WHATSAPP_LINK ? "outline" : "cta"} size="lg" className="w-full" asChild>
-                    <Link href="/contacto">Hablar con un mentor</Link>
-                  </Button>
-                </div>
+                <InscripcionCta
+                  checkoutHref={plan?.checkoutHref ?? null}
+                  whatsappLink={WHATSAPP_LINK}
+                  label="Inscribirme y pagar"
+                />
               </CardContent>
             </Card>
 

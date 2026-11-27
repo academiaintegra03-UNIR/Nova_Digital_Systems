@@ -12,6 +12,8 @@ async function getActivePlans(): Promise<Plan[]> {
     .from("plans")
     .select("*")
     .eq("active", true)
+    // Los planes con slug tienen su propia página y se muestran arriba en Preicfes2027Precios.
+    .is("slug", null)
     .order("price_cop");
 
   if (error) {

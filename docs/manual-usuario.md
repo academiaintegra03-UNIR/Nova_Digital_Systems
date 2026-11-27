@@ -82,6 +82,10 @@ Las tarjetas de `/recursos` se editan en
 | **Dashboard** | Analizar los diagnósticos, con filtros por banco, colegio, fecha y puntaje |
 | **Prueba gratuita** | Revisar postulantes, darles acceso y ver sus informes |
 | **IA (Álex)** | Ver el uso y los errores del chat de orientación |
+| **Manual de uso** | Guía paso a paso del panel, con capturas, para quien no lo conoce |
+
+Las capturas del manual (`/admin/manual`) están en `public/images/manual-admin/`, con
+los datos personales difuminados. Si cambia una pantalla, reemplaza su captura.
 
 ⚠️ Las pantallas `/admin/programas`, `/admin/matriculas` y `/admin/reportes` usan
 datos de ejemplo y por eso no aparecen en el menú.

@@ -2,6 +2,7 @@
 import { ArrowRight, Check, ShieldCheck } from "lucide-react";
 import { TechBand } from "@/components/shared/tech-band";
 import { Hero } from "@/features/marketing/hero";
+import { Testimonios } from "@/features/marketing/testimonios";
 import { ProgramCard } from "@/features/programas/program-card";
 import { ResourceLink } from "@/features/recursos/resource-link";
 import { AccentBar, SectionHeading } from "@/components/shared/section-heading";
@@ -186,8 +187,11 @@ export default function HomePage() {
         </div>
       </TechBand>
 
+      {/* Testimonios */}
+      <Testimonios />
+
       {/* Recursos gratuitos */}
-      <section className="mx-auto max-w-6xl px-4 py-12 sm:px-8">
+      <section className="mx-auto max-w-6xl px-4 pb-12 sm:px-8">
         <div className="mb-5 flex items-baseline justify-between">
           <h2 className="text-xl font-extrabold text-heading sm:text-2xl">Recursos gratuitos</h2>
           <Link href="/recursos" className="flex items-center gap-1 text-sm font-bold text-secondary-foreground">

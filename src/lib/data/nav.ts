@@ -9,10 +9,10 @@ export interface NavGroup {
   items: NavItem[];
 }
 
-// Direct top-level links — kept short on purpose so the header stays scannable.
+// Direct top-level links — kept short on purpose so the header stays on one
+// line at desktop widths. Anything else goes into a dropdown group below.
 export const marketingNavPrimary: NavItem[] = [
   { href: "/diagnostico", label: "Diagnóstico" },
-  { href: "/alex", label: "Habla con Álex" },
   { href: "/planes-precios", label: "Planes y precios" },
   { href: "/recursos", label: "Recursos" },
 ];
@@ -32,6 +32,7 @@ export const marketingNavGroups: NavGroup[] = [
     label: "Nosotros",
     items: [
       { href: "/nosotros", label: "Nuestro equipo" },
+      { href: "/alex", label: "Habla con Álex", description: "Orientación inmediata con nuestro asistente" },
       { href: "/faq", label: "Preguntas frecuentes" },
       { href: "/contacto", label: "Contacto" },
     ],

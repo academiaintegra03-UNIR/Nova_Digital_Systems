@@ -137,7 +137,10 @@ export async function POST(request: NextRequest) {
     await avisarSoporte("Pago aprobado: no se pudo enviar el correo con los datos de acceso");
   }
 
-  const { error: subError } = await activateSubscription(cuenta.profileId, payment.plan_id);
+  // Planes por cupo: el cupo de la suscripción es lo que se pagó, no el máximo del plan.
+  const { error: subError } = await activateSubscription(cuenta.profileId, payment.plan_id, {
+    seatLimitOverride: payment.cupos,
+  });
   if (subError) {
     console.error("Wompi webhook: failed to activate subscription:", subError);
     return NextResponse.json({ error: "Subscription activation failed" }, { status: 500 });

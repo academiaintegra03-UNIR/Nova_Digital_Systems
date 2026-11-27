@@ -38,12 +38,14 @@ export function SiteHeader({ profile }: { profile: Profile | null }) {
         Saltar al contenido principal
       </a>
       <header className="sticky top-0 z-50 border-b border-border bg-background/90 text-foreground backdrop-blur-md supports-backdrop-filter:bg-background/75">
-        <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2.5 sm:px-8">
+        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-2.5 sm:px-8">
           <Logo />
 
-          <Separator orientation="vertical" className="mx-1 hidden h-6! lg:block" />
+          <Separator orientation="vertical" className="mx-1 hidden h-6! xl:block" />
 
-          <NavigationMenu viewport={false} className="hidden lg:flex">
+          {/* El menú completo (logo + 5 entradas + 2 botones) necesita ~1.120 px:
+              por debajo de xl se usa el menú lateral para que nada se parta en dos líneas. */}
+          <NavigationMenu viewport={false} className="hidden xl:flex">
             <NavigationMenuList className="gap-0.5">
               {marketingNavGroups.map((group) => {
                 const groupActive = group.items.some((item) => isActive(pathname, item.href));
@@ -51,7 +53,7 @@ export function SiteHeader({ profile }: { profile: Profile | null }) {
                   <NavigationMenuItem key={group.label}>
                     <NavigationMenuTrigger
                       className={cn(
-                        "bg-transparent text-sm font-semibold text-foreground/80 data-open:text-heading",
+                        "bg-transparent px-2.5 text-sm font-semibold whitespace-nowrap text-foreground/80 data-open:text-heading",
                         groupActive && "bg-muted/50 text-heading",
                       )}
                     >
@@ -86,7 +88,7 @@ export function SiteHeader({ profile }: { profile: Profile | null }) {
                   <NavigationMenuLink
                     asChild
                     active={isActive(pathname, item.href)}
-                    className="h-9 rounded-lg px-2.5 text-sm font-semibold text-foreground/80 data-active:bg-muted data-active:text-heading"
+                    className="h-9 rounded-lg px-2.5 text-sm font-semibold whitespace-nowrap text-foreground/80 data-active:bg-muted data-active:text-heading"
                   >
                     <Link href={item.href} aria-current={isActive(pathname, item.href) ? "page" : undefined}>
                       {item.label}
@@ -102,7 +104,7 @@ export function SiteHeader({ profile }: { profile: Profile | null }) {
 
             <Sheet open={open} onOpenChange={setOpen}>
               <SheetTrigger asChild>
-                <Button variant="ghost" size="icon" className="lg:hidden" aria-label="Abrir menú">
+                <Button variant="ghost" size="icon" className="xl:hidden" aria-label="Abrir menú">
                   <Menu />
                 </Button>
               </SheetTrigger>

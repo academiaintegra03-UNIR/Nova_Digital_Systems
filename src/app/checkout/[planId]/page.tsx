@@ -51,7 +51,10 @@ export default async function CheckoutPage({ params }: PageProps<"/checkout/[pla
 
             {plan.seat_limit ? (
               <div className="mb-4 inline-flex w-fit items-center gap-1.5 rounded-full bg-secondary px-2.5 py-1 text-xs font-bold text-secondary-foreground">
-                <Users className="size-3.5" aria-hidden="true" /> Hasta {plan.seat_limit} estudiantes
+                <Users className="size-3.5" aria-hidden="true" />{" "}
+                {plan.precio_por_cupo && plan.cupos_minimos
+                  ? `De ${plan.cupos_minimos} a ${plan.seat_limit} estudiantes`
+                  : `Hasta ${plan.seat_limit} estudiantes`}
               </div>
             ) : null}
 
@@ -65,7 +68,9 @@ export default async function CheckoutPage({ params }: PageProps<"/checkout/[pla
             </div>
 
             <div className="mt-4 flex items-end justify-between border-t border-border pt-4">
-              <span className="text-xs font-semibold text-muted-foreground">Total a pagar</span>
+              <span className="text-xs font-semibold text-muted-foreground">
+                {plan.precio_por_cupo ? "Precio por estudiante" : "Total a pagar"}
+              </span>
               <div className="text-right">
                 <div className="text-2xl font-extrabold text-heading">{formatCop(plan.price_cop)}</div>
                 <div className="text-xs text-muted-foreground">{plan.period}</div>
@@ -76,7 +81,16 @@ export default async function CheckoutPage({ params }: PageProps<"/checkout/[pla
 
         <Card>
           <CardContent>
-            <CheckoutForm planId={plan.id} />
+            <CheckoutForm
+              planId={plan.id}
+              planType={plan.type}
+              precioCop={plan.price_cop}
+              cupos={
+                plan.precio_por_cupo && plan.seat_limit
+                  ? { minimo: plan.cupos_minimos ?? 1, maximo: plan.seat_limit }
+                  : null
+              }
+            />
           </CardContent>
         </Card>
       </div>

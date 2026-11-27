@@ -1,6 +1,12 @@
 import { Users, School } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
+/** `plans.slug` de cada plan (migración 0033): conecta la página con su checkout. */
+export const PLAN_SLUGS = {
+  grupoReducido: "preicfes-11-2027-grupo-reducido",
+  gruposColegios: "preicfes-11-2027-grupos-colegios",
+} as const;
+
 export interface BrochurePrecios {
   titulo: string;
   cupo: string;

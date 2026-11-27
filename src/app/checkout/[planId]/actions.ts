@@ -73,8 +73,21 @@ export async function startCheckoutAction(formData: FormData): Promise<CheckoutS
   const { data: plan } = await admin.from("plans").select("*").eq("id", planId).eq("active", true).single();
   if (!plan) return { error: "Este plan ya no está disponible." };
 
+  // El total nunca viene del navegador: solo la cantidad, acotada al rango del plan.
+  let cupos: number | null = null;
+  if (plan.precio_por_cupo) {
+    const minimo = plan.cupos_minimos ?? 1;
+    const maximo = plan.seat_limit ?? minimo;
+    const pedido = Number(formData.get("cupos"));
+    if (!Number.isInteger(pedido) || pedido < minimo || pedido > maximo) {
+      return { error: `Elige entre ${minimo} y ${maximo} estudiantes.` };
+    }
+    cupos = pedido;
+  }
+  const amountCop = plan.price_cop * (cupos ?? 1);
+
   const reference = `ai-${randomUUID()}`;
-  const amountInCents = plan.price_cop * 100;
+  const amountInCents = amountCop * 100;
   const datosCuenta: DatosCuentaPago = {
     telefono: contacto.data.telefono,
     tipoDocumento: contacto.data.tipoDocumento,
@@ -86,7 +99,8 @@ export async function startCheckoutAction(formData: FormData): Promise<CheckoutS
     plan_id: plan.id,
     email,
     nombre,
-    amount_cop: plan.price_cop,
+    amount_cop: amountCop,
+    cupos,
     status: "pending",
     datos_cuenta: datosCuenta as unknown as Json,
   });
@@ -105,10 +119,17 @@ export async function startCheckoutAction(formData: FormData): Promise<CheckoutS
     "amount-in-cents": String(amountInCents),
     reference,
     "signature:integrity": signature,
-    // Wompi appends its own `?id=` / `&env=` to this — our own `ref` rides
-    // along so /checkout/gracias can look up the right payment.
-    "redirect-url": `${origin}/checkout/gracias?ref=${encodeURIComponent(reference)}`,
   });
+  // Wompi appends its own `?id=` / `&env=` to this — our own `ref` rides
+  // along so /checkout/gracias can look up the right payment. El firewall de
+  // Wompi (CloudFront) responde 403 a cualquier redirect-url http (p. ej.
+  // localhost), así que sin https se omite y Wompi muestra su propio
+  // resultado. Para probar el flujo completo en local usa un túnel https.
+  if (origin.startsWith("https://")) {
+    params.set("redirect-url", `${origin}/checkout/gracias?ref=${encodeURIComponent(reference)}`);
+  } else {
+    console.warn(`Checkout sin redirect-url: Wompi rechaza orígenes no https (${origin}).`);
+  }
 
   return { checkoutUrl: `https://checkout.wompi.co/p/?${params.toString()}` };
 }

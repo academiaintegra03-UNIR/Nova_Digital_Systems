@@ -1,4 +1,4 @@
-import { Bot, BookOpen, CalendarClock, ClipboardList, CreditCard, Gift, Home, Layers, Tag, Users } from "lucide-react";
+import { Bot, BookOpen, CalendarClock, ClipboardList, CreditCard, Gift, Home, Layers, LifeBuoy, Tag, Users } from "lucide-react";
 import { requireRole } from "@/lib/auth/require-role";
 import { DashboardShell, type DashboardNavItem } from "@/components/layout/dashboard-shell";
 
@@ -16,6 +16,7 @@ const navItems: DashboardNavItem[] = [
   { href: "/admin/diagnosticos", label: "Dashboard", icon: <ClipboardList /> },
   { href: "/admin/postulantes", label: "Prueba gratuita", icon: <Gift /> },
   { href: "/admin/ia", label: "IA (Álex)", icon: <Bot /> },
+  { href: "/admin/manual", label: "Manual de uso", icon: <LifeBuoy /> },
 ];
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {
@@ -25,7 +26,6 @@ export default async function AdminLayout({ children }: { children: React.ReactN
     <DashboardShell
       panelLabel="Administración"
       navItems={navItems}
-      pageSubtitle="Datos de prueba — panel administrativo"
       profile={profile}
     >
       {children}

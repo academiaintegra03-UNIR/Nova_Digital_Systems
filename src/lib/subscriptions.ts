@@ -17,7 +17,7 @@ export function computeExpiresAt(durationDays: number | null, from: Date = new D
 export async function activateSubscription(
   profileId: string,
   planId: string,
-  options?: { expiresAtOverride?: string | null }
+  options?: { expiresAtOverride?: string | null; seatLimitOverride?: number | null }
 ): Promise<{ error?: string }> {
   const admin = createAdminClient();
 
@@ -43,7 +43,13 @@ export async function activateSubscription(
 
   const { error: insertError } = await admin
     .from("subscriptions")
-    .insert({ profile_id: profileId, plan_id: planId, status: "active", expires_at: expiresAt });
+    .insert({
+      profile_id: profileId,
+      plan_id: planId,
+      status: "active",
+      expires_at: expiresAt,
+      seat_limit_override: options?.seatLimitOverride ?? null,
+    });
   if (insertError) {
     console.error("Failed to insert subscription:", insertError);
     return { error: "No se pudo activar la suscripción." };

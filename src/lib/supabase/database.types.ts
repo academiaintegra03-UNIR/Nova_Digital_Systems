@@ -173,6 +173,9 @@ export interface Database {
           allow_acudientes: boolean;
           billing_type: PlanBillingType;
           duration_days: number | null;
+          slug: string | null;
+          precio_por_cupo: boolean;
+          cupos_minimos: number | null;
           created_at: string;
           updated_at: string;
         };
@@ -192,6 +195,9 @@ export interface Database {
           allow_acudientes?: boolean;
           billing_type?: PlanBillingType;
           duration_days?: number | null;
+          slug?: string | null;
+          precio_por_cupo?: boolean;
+          cupos_minimos?: number | null;
           created_at?: string;
           updated_at?: string;
         };
@@ -211,6 +217,9 @@ export interface Database {
           allow_acudientes?: boolean;
           billing_type?: PlanBillingType;
           duration_days?: number | null;
+          slug?: string | null;
+          precio_por_cupo?: boolean;
+          cupos_minimos?: number | null;
           created_at?: string;
           updated_at?: string;
         };
@@ -229,6 +238,7 @@ export interface Database {
           raw_webhook: unknown;
           profile_id: string | null;
           datos_cuenta: Json | null;
+          cupos: number | null;
           created_at: string;
           updated_at: string;
         };
@@ -244,6 +254,7 @@ export interface Database {
           raw_webhook?: unknown;
           profile_id?: string | null;
           datos_cuenta?: Json | null;
+          cupos?: number | null;
           created_at?: string;
           updated_at?: string;
         };
@@ -259,6 +270,7 @@ export interface Database {
           raw_webhook?: unknown;
           profile_id?: string | null;
           datos_cuenta?: Json | null;
+          cupos?: number | null;
           created_at?: string;
           updated_at?: string;
         };
