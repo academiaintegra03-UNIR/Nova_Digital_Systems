@@ -14,6 +14,7 @@
 Copia el contenido de `migrations/0001_profiles.sql` y pégalo en
 **SQL Editor → New query** en el dashboard de Supabase, y ejecútalo.
 
+
 Crea la tabla `profiles`, el enum `user_role`, RLS, y el trigger que crea
 automáticamente el `profile` cuando se crea un usuario en Supabase Auth.
 
