@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import {
+  BookA,
   BookOpen,
   Bot,
   CalendarClock,
@@ -8,33 +9,123 @@ import {
   Compass,
   CreditCard,
   Gift,
-  HelpCircle,
+  GraduationCap,
+  KeyRound,
   Layers,
+  LifeBuoy,
   Map,
+  Server,
+  ShoppingCart,
   Tag,
+  TriangleAlert,
   UserCog,
   Users,
+  Wallet,
 } from "lucide-react";
 import { Figura, Nota, Parrafo, Paso, Pasos, Seccion, Subtitulo, TablaGuia, Ui } from "@/features/admin/manual/manual-ui";
+import {
+  SeccionAcceso,
+  SeccionComoPaga,
+  SeccionErrores,
+  SeccionGlosario,
+  SeccionInfraestructura,
+  SeccionSoporte,
+  SeccionTutores,
+  SeccionWompi,
+} from "@/features/admin/manual/secciones-extra";
 
 export const metadata: Metadata = { title: "Manual de uso · Administración" };
 
 const IMG = "/images/manual-admin";
 
-const indice = [
-  { id: "empezar", titulo: "Cómo moverte por el panel", icon: <Compass /> },
-  { id: "roles", titulo: "Quién es quién", icon: <UserCog /> },
-  { id: "usuarios", titulo: "Usuarios", icon: <Users /> },
-  { id: "materias", titulo: "Materias", icon: <BookOpen /> },
-  { id: "grupos", titulo: "Grupos", icon: <Layers /> },
-  { id: "clases", titulo: "Clases", icon: <CalendarClock /> },
-  { id: "planes", titulo: "Planes", icon: <Tag /> },
-  { id: "pagos", titulo: "Pagos", icon: <CreditCard /> },
-  { id: "prueba-gratuita", titulo: "Prueba gratuita", icon: <Gift /> },
-  { id: "dashboard", titulo: "Dashboard de diagnósticos", icon: <ClipboardList /> },
-  { id: "alex", titulo: "IA (Álex)", icon: <Bot /> },
-  { id: "rutas", titulo: "Direcciones del sitio", icon: <Map /> },
-  { id: "problemas", titulo: "Si algo no funciona", icon: <HelpCircle /> },
+const indice: { parte: string; secciones: { id: string; titulo: string; icon: React.ReactNode }[] }[] = [
+  {
+    parte: "Primeros pasos",
+    secciones: [
+      { id: "empezar", titulo: "Cómo moverte por el panel", icon: <Compass /> },
+      { id: "roles", titulo: "Quién es quién", icon: <UserCog /> },
+      { id: "acceso", titulo: "Entrar, cuentas y contraseñas", icon: <KeyRound /> },
+    ],
+  },
+  {
+    parte: "Día a día",
+    secciones: [
+      { id: "usuarios", titulo: "Usuarios", icon: <Users /> },
+      { id: "materias", titulo: "Materias", icon: <BookOpen /> },
+      { id: "grupos", titulo: "Grupos", icon: <Layers /> },
+      { id: "clases", titulo: "Clases", icon: <CalendarClock /> },
+      { id: "tutores", titulo: "Tutores", icon: <GraduationCap /> },
+      { id: "prueba-gratuita", titulo: "Prueba gratuita", icon: <Gift /> },
+      { id: "dashboard", titulo: "Dashboard de diagnósticos", icon: <ClipboardList /> },
+      { id: "alex", titulo: "IA (Álex)", icon: <Bot /> },
+    ],
+  },
+  {
+    parte: "Ventas y pagos",
+    secciones: [
+      { id: "planes", titulo: "Planes", icon: <Tag /> },
+      { id: "como-paga", titulo: "Cómo compra un cliente", icon: <ShoppingCart /> },
+      { id: "pagos", titulo: "Pagos", icon: <CreditCard /> },
+      { id: "wompi", titulo: "Wompi: dónde está el dinero", icon: <Wallet /> },
+    ],
+  },
+  {
+    parte: "Parte técnica",
+    secciones: [
+      { id: "infraestructura", titulo: "Dónde está cada cosa", icon: <Server /> },
+      { id: "soporte", titulo: "Soporte: quién atiende qué", icon: <LifeBuoy /> },
+    ],
+  },
+  {
+    parte: "Ayuda",
+    secciones: [
+      { id: "rutas", titulo: "Secciones del sitio", icon: <Map /> },
+      { id: "errores", titulo: "Errores comunes", icon: <TriangleAlert /> },
+      { id: "glosario", titulo: "Glosario", icon: <BookA /> },
+    ],
+  },
+];
+
+const secciones: { titulo: string; paginas: [string, string][] }[] = [
+  {
+    titulo: "Inicio y orientación",
+    paginas: [
+      ["/", "Inicio: qué ofrecemos, metodología, testimonios, recursos y preguntas frecuentes."],
+      ["/diagnostico", "Diagnóstico gratuito. Al terminar, la familia recibe su análisis por correo."],
+      ["/alex", "Chat con Álex, el asistente que orienta a los visitantes."],
+    ],
+  },
+  {
+    titulo: "Programas (menú Programas)",
+    paginas: [
+      ["/programas", "Todos los programas: primaria, bachillerato y universidad."],
+      ["/paises", "Preparación de exámenes por país: Saber 11, PAES, EXANI-II, PAA y otros."],
+      ["/colegios", "Metodología y servicios para colegios."],
+      ["/alianza-colegios", "Resultados Saber 11 por colegio, con buscador y ficha de cada uno."],
+    ],
+  },
+  {
+    titulo: "Planes y compra",
+    paginas: [
+      ["/planes-precios", "Todos los planes activos y el Preicfes 2027."],
+      ["/planes-precios/grupo-reducido", "Preicfes 2027 en grupos de máximo 3 estudiantes."],
+      ["/planes-precios/grupos-y-colegios", "Preicfes 2027 en grupos de 4 a 10, precio por estudiante."],
+    ],
+  },
+  {
+    titulo: "Nosotros y ayuda (menú Nosotros)",
+    paginas: [
+      ["/nosotros", "El equipo, con fotos, y los testimonios."],
+      ["/faq", "Preguntas frecuentes."],
+      ["/contacto", "Formulario de contacto. Los mensajes llegan al correo de soporte."],
+      ["/recursos", "Guías, videos y herramientas gratuitas."],
+      ["/politica-de-tratamiento-de-datos", "Política de tratamiento de datos personales."],
+    ],
+  },
+  {
+    titulo: "Acceso",
+    paginas: [["/login", "Inicio de sesión para todos los roles."]],
+  },
 ];
 
 const tareasFrecuentes = [
@@ -42,6 +133,8 @@ const tareasFrecuentes = [
   { href: "#armar-grupo", titulo: "Armar un grupo con sus clases", texto: "De cero a la primera clase programada." },
   { href: "#crear-plan", titulo: "Crear o cambiar un plan", texto: "Precio, cupos y lo que incluye." },
   { href: "#notificar", titulo: "Dar acceso a la prueba gratuita", texto: "A quien se postuló desde el sitio." },
+  { href: "#wompi", titulo: "Ver el dinero en Wompi", texto: "Dónde revisar cada pago real." },
+  { href: "#errores", titulo: "Resolver un problema", texto: "Mensajes de error y qué hacer." },
 ];
 
 export default function ManualAdminPage() {
@@ -57,7 +150,7 @@ export default function ManualAdminPage() {
         </p>
 
         <h3 className="mt-6 mb-3 text-sm font-bold text-heading">Lo que más se hace</h3>
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {tareasFrecuentes.map((t) => (
             <li key={t.href}>
               <a
@@ -82,19 +175,28 @@ export default function ManualAdminPage() {
             <p className="mb-2 hidden px-3 text-xs font-bold tracking-wide text-muted-foreground uppercase lg:block">
               Contenido
             </p>
-            <ol className="grid gap-0.5 px-2 pb-3 lg:px-0">
-              {indice.map((s) => (
-                <li key={s.id}>
-                  <a
-                    href={`#${s.id}`}
-                    className="flex items-center gap-2 rounded-lg px-3 py-1.5 text-sm text-foreground/80 hover:bg-muted hover:text-heading focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none [&_svg]:size-4 [&_svg]:shrink-0 [&_svg]:text-muted-foreground"
-                  >
-                    {s.icon}
-                    {s.titulo}
-                  </a>
-                </li>
+            <div className="max-h-[calc(100vh-8rem)] space-y-4 overflow-y-auto px-2 pb-3 lg:px-0">
+              {indice.map((grupo) => (
+                <div key={grupo.parte}>
+                  <p className="mb-1 px-3 text-[11px] font-bold tracking-wide text-secondary-foreground/80 uppercase">
+                    {grupo.parte}
+                  </p>
+                  <ol className="grid gap-0.5">
+                    {grupo.secciones.map((s) => (
+                      <li key={s.id}>
+                        <a
+                          href={`#${s.id}`}
+                          className="flex items-center gap-2 rounded-lg px-3 py-1.5 text-sm text-foreground/80 hover:bg-muted hover:text-heading focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none [&_svg]:size-4 [&_svg]:shrink-0 [&_svg]:text-muted-foreground"
+                        >
+                          {s.icon}
+                          {s.titulo}
+                        </a>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
               ))}
-            </ol>
+            </div>
           </details>
         </nav>
 
@@ -155,6 +257,8 @@ export default function ManualAdminPage() {
             </Nota>
           </Seccion>
 
+          <SeccionAcceso />
+
           <Seccion
             id="usuarios"
             icon={<Users />}
@@ -187,7 +291,10 @@ export default function ManualAdminPage() {
               <Paso>
                 Escribe una <Ui>Contraseña temporal</Ui> de al menos 8 caracteres y pulsa <Ui>Crear usuario</Ui>.
               </Paso>
-              <Paso>Envíale a la persona su correo y su contraseña, y pídele que la cambie al entrar.</Paso>
+              <Paso>
+                Envíale a la persona su correo, su contraseña y la dirección /login por un canal privado. Ella no puede
+                cambiarla sola; si la olvida, le pones una nueva tú.
+              </Paso>
             </Pasos>
             <Figura
               src={`${IMG}/03-crear-usuario.webp`}
@@ -332,6 +439,73 @@ export default function ManualAdminPage() {
             </Nota>
           </Seccion>
 
+          <SeccionTutores />
+
+          <Seccion
+            id="prueba-gratuita"
+            icon={<Gift />}
+            titulo="Prueba gratuita"
+            resumen="Las personas que pidieron la prueba gratuita Saber 11 desde el aviso que aparece en el sitio."
+          >
+            <Figura
+              src={`${IMG}/10-prueba-gratuita.webp`}
+              ancho={1280}
+              alto={760}
+              alt="Pantalla Prueba gratuita con tarjetas de postulantes, ya notificados y pendientes, un buscador y la lista de postulantes."
+              pie="Prueba gratuita. (Datos difuminados en esta imagen.)"
+            />
+            <Subtitulo>
+              <span id="notificar" className="scroll-mt-24">
+                Darle acceso a una persona
+              </span>
+            </Subtitulo>
+            <Pasos>
+              <Paso>Búscala por nombre, correo, WhatsApp o colegio.</Paso>
+              <Paso>
+                Pulsa <Ui>Notificar</Ui> y confirma. Se le crea la cuenta y le llega un correo con su contraseña.
+              </Paso>
+              <Paso>
+                Cuando termine la prueba, pulsa <Ui>Ver informe</Ui> para ver su puntaje, cuánto tardó y si salió de la página
+                durante la prueba.
+              </Paso>
+            </Pasos>
+            <Nota tipo="cuidado">
+              Notificar se hace <strong>una sola vez</strong> por persona: la contraseña no se puede volver a ver ni reenviar.
+              Si la pierde, ponle una nueva desde Usuarios con el ícono del lápiz.
+            </Nota>
+          </Seccion>
+
+          <Seccion
+            id="dashboard"
+            icon={<ClipboardList />}
+            titulo="Dashboard de diagnósticos"
+            resumen="Los resultados de quienes presentaron el diagnóstico gratuito del sitio. Sirve para encontrar posibles clientes."
+          >
+            <Figura
+              src={`${IMG}/11-dashboard.webp`}
+              ancho={1280}
+              alto={760}
+              alt="Dashboard con filtros por batería, colegio, fechas y puntaje; tarjetas de totales; tres gráficas y la lista de diagnósticos."
+              pie="Dashboard. Los filtros de arriba cambian las cifras y las gráficas."
+            />
+            <Parrafo>
+              Usa los filtros de arriba para ver, por ejemplo, solo un colegio o solo los puntajes bajos de la última semana.
+              En la lista de abajo está el contacto del acudiente de cada estudiante para hacerle seguimiento.
+            </Parrafo>
+          </Seccion>
+
+          <Seccion
+            id="alex"
+            icon={<Bot />}
+            titulo="IA (Álex)"
+            resumen="Álex es el asistente que responde preguntas de los visitantes en el sitio. Aquí ves cuánto se usa y si ha fallado."
+          >
+            <Parrafo>
+              Si muchos mensajes aparecen con error, Álex no está respondiendo: avísale a la persona que maneja la parte
+              técnica.
+            </Parrafo>
+          </Seccion>
+
           <Seccion
             id="planes"
             icon={<Tag />}
@@ -428,6 +602,8 @@ export default function ManualAdminPage() {
             </Nota>
           </Seccion>
 
+          <SeccionComoPaga />
+
           <Seccion
             id="pagos"
             icon={<CreditCard />}
@@ -475,145 +651,52 @@ export default function ManualAdminPage() {
             </Nota>
           </Seccion>
 
-          <Seccion
-            id="prueba-gratuita"
-            icon={<Gift />}
-            titulo="Prueba gratuita"
-            resumen="Las personas que pidieron la prueba gratuita Saber 11 desde el aviso que aparece en el sitio."
-          >
-            <Figura
-              src={`${IMG}/10-prueba-gratuita.webp`}
-              ancho={1280}
-              alto={760}
-              alt="Pantalla Prueba gratuita con tarjetas de postulantes, ya notificados y pendientes, un buscador y la lista de postulantes."
-              pie="Prueba gratuita. (Datos difuminados en esta imagen.)"
-            />
-            <Subtitulo>
-              <span id="notificar" className="scroll-mt-24">
-                Darle acceso a una persona
-              </span>
-            </Subtitulo>
-            <Pasos>
-              <Paso>Búscala por nombre, correo, WhatsApp o colegio.</Paso>
-              <Paso>
-                Pulsa <Ui>Notificar</Ui> y confirma. Se le crea la cuenta y le llega un correo con su contraseña.
-              </Paso>
-              <Paso>
-                Cuando termine la prueba, pulsa <Ui>Ver informe</Ui> para ver su puntaje, cuánto tardó y si salió de la página
-                durante la prueba.
-              </Paso>
-            </Pasos>
-            <Nota tipo="cuidado">
-              Notificar se hace <strong>una sola vez</strong> por persona: la contraseña no se puede volver a ver ni reenviar.
-              Si la pierde, ponle una nueva desde Usuarios con el ícono del lápiz.
-            </Nota>
-          </Seccion>
+          <SeccionWompi />
 
-          <Seccion
-            id="dashboard"
-            icon={<ClipboardList />}
-            titulo="Dashboard de diagnósticos"
-            resumen="Los resultados de quienes presentaron el diagnóstico gratuito del sitio. Sirve para encontrar posibles clientes."
-          >
-            <Figura
-              src={`${IMG}/11-dashboard.webp`}
-              ancho={1280}
-              alto={760}
-              alt="Dashboard con filtros por batería, colegio, fechas y puntaje; tarjetas de totales; tres gráficas y la lista de diagnósticos."
-              pie="Dashboard. Los filtros de arriba cambian las cifras y las gráficas."
-            />
-            <Parrafo>
-              Usa los filtros de arriba para ver, por ejemplo, solo un colegio o solo los puntajes bajos de la última semana.
-              En la lista de abajo está el contacto del acudiente de cada estudiante para hacerle seguimiento.
-            </Parrafo>
-          </Seccion>
+          <SeccionInfraestructura />
 
-          <Seccion
-            id="alex"
-            icon={<Bot />}
-            titulo="IA (Álex)"
-            resumen="Álex es el asistente que responde preguntas de los visitantes en el sitio. Aquí ves cuánto se usa y si ha fallado."
-          >
-            <Parrafo>
-              Si muchos mensajes aparecen con error, Álex no está respondiendo: avísale a la persona que maneja la parte
-              técnica.
-            </Parrafo>
-          </Seccion>
+          <SeccionSoporte />
 
           <Seccion
             id="rutas"
             icon={<Map />}
-            titulo="Direcciones del sitio"
-            resumen="Las páginas públicas que puedes compartir con clientes o en redes."
+            titulo="Secciones del sitio"
+            resumen="Todas las páginas públicas, en el orden del menú. Puedes copiar cualquier dirección y compartirla con clientes o en redes."
           >
-            <TablaGuia
-              columnas={["Dirección", "Qué hay ahí"]}
-              filas={[
-                ["/", "Página de inicio."],
-                ["/#prueba-gratuita", "Abre directamente el aviso de la prueba gratuita. Ideal para campañas."],
-                ["/diagnostico", "Diagnóstico gratuito."],
-                ["/planes-precios", "Todos los planes activos."],
-                ["/planes-precios/grupo-reducido", "Preicfes 2027, grupos de máximo 3."],
-                ["/planes-precios/grupos-y-colegios", "Preicfes 2027, grupos de 4 a 10."],
-                ["/alianza-colegios", "Resultados Saber 11 por colegio."],
-                ["/recursos", "Guías y materiales gratuitos."],
-                ["/nosotros", "El equipo y los testimonios."],
-                ["/contacto", "Formulario de contacto."],
-                ["/login", "Inicio de sesión para todos los roles."],
-              ].map(([ruta, texto]) => [
-                <Link
-                  key={ruta}
-                  href={ruta}
-                  target="_blank"
-                  className="font-mono text-[13px] break-all text-heading underline underline-offset-4"
-                >
-                  {ruta}
-                </Link>,
-                texto,
-              ])}
-            />
             <Parrafo>
-              Los demás paneles solo los ve quien tenga ese rol: <strong>/campus</strong> (estudiantes),{" "}
-              <strong>/tutores</strong>, <strong>/acudientes</strong> y <strong>/colegios-panel</strong>.
+              Arriba de cada página está el menú del sitio: <strong>Programas</strong> y <strong>Nosotros</strong> se abren
+              en una lista, y al lado están <strong>Diagnóstico</strong>, <strong>Planes y precios</strong> y{" "}
+              <strong>Recursos</strong>. A la derecha, <Ui>Iniciar sesión</Ui> y <Ui>Comenzar ahora</Ui>, que lleva al
+              diagnóstico. En el celular, el menú se abre con el botón de tres rayas.
             </Parrafo>
+            {secciones.map((grupo) => (
+              <div key={grupo.titulo} className="space-y-3">
+                <Subtitulo>{grupo.titulo}</Subtitulo>
+                <TablaGuia
+                  columnas={["Dirección", "Qué hay ahí"]}
+                  filas={grupo.paginas.map(([ruta, texto]) => [
+                    <Link
+                      key={ruta}
+                      href={ruta}
+                      target="_blank"
+                      className="font-mono text-[13px] break-all text-heading underline underline-offset-4"
+                    >
+                      {ruta}
+                    </Link>,
+                    texto,
+                  ])}
+                />
+              </div>
+            ))}
+            <Nota>
+              Agrega <code className="rounded bg-muted px-1 font-mono text-xs">/#prueba-gratuita</code> al final de la
+              dirección del sitio para que se abra directo el aviso de la prueba gratuita. Sirve para campañas en redes.
+            </Nota>
           </Seccion>
 
-          <Seccion
-            id="problemas"
-            icon={<HelpCircle />}
-            titulo="Si algo no funciona"
-            resumen="Los casos más comunes y qué hacer."
-          >
-            <TablaGuia
-              columnas={["Lo que pasa", "Qué hacer"]}
-              filas={[
-                [
-                  "Alguien pagó y no puede entrar",
-                  "Busca su pago en Pagos. Si está Aprobado, revisa que escriba el mismo correo con el que pagó. Si no le llegó el correo, que revise la carpeta de spam.",
-                ],
-                [
-                  "Pagó, pero el estado es Pendiente",
-                  "Espera unos minutos. Si sigue igual, actívale el plan a mano desde Usuarios y avisa a soporte técnico.",
-                ],
-                [
-                  "Un plan no aparece en el sitio",
-                  "Revisa en Planes que diga Activo.",
-                ],
-                [
-                  "Un estudiante no ve su clase",
-                  "Revisa en Grupos que esté dentro del grupo, y en Clases que la clase sea de ese grupo.",
-                ],
-                [
-                  "No se puede agregar otro estudiante a un colegio",
-                  "El colegio llegó al cupo de su plan. Súbele el cupo con el ícono de la tarjeta en Usuarios.",
-                ],
-                [
-                  "Alguien olvidó su contraseña",
-                  "En Usuarios, pulsa el lápiz de su cuenta, escribe una Nueva contraseña y envíasela.",
-                ],
-              ]}
-            />
-          </Seccion>
+          <SeccionErrores />
+
+          <SeccionGlosario />
         </div>
       </div>
     </div>
